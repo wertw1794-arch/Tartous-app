@@ -4,8 +4,11 @@ import requests
 from bs4 import BeautifulSoup
 
 DATA_FILE = "data.json"
-OVERPASS_URL = "https://overpass-api.de"
-TELEGRAM_URL = "https://t.me"
+OVERPASS_SERVERS = [
+    "https://overpass-api.de" + "/api/interpreter",
+    "https://kumi.systems" + "/api/interpreter"
+]
+TELEGRAM_URL = "https://t.me" + "/s/hilalsabrah"
 
 def load_existing_data():
     try:
@@ -54,39 +57,43 @@ def fetch_all_tartous_osm():
     );
     out center;
     """
-    try:
-        res = requests.post(OVERPASS_URL, data={"data": query}, timeout=50)
-        elements = res.json().get("elements", [])
-        osm_list = []
-        for el in elements:
-            tags = el.get("tags", {})
-            name = tags.get("name:ar") or tags.get("name") or tags.get("name:en")
-            if not name:
-                continue
-            lat = el.get("lat") or el.get("center", {}).get("lat")
-            lon = el.get("lon") or el.get("center", {}).get("lon")
-            
-            raw_city = tags.get("addr:city") or tags.get("addr:district") or ""
-            region = map_region_name(raw_city, lat, lon)
-            address = tags.get("addr:street") or tags.get("addr:full") or f"منطقة {region}"
-            phone = tags.get("phone") or tags.get("contact:phone") or tags.get("mobile") or ""
-            
-            osm_list.append({
-                "name": name.strip(),
-                "pharmacist": "",
-                "region": region,
-                "address": address.strip(),
-                "phone": phone.strip(),
-                "whatsapp": phone.strip(),
-                "lat": lat,
-                "lon": lon,
-                "isDuty": False,
-                "shift": "day"
-            })
-        return osm_list
-    except Exception as e:
-        print("OSM Error:", e)
-        return []
+    for url in OVERPASS_SERVERS:
+        try:
+            res = requests.post(url, data={"data": query}, timeout=50)
+            if res.status_code == 200:
+                elements = res.json().get("elements", [])
+                osm_list = []
+                for el in elements:
+                    tags = el.get("tags", {})
+                    name = tags.get("name:ar") or tags.get("name") or tags.get("name:en")
+                    if not name:
+                        continue
+                    lat = el.get("lat") or el.get("center", {}).get("lat")
+                    lon = el.get("lon") or el.get("center", {}).get("lon")
+                    
+                    raw_city = tags.get("addr:city") or tags.get("addr:district") or ""
+                    region = map_region_name(raw_city, lat, lon)
+                    address = tags.get("addr:street") or tags.get("addr:full") or f"منطقة {region}"
+                    phone = tags.get("phone") or tags.get("contact:phone") or tags.get("mobile") or ""
+                    
+                    osm_list.append({
+                        "name": name.strip(),
+                        "pharmacist": "",
+                        "region": region,
+                        "address": address.strip(),
+                        "phone": phone.strip(),
+                        "whatsapp": phone.strip(),
+                        "lat": lat,
+                        "lon": lon,
+                        "isDuty": False,
+                        "shift": "day"
+                    })
+                if osm_list:
+                    print(f"Fetched {len(osm_list)} pharmacies from {url}")
+                    return osm_list
+        except Exception as e:
+            print(f"Server {url} failed:", e)
+    return []
 
 def fetch_telegram_duty_text():
     try:
@@ -134,7 +141,8 @@ def main():
     norm_duty_text = normalize_name(duty_text)
     
     final_list = []
-    for norm_name, pharma in merged.items():
+    for idx, (norm_name, pharma) in enumerate(merged.items(), start=1):
+        pharma["id"] = idx
         if len(norm_name) >= 3 and norm_name in norm_duty_text:
             pharma["isDuty"] = True
             if not pharma.get("shift"):
