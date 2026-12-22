@@ -10,7 +10,7 @@
 :root{--blue:#0a192f;--blue2:#112240;--gold:#d4af37;--bg:#f4f7f6;--dark:#1e293b;--muted:#64748b;--green:#10b981;--red:#ef4444}
 *{box-sizing:border-box;margin:0;padding:0;font-family:'Tajawal',sans-serif}
 body{background:var(--bg);color:var(--dark);padding-bottom:130px}
-header{background:linear-gradient(135deg,var(--blue),var(--blue2));color:#fff;padding:42px 16px 14px 16px;position:sticky;top:0;z-index:100;box-shadow:0 4px 12px rgba(0,0,0,.15);display:flex;justify-content:space-between;align-items:center}
+header{background:linear-gradient(135deg,var(--blue),var(--blue2));color:#fff;padding:42px 16px 14px;position:sticky;top:0;z-index:100;box-shadow:0 4px 12px rgba(0,0,0,.15);display:flex;justify-content:space-between;align-items:center}
 .brand{display:flex;align-items:center;gap:10px}
 .tb-img-header{width:46px;height:46px;border-radius:11px;border:1.5px solid var(--gold);object-fit:cover;background:#fff}
 .app-title h1{font-size:16px;font-weight:800}
@@ -44,7 +44,7 @@ header{background:linear-gradient(135deg,var(--blue),var(--blue2));color:#fff;pa
 .card-actions{display:grid;grid-template-columns:repeat(auto-fit,minmax(80px,1fr));gap:6px}
 .action-btn{padding:8px 6px;border-radius:8px;text-decoration:none;font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center;gap:4px;border:none;cursor:pointer}
 .btn-call{background:#10b981;color:#fff}.btn-whatsapp{background:#25d366;color:#fff}.btn-map{background:#3b82f6;color:#fff}.btn-fb{background:#1877f2;color:#fff}.btn-share{background:#f1f5f9;color:var(--blue);border:1px solid #cbd5e1}
-footer{background:var(--blue);color:#fff;text-align:center;padding:10px;position:fixed;bottom:46px;width:100%;z-index:99;border-top:2px solid var(--gold);border-bottom:1px solid rgba(212,175,55,.3);display:flex;align-items:center;justify-content:center;gap:10px}
+footer{background:var(--blue);color:#fff;text-align:center;padding:10px;position:fixed;bottom:48px;width:100%;z-index:99;border-top:2px solid var(--gold);display:flex;align-items:center;justify-content:center;gap:10px}
 .tb-img-footer{width:30px;height:30px;border-radius:7px;border:1px solid var(--gold);object-fit:cover}
 footer p{font-size:12px}footer strong{color:var(--gold)}
 .modal{display:none;position:fixed;inset:0;background:rgba(0,0,0,.6);z-index:200;align-items:center;justify-content:center;padding:20px}
@@ -56,10 +56,7 @@ footer p{font-size:12px}footer strong{color:var(--gold)}
 </head>
 <body>
 <header>
-  <div class="brand">
-    <img src="app-logo.png" alt="Logo" class="tb-img-header">
-    <div class="app-title"><h1>دليل صيدليات طرطوس</h1><span>المناوبات والدليل الشامل</span></div>
-  </div>
+  <div class="brand"><img src="app-logo.png" alt="Logo" class="tb-img-header"><div class="app-title"><h1>دليل صيدليات طرطوس</h1><span>المناوبات والدليل الشامل</span></div></div>
   <button class="emergency-btn" onclick="openEmergency()"><i class="fas fa-ambulance"></i> طوارئ طرطوس</button>
 </header>
 <div class="container">
@@ -67,10 +64,7 @@ footer p{font-size:12px}footer strong{color:var(--gold)}
     <button class="tab-btn active" id="tab-duty" onclick="switchTab('duty')"><i class="fas fa-clock"></i> المناوبة اليوم</button>
     <button class="tab-btn" id="tab-all" onclick="switchTab('all')"><i class="fas fa-clinic-medical"></i> كل صيدليات طرطوس</button>
   </div>
-  <div class="status-bar">
-    <div class="date-info" id="today-date">جاري تحميل التاريخ...</div>
-    <button class="refresh-btn" onclick="syncData()"><i class="fas fa-sync-alt"></i> تحديث القائمة</button>
-  </div>
+  <div class="status-bar"><div class="date-info" id="today-date">جاري تحميل التاريخ...</div><button class="refresh-btn" onclick="syncData()"><i class="fas fa-sync-alt"></i> تحديث القائمة</button></div>
   <div class="shift-toggle" id="shift-controls">
     <button class="shift-btn active-day" id="btn-day" onclick="setShift('day')"><i class="fas fa-sun"></i> المناوبة النهارية</button>
     <button class="shift-btn" id="btn-night" onclick="setShift('night')"><i class="fas fa-moon"></i> المناوبة الليلية</button>
@@ -97,43 +91,29 @@ footer p{font-size:12px}footer strong{color:var(--gold)}
   </div>
 </div>
 <script>
-const FIREBASE_URL = const FIREBASE_URL = "data.json?t=" + Date.now();
-let pharmaciesData = [];
-let currentTab = 'duty', currentShift = 'day', selectedRegion = 'الكل';
-
+const DATA_URL = "data.json?t=" + Date.now();
+let pharmaciesData = [], currentTab = 'duty', currentShift = 'day', selectedRegion = 'الكل';
 function setTodayDate() {
   const today = new Date().toLocaleDateString('ar-SY', {weekday:'long', year:'numeric', month:'long', day:'numeric'});
   document.getElementById('today-date').innerHTML = `<i class="far fa-calendar-alt"></i> ${today}`;
   const h = new Date().getHours();
   setShift((h >= 17 || h < 8) ? 'night' : 'day');
 }
-
-async function loadPharmaciesFromCloud(showAlert = false) {
-  const list = document.getElementById('pharmacies-list');
-  const cached = localStorage.getItem('tartous_pharmacies_v4');
-  if (cached) {
-    pharmaciesData = JSON.parse(cached);
-    renderPharmacies();
-  } else {
-    list.innerHTML = `<div style="text-align:center;padding:30px;color:#0a192f;font-weight:700"><i class="fas fa-spinner fa-spin"></i> جاري جلب بيانات صيدليات طرطوس...</div>`;
-  }
-
+async function loadPharmacies(showAlert = false) {
+  const cached = localStorage.getItem('tartous_gh_v1');
+  if (cached) { pharmaciesData = JSON.parse(cached); renderPharmacies(); }
   try {
-    const response = await fetch(FIREBASE_URL);
-    const data = await response.json();
-    if (data) {
-      pharmaciesData = Array.isArray(data) ? data.filter(Boolean) : Object.values(data);
-      localStorage.setItem('tartous_pharmacies_v4', JSON.stringify(pharmaciesData));
+    const res = await fetch(DATA_URL);
+    const data = await res.json();
+    if (data && Array.isArray(data)) {
+      pharmaciesData = data;
+      localStorage.setItem('tartous_gh_v1', JSON.stringify(data));
       renderPharmacies();
-      if (showAlert) alert("✅ تم تحديث قائمة صيدليات طرطوس والمناوبات بنجاح!");
+      if (showAlert) alert("✅ تم تحديث القائمة بنجاح!");
     }
-  } catch (error) {
-    if (showAlert) alert("⚠️ تعذر الاتصال بالسيرفر؛ يتم عرض آخر قائمة محفوظة.");
-  }
+  } catch (e) { if (showAlert) alert("⚠️ يتم عرض النسخة المحفوظة."); }
 }
-
-function syncData() { loadPharmaciesFromCloud(true); }
-
+function syncData() { loadPharmacies(true); }
 function switchTab(t) {
   currentTab = t;
   document.getElementById('tab-duty').classList.toggle('active', t === 'duty');
@@ -141,70 +121,9 @@ function switchTab(t) {
   document.getElementById('shift-controls').style.display = (t === 'duty') ? 'flex' : 'none';
   renderPharmacies();
 }
-
 function setShift(s) {
   currentShift = s;
   document.getElementById('btn-day').className = s === 'day' ? 'shift-btn active-day' : 'shift-btn';
   document.getElementById('btn-night').className = s === 'night' ? 'shift-btn active-night' : 'shift-btn';
   renderPharmacies();
 }
-
-function filterRegion(r, b) {
-  selectedRegion = r;
-  document.querySelectorAll('.region-chip').forEach(c => c.classList.remove('active'));
-  b.classList.add('active');
-  renderPharmacies();
-}
-
-function sharePharmacy(n, r, a, p) {
-  const txt = `📍 *${n}* (${r})\nالعنوان: ${a}\nالهاتف: ${p}\n\nعبر تطبيق دليل صيدليات طرطوس - تيكنوبايت`;
-  if (navigator.share) { navigator.share({title:n, text:txt}); }
-  else { navigator.clipboard.writeText(txt); alert("تم نسخ بيانات الصيدلية!"); }
-}
-
-function renderPharmacies() {
-  const list = document.getElementById('pharmacies-list');
-  const q = document.getElementById('search-input').value.toLowerCase();
-  list.innerHTML = '';
-  const filtered = pharmaciesData.filter(p =>
-    ((currentTab === 'all') || (p.isDuty && p.shift === currentShift)) &&
-    ((selectedRegion === 'الكل') || (p.region === selectedRegion)) &&
-    (p.name.toLowerCase().includes(q) || p.pharmacist.toLowerCase().includes(q) || p.address.toLowerCase().includes(q))
-  );
-  if (!filtered.length) {
-    list.innerHTML = `<div style="text-align:center;padding:30px;color:#64748b">لا توجد صيدليات مطابقة لبحثك حالياً</div>`;
-    return;
-  }
-  filtered.forEach(p => {
-    const badge = p.isDuty ? `<span class="badge-duty">مناوبة اليوم</span>` : `<span class="badge-region">${p.region}</span>`;
-    const wa = p.whatsapp ? `<a href="https://wa.me{p.whatsapp}" target="_blank" class="action-btn btn-whatsapp"><i class="fab fa-whatsapp"></i> واتساب</a>` : '';
-    const fb = p.fbUrl ? `<a href="${p.fbUrl}" target="_blank" class="action-btn btn-fb"><i class="fab fa-facebook-f"></i> فيسبوك</a>` : '';
-    list.innerHTML += `
-      <div class="pharmacy-card ${p.isDuty ? 'on-duty' : ''}">
-        <div class="card-header">
-          <div><div class="pharmacy-name">${p.name}</div><small style="color:#64748b;font-weight:700">${p.pharmacist} • ${p.region}</small></div>
-          ${badge}
-        </div>
-        <div class="pharmacy-details">
-          <div><i class="fas fa-map-marker-alt"></i> ${p.address}</div>
-          <div><i class="fas fa-phone-alt"></i> ${p.phone}</div>
-        </div>
-        <div class="card-actions">
-          <a href="tel:${p.phone}" class="action-btn btn-call"><i class="fas fa-phone"></i> اتصال</a>
-          ${wa}
-          <a href="${p.mapUrl}" target="_blank" class="action-btn btn-map"><i class="fas fa-location-arrow"></i> الموقع</a>
-          ${fb}
-          <button onclick="sharePharmacy('${p.name}','${p.region}','${p.address}','${p.phone}')" class="action-btn btn-share"><i class="fas fa-share-alt"></i> مشاركة</button>
-        </div>
-      </div>`;
-  });
-}
-
-function openEmergency() { document.getElementById('emergency-modal').style.display = 'flex'; }
-function closeEmergency() { document.getElementById('emergency-modal').style.display = 'none'; }
-
-setTodayDate();
-loadPharmaciesFromCloud();
-</script>
-</body>
-</html>
