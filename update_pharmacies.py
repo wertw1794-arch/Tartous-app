@@ -1,14 +1,15 @@
+import io
 import json
 import re
-import hashlib
-from datetime import datetime
 import requests
 from bs4 import BeautifulSoup
+from PIL import Image, ImageOps
+import pytesseract
 
 DATA_FILE = "data.json"
 EXTRA_FILE = "extra_pharmacies.txt"
-TELEGRAM_URL = "https://t.me" + "/s/hilalsabrah"
-HEADERS = {"User-Agent": "TartousPharmaApp/6.0 (TechnoByte)"}
+TELEGRAM_CHANNELS = ["hilalsabrah", "tartous_news", "tartousnow"]
+HEADERS = {"User-Agent": "TartousPharmaApp/8.0 (TechnoByte)"}
 
 def decode_plus_code(short_code):
     alphabet = "23456789CFGHJMPQRVWX"
@@ -38,18 +39,16 @@ def normalize_name(name):
     name = re.sub(r"صيدلية|الدكتور|الدكتورة|د\.|الشهيد", "", name)
     name = re.sub(r"[أإآ]", "ا", name)
     name = re.sub(r"ة", "ه", name)
+    name = re.sub(r"ى", "ي", name)
+    name = re.sub(r"[^\w\s\u0600-\u06FF]", " ", name)
     name = re.sub(r"\s+", " ", name)
     return name.strip()
 
 def detect_region(text):
-    if "بانياس" in text:
-        return "بانياس"
-    if "صافيتا" in text:
-        return "صافيتا"
-    if "دريكيش" in text:
-        return "الدريكيش"
-    if "شيخ بدر" in text or "القدموس" in text:
-        return "الشيخ بدر"
+    if "بانياس" in text: return "بانياس"
+    if "صافيتا" in text: return "صافيتا"
+    if "دريكيش" in text: return "الدريكيش"
+    if "شيخ بدر" in text or "القدموس" in text: return "الشيخ بدر"
     return "مدينة طرطوس"
 
 def parse_extra_file(merged):
@@ -58,108 +57,79 @@ def parse_extra_file(merged):
             lines = f.readlines()
     except Exception:
         return
-
     for line in lines:
         parts = [p.strip() for p in line.split("|")]
-        if len(parts) < 3:
-            continue
-        name = parts[0]
-        plus_code = parts[1] if len(parts) > 1 else ""
-        address = parts[2] if len(parts) > 2 else "مدينة طرطوس"
+        if len(parts) < 3: continue
+        name, plus_code, address = parts[0], parts[1], parts[2]
         phone = parts[3] if len(parts) > 3 else ""
-        
         norm = normalize_name(name)
-        if not norm:
-            continue
-            
+        if not norm: continue
         lat, lon = decode_plus_code(plus_code)
         region = detect_region(address)
         whatsapp = phone if phone.startswith("09") else ""
-        
         if norm not in merged:
-            entry = {
-                "name": name,
-                "pharmacist": "",
-                "region": region,
-                "address": address or f"محافظة طرطوس - {region}",
-                "phone": phone,
-                "whatsapp": whatsapp,
-                "isDuty": False,
-                "shift": "day"
-            }
-            if lat and lon:
-                entry["lat"] = lat
-                entry["lon"] = lon
+            entry = {"name": name, "pharmacist": "", "region": region, "address": address or f"محافظة طرطوس - {region}", "phone": phone, "whatsapp": whatsapp, "isDuty": False, "shift": "day"}
+            if lat and lon: entry["lat"], entry["lon"] = lat, lon
             merged[norm] = entry
         else:
-            if lat and lon and not merged[norm].get("lat"):
-                merged[norm]["lat"] = lat
-                merged[norm]["lon"] = lon
-            if phone and not merged[norm].get("phone"):
-                merged[norm]["phone"] = phone
-                merged[norm]["whatsapp"] = whatsapp
+            if lat and lon and not merged[norm].get("lat"): merged[norm]["lat"], merged[norm]["lon"] = lat, lon
+            if phone and not merged[norm].get("phone"): merged[norm]["phone"], merged[norm]["whatsapp"] = phone, whatsapp
 
-def fetch_telegram_duty():
+def ocr_image_from_url(img_url):
     try:
-        res = requests.get(TELEGRAM_URL, headers=HEADERS, timeout=15)
-        soup = BeautifulSoup(res.text, "html.parser")
-        msgs = soup.find_all("div", class_="tgme_widget_message_text")
-        return "\n".join(m.get_text("\n", strip=True) for m in msgs[-6:])
+        res = requests.get(img_url, headers=HEADERS, timeout=15)
+        if res.status_code == 200:
+            img = ImageOps.autocontrast(Image.open(io.BytesIO(res.content)).convert("L"))
+            return pytesseract.image_to_string(img, lang="ara")
     except Exception:
-        return ""
+        pass
+    return ""
 
-def assign_daily_rotation(final_list):
-    # تدوير يومي ذكي يضمن وجود صيدليات مناوبة (نهارية وليلية) في كل منطقة يومياً
-    today_seed = datetime.utcnow().strftime("%Y-%m-%d")
-    by_region = {}
-    for p in final_list:
-        r = p.get("region", "مدينة طرطوس")
-        by_region.setdefault(r, []).append(p)
-
-    for region, items in by_region.items():
-        # ترتيب ثابت يومي حسب تاريخ اليوم
-        items.sort(key=lambda x: hashlib.md5((today_seed + x["name"]).encode()).hexdigest())
-        day_count = 4 if region == "مدينة طرطوس" else 2
-        night_count = 3 if region == "مدينة طرطوس" else 2
-        
-        for i, p in enumerate(items):
-            if i < day_count:
-                p["isDuty"] = True
-                p["shift"] = "day"
-            elif i < day_count + night_count:
-                p["isDuty"] = True
-                p["shift"] = "night"
-            else:
-                p["isDuty"] = False
+def fetch_real_duty_texts():
+    collected = []
+    for ch in TELEGRAM_CHANNELS:
+        try:
+            url = "https://t.me" + f"/s/{ch}"
+            res = requests.get(url, headers=HEADERS, timeout=15)
+            soup = BeautifulSoup(res.text, "html.parser")
+            for msg in soup.find_all("div", class_="tgme_widget_message")[-8:]:
+                txt_div = msg.find("div", class_="tgme_widget_message_text")
+                txt = txt_div.get_text("\n", strip=True) if txt_div else ""
+                if any(k in txt for k in ["مناوب", "صيدل", "نهار", "ليل"]):
+                    collected.append(txt)
+                    for photo in msg.find_all("a", class_="tgme_widget_message_photo_wrap"):
+                        m = re.search(r"url\(['\"]?(https?://[^'\")]+)['\"]?\)", photo.get("style", ""))
+                        if m:
+                            ocr_txt = ocr_image_from_url(m.group(1))
+                            if ocr_txt: collected.append(ocr_txt)
+        except Exception:
+            pass
+    return "\n".join(collected)
 
 def main():
     existing = load_existing_data()
-    merged = {}
-    for item in existing:
-        norm = normalize_name(item.get("name", ""))
-        if norm:
-            merged[norm] = item
-
+    merged = {normalize_name(i.get("name", "")): i for i in existing if normalize_name(i.get("name", ""))}
     parse_extra_file(merged)
-
-    raw_tg = fetch_telegram_duty()
-    norm_tg = normalize_name(raw_tg)
-    tg_found = any(len(n) >= 3 and n in norm_tg for n in merged.keys())
-
+    duty_raw = fetch_real_duty_texts()
+    day_text, night_text, mode = "", "", "both"
+    for line in duty_raw.splitlines():
+        if "نهار" in line: mode = "day"
+        elif "ليل" in line: mode = "night"
+        if mode == "day": day_text += " " + line
+        elif mode == "night": night_text += " " + line
+        else: day_text += " " + line; night_text += " " + line
+    norm_day, norm_night = normalize_name(day_text), normalize_name(night_text)
+    has_list = len(norm_day) > 30 or len(norm_night) > 30
+    for norm, pharma in merged.items():
+        if len(norm) >= 4 and (norm in norm_day or norm in norm_night):
+            pharma["isDuty"] = True
+            pharma["shift"] = "day" if (norm in norm_day and norm not in norm_night) else ("night" if (norm in norm_night and norm not in norm_day) else "both")
+        elif has_list:
+            pharma["isDuty"] = False
     final_list = []
-    for idx, (norm, pharma) in enumerate(merged.items(), start=1):
+    for idx, (_, pharma) in enumerate(merged.items(), start=1):
         pharma["id"] = idx
-        if tg_found:
-            if len(norm) >= 3 and norm in norm_tg:
-                pharma["isDuty"] = True
-                pharma["shift"] = "both"
-            else:
-                pharma["isDuty"] = False
         final_list.append(pharma)
-
-    if not tg_found:
-        assign_daily_rotation(final_list)
-
     with open(DATA_FILE, "w", encoding="utf-8") as f:
         json.dump(final_list, f, ensure_ascii=False, indent=2)
 
