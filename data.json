@@ -51,7 +51,7 @@
     "mapUrl": "https://google.com",
     "fbUrl": "",
     "isDuty": true,
-    "shift": "both"
+    "shift": "night"
   },
   {
     "id": 5,
@@ -94,7 +94,7 @@
     "mapUrl": "https://google.com",
     "fbUrl": "",
     "isDuty": true,
-    "shift": "both"
+    "shift": "night"
   },
   {
     "id": 8,
@@ -133,7 +133,7 @@
     "mapUrl": "https://google.com",
     "fbUrl": "",
     "isDuty": true,
-    "shift": "both"
+    "shift": "night"
   },
   {
     "id": 11,
@@ -185,7 +185,7 @@
     "mapUrl": "https://google.com",
     "fbUrl": "",
     "isDuty": true,
-    "shift": "both"
+    "shift": "night"
   },
   {
     "id": 15,
@@ -403,7 +403,7 @@
     "phone": "043327818",
     "whatsapp": "",
     "isDuty": true,
-    "shift": "both",
+    "shift": "night",
     "id": 31,
     "lat": 40.88525,
     "lon": -83.118497
@@ -416,7 +416,7 @@
     "phone": "",
     "whatsapp": "",
     "isDuty": true,
-    "shift": "both",
+    "shift": "night",
     "id": 32,
     "lat": 40.8955,
     "lon": -83.11862
@@ -429,7 +429,7 @@
     "phone": "",
     "whatsapp": "",
     "isDuty": true,
-    "shift": "both",
+    "shift": "night",
     "id": 33
   },
   {
@@ -440,7 +440,7 @@
     "phone": "",
     "whatsapp": "",
     "isDuty": true,
-    "shift": "both",
+    "shift": "night",
     "id": 34
   },
   {
@@ -451,7 +451,7 @@
     "phone": "",
     "whatsapp": "",
     "isDuty": true,
-    "shift": "both",
+    "shift": "night",
     "id": 35
   },
   {
@@ -462,7 +462,7 @@
     "phone": "",
     "whatsapp": "",
     "isDuty": true,
-    "shift": "both",
+    "shift": "night",
     "id": 36
   },
   {
@@ -473,7 +473,7 @@
     "phone": "",
     "whatsapp": "",
     "isDuty": true,
-    "shift": "both",
+    "shift": "night",
     "id": 37
   },
   {
@@ -484,7 +484,7 @@
     "phone": "",
     "whatsapp": "",
     "isDuty": true,
-    "shift": "both",
+    "shift": "day",
     "id": 38
   },
   {
@@ -495,7 +495,7 @@
     "phone": "",
     "whatsapp": "",
     "isDuty": true,
-    "shift": "both",
+    "shift": "day",
     "id": 39
   },
   {
@@ -506,7 +506,7 @@
     "phone": "",
     "whatsapp": "",
     "isDuty": true,
-    "shift": "both",
+    "shift": "day",
     "id": 40
   },
   {
@@ -517,7 +517,7 @@
     "phone": "",
     "whatsapp": "",
     "isDuty": true,
-    "shift": "both",
+    "shift": "day",
     "id": 41
   },
   {
@@ -528,7 +528,7 @@
     "phone": "",
     "whatsapp": "",
     "isDuty": true,
-    "shift": "both",
+    "shift": "day",
     "id": 42
   },
   {
@@ -539,7 +539,7 @@
     "phone": "",
     "whatsapp": "",
     "isDuty": true,
-    "shift": "both",
+    "shift": "day",
     "id": 43
   },
   {
@@ -550,7 +550,7 @@
     "phone": "",
     "whatsapp": "",
     "isDuty": true,
-    "shift": "both",
+    "shift": "night",
     "id": 44,
     "lat": 40.901505,
     "lon": -83.107623
@@ -563,7 +563,7 @@
     "phone": "",
     "whatsapp": "",
     "isDuty": true,
-    "shift": "both",
+    "shift": "night",
     "id": 45
   },
   {
@@ -574,7 +574,7 @@
     "phone": "",
     "whatsapp": "",
     "isDuty": true,
-    "shift": "both",
+    "shift": "night",
     "id": 46,
     "lat": 40.874376,
     "lon": -83.11562
@@ -587,7 +587,7 @@
     "phone": "",
     "whatsapp": "",
     "isDuty": true,
-    "shift": "both",
+    "shift": "night",
     "id": 47
   },
   {
@@ -598,7 +598,7 @@
     "phone": "",
     "whatsapp": "",
     "isDuty": true,
-    "shift": "both",
+    "shift": "night",
     "id": 48
   },
   {
@@ -609,7 +609,7 @@
     "phone": "",
     "whatsapp": "",
     "isDuty": true,
-    "shift": "both",
+    "shift": "night",
     "id": 49
   },
   {
@@ -631,7 +631,7 @@
     "phone": "",
     "whatsapp": "",
     "isDuty": true,
-    "shift": "both",
+    "shift": "night",
     "id": 51
   },
   {
@@ -861,7 +861,7 @@
     "phone": "",
     "whatsapp": "",
     "isDuty": true,
-    "shift": "both",
+    "shift": "night",
     "id": 69,
     "lat": 40.885629,
     "lon": -83.115997
@@ -1041,7 +1041,7 @@
     "phone": "",
     "whatsapp": "",
     "isDuty": true,
-    "shift": "both",
+    "shift": "night",
     "id": 83,
     "lat": 40.88825,
     "lon": -83.117748
@@ -1344,7 +1344,7 @@
     "address": "محافظة طرطوس - مدينة طرطوس",
     "phone": "",
     "whatsapp": "",
-    "isDuty": true,
+    "isDuty": false,
     "shift": "both",
     "id": 107,
     "lat": 40.881879,
@@ -1911,7 +1911,7 @@
     "phone": "",
     "whatsapp": "",
     "isDuty": true,
-    "shift": "both",
+    "shift": "night",
     "id": 151,
     "lat": 40.907505,
     "lon": -83.082623
@@ -2981,7 +2981,7 @@
     "address": "محافظة طرطوس - بانياس",
     "phone": "0962071170",
     "whatsapp": "0962071170",
-    "isDuty": true,
+    "isDuty": false,
     "shift": "both",
     "id": 234,
     "lat": 40.199004,
@@ -3099,7 +3099,7 @@
     "phone": "",
     "whatsapp": "",
     "isDuty": true,
-    "shift": "both",
+    "shift": "day",
     "id": 243,
     "lat": 40.193629,
     "lon": -83.040125
@@ -3458,7 +3458,7 @@
     "address": "محافظة طرطوس - الشيخ بدر",
     "phone": "",
     "whatsapp": "",
-    "isDuty": true,
+    "isDuty": false,
     "shift": "both",
     "id": 271,
     "lat": 40.989,
@@ -4014,7 +4014,7 @@
     "phone": "",
     "whatsapp": "",
     "isDuty": true,
-    "shift": "both",
+    "shift": "night",
     "id": 314,
     "lat": 40.843252,
     "lon": -83.842997
@@ -4976,7 +4976,7 @@
     "lat": 34.8778467,
     "lon": 35.8940859,
     "isDuty": true,
-    "shift": "both",
+    "shift": "night",
     "id": 388
   },
   {
@@ -5534,7 +5534,7 @@
     "whatsapp": "",
     "lat": 34.9090368,
     "lon": 35.9291691,
-    "isDuty": true,
+    "isDuty": false,
     "shift": "both",
     "id": 431
   },
@@ -5639,7 +5639,7 @@
     "lat": 35.0975607,
     "lon": 36.1968997,
     "isDuty": true,
-    "shift": "both",
+    "shift": "night",
     "id": 439
   },
   {
@@ -6250,7 +6250,7 @@
     "lat": 34.7100285,
     "lon": 36.3710261,
     "isDuty": true,
-    "shift": "both",
+    "shift": "night",
     "id": 486
   },
   {
@@ -6261,7 +6261,7 @@
     "phone": "043322104",
     "whatsapp": "",
     "isDuty": true,
-    "shift": "both",
+    "shift": "night",
     "id": 487
   },
   {
