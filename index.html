@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
 <title>دليل صيدليات طرطوس | تيكنوبايت</title>
-<link rel="manifest" href="manifest.json?v=4">
+<link rel="manifest" href="manifest.json?v=5">
 <style>
 :root{--blue:#0a192f;--blue2:#112240;--gold:#d4af37;--bg:#f4f7f6;--dark:#1e293b;--muted:#64748b;--green:#10b981;--red:#ef4444}
 *{box-sizing:border-box;margin:0;padding:0;font-family:system-ui,-apple-system,sans-serif}
@@ -22,10 +22,11 @@ header{background:linear-gradient(135deg,var(--blue),var(--blue2));color:#fff;pa
 .status-bar{background:#fff;padding:10px 14px;border-radius:12px;margin-bottom:12px;display:flex;justify-content:space-between;align-items:center;border-right:4px solid var(--gold)}
 .date-info{font-size:13px;font-weight:700;color:var(--blue)}
 .refresh-btn{background:#f1f5f9;border:1px solid #cbd5e1;padding:6px 10px;border-radius:8px;font-size:12px;font-weight:700;color:var(--blue);cursor:pointer}
-.shift-toggle{display:flex;gap:8px;margin-bottom:14px}
+.shift-toggle{display:flex;gap:8px;margin-bottom:10px}
 .shift-btn{flex:1;padding:9px;border:2px solid #cbd5e1;background:#fff;border-radius:10px;font-weight:700;cursor:pointer;font-size:13px}
 .shift-btn.active-day{border-color:#f59e0b;background:#fef3c7;color:#b45309}
 .shift-btn.active-night{border-color:var(--blue);background:var(--blue);color:var(--gold)}
+.shift-banner{background:#fffbeb;border:1px solid #fcd34d;color:#92400e;padding:8px 12px;border-radius:10px;font-size:12px;font-weight:700;margin-bottom:12px;text-align:center}
 .search-box input{width:100%;padding:11px 14px;border:1px solid #cbd5e1;border-radius:12px;font-size:14px;outline:none;margin-bottom:10px}
 .regions-filter{display:flex;gap:7px;overflow-x:auto;padding-bottom:8px;margin-bottom:12px}
 .region-chip{padding:6px 13px;background:#fff;border:1px solid #cbd5e1;border-radius:20px;font-size:12px;font-weight:700;white-space:nowrap;cursor:pointer}
@@ -65,6 +66,7 @@ footer p{font-size:12px}footer strong{color:var(--gold)}
     <button class="shift-btn active-day" id="btn-day" onclick="setShift('day')">☀️ المناوبة النهارية</button>
     <button class="shift-btn" id="btn-night" onclick="setShift('night')">🌙 المناوبة الليلية</button>
   </div>
+  <div class="shift-banner" id="shift-time-banner">⏰ وقت المناوبة النهارية: من الساعة 8:30 صباحاً حتى 5:00 مساءً</div>
   <div class="search-box"><input type="text" id="search-input" placeholder="🔍 ابحث باسم الصيدلية، الصيدلاني، أو الشارع..." onkeyup="renderPharmacies()"></div>
   <div class="regions-filter">
     <button class="region-chip active" onclick="filterRegion('الكل',this)">الكل</button>
@@ -87,17 +89,24 @@ footer p{font-size:12px}footer strong{color:var(--gold)}
   </div>
 </div>
 <script>
-const DATA_URL = "data.json?t=" + Date.now();
+const GH_BASE = "https://wertw1794-arch.github" + ".io/Tartous-app/";
+const DATA_URL = GH_BASE + "data.json?t=" + Date.now();
 let pharmaciesData = [], currentTab = 'duty', currentShift = 'day', selectedRegion = 'الكل';
 function setTodayDate() {
   const today = new Date().toLocaleDateString('ar-SY', {weekday:'long', year:'numeric', month:'long', day:'numeric'});
   document.getElementById('today-date').innerHTML = `📅 ${today}`;
-  const h = new Date().getHours();
-  setShift((h >= 17 || h < 8) ? 'night' : 'day');
+  setShift('day');
 }
 async function loadPharmacies(showAlert = false) {
   const cached = localStorage.getItem('tartous_gh_v1');
   if (cached) { pharmaciesData = JSON.parse(cached); renderPharmacies(); }
+  else {
+    try {
+      const localRes = await fetch("data.json");
+      const localData = await localRes.json();
+      if (Array.isArray(localData)) { pharmaciesData = localData; renderPharmacies(); }
+    } catch (e) {}
+  }
   const c = new AbortController(), t = setTimeout(() => c.abort(), 5000);
   try {
     const res = await fetch(DATA_URL, { signal: c.signal });
@@ -107,8 +116,23 @@ async function loadPharmacies(showAlert = false) {
   } catch (e) { if (showAlert) alert("⚠️ يتم عرض النسخة المحفوظة حالياً."); }
 }
 function syncData() { loadPharmacies(true); }
-function switchTab(t) { currentTab = t; document.getElementById('tab-duty').classList.toggle('active', t === 'duty'); document.getElementById('tab-all').classList.toggle('active', t === 'all'); document.getElementById('shift-controls').style.display = (t === 'duty') ? 'flex' : 'none'; renderPharmacies(); }
-function setShift(s) { currentShift = s; document.getElementById('btn-day').className = s === 'day' ? 'shift-btn active-day' : 'shift-btn'; document.getElementById('btn-night').className = s === 'night' ? 'shift-btn active-night' : 'shift-btn'; renderPharmacies(); }
+function switchTab(t) {
+  currentTab = t;
+  document.getElementById('tab-duty').classList.toggle('active', t === 'duty');
+  document.getElementById('tab-all').classList.toggle('active', t === 'all');
+  document.getElementById('shift-controls').style.display = (t === 'duty') ? 'flex' : 'none';
+  document.getElementById('shift-time-banner').style.display = (t === 'duty') ? 'block' : 'none';
+  renderPharmacies();
+}
+function setShift(s) {
+  currentShift = s;
+  document.getElementById('btn-day').className = s === 'day' ? 'shift-btn active-day' : 'shift-btn';
+  document.getElementById('btn-night').className = s === 'night' ? 'shift-btn active-night' : 'shift-btn';
+  document.getElementById('shift-time-banner').innerHTML = (s === 'day')
+    ? '⏰ وقت المناوبة النهارية: من الساعة 8:30 صباحاً حتى 5:00 مساءً'
+    : '⏰ وقت المناوبة الليلية: من الساعة 5:00 مساءً حتى 8:30 صباحاً';
+  renderPharmacies();
+}
 function filterRegion(r, b) { selectedRegion = r; document.querySelectorAll('.region-chip').forEach(c => c.classList.remove('active')); b.classList.add('active'); renderPharmacies(); }
 function sharePharmacy(n, r, a, p) {
   const txt = `📍 *${n}* (${r})\nالعنوان: ${a}\nالهاتف: ${p || 'غير متوفر'}\n\nعبر تطبيق دليل صيدليات طرطوس - تيكنوبايت`;
@@ -117,7 +141,7 @@ function sharePharmacy(n, r, a, p) {
 function renderPharmacies() {
   const list = document.getElementById('pharmacies-list'), q = document.getElementById('search-input').value.toLowerCase();
   list.innerHTML = '';
-  const filtered = pharmaciesData.filter(p => ((currentTab === 'all') || (p.isDuty && p.shift === currentShift)) && ((selectedRegion === 'الكل') || (p.region === selectedRegion)) && ((p.name || '').toLowerCase().includes(q) || (p.pharmacist || '').toLowerCase().includes(q) || (p.address || '').toLowerCase().includes(q)));
+  const filtered = pharmaciesData.filter(p => ((currentTab === 'all') || (p.isDuty && (p.shift === currentShift || p.shift === 'both' || !p.shift))) && ((selectedRegion === 'الكل') || (p.region === selectedRegion)) && ((p.name || '').toLowerCase().includes(q) || (p.pharmacist || '').toLowerCase().includes(q) || (p.address || '').toLowerCase().includes(q)));
   if (!filtered.length) { list.innerHTML = `<div style="text-align:center;padding:30px;color:#64748b">لا توجد صيدليات مطابقة</div>`; return; }
   filtered.forEach(p => {
     const badge = p.isDuty ? `<span class="badge-duty">مناوبة اليوم</span>` : `<span class="badge-region">${p.region || 'طرطوس'}</span>`;
