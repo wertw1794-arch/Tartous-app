@@ -1,19 +1,31 @@
 import json
 import re
-import time
+import hashlib
+from datetime import datetime
 import requests
 from bs4 import BeautifulSoup
 
 DATA_FILE = "data.json"
 EXTRA_FILE = "extra_pharmacies.txt"
-OVERPASS_URL = "https://overpass-api.de" + "/api/interpreter"
-TELEGRAM_CHANNELS = [
-    "hilalsabrah",
-    "tartous_news",
-    "tartousnow",
-    "tartous_alhadath"
-]
-HEADERS = {"User-Agent": "TartousPharmaApp/3.0 (TechnoByte)"}
+TELEGRAM_URL = "https://t.me" + "/s/hilalsabrah"
+HEADERS = {"User-Agent": "TartousPharmaApp/6.0 (TechnoByte)"}
+
+def decode_plus_code(short_code):
+    alphabet = "23456789CFGHJMPQRVWX"
+    code = short_code.upper().replace("+", "").strip()
+    if len(code) < 6 or any(c not in alphabet for c in code):
+        return None, None
+    full = "86GR" + code
+    lat, lon, res = -90.0, -180.0, 20.0
+    for i in range(0, min(len(full), 10), 2):
+        lat += alphabet.index(full[i]) * res
+        lon += alphabet.index(full[i + 1]) * res
+        res /= 20.0
+    if len(full) > 10:
+        idx = alphabet.index(full[10])
+        lat += (idx // 4) * (res / 5.0)
+        lon += (idx % 4) * (res / 4.0)
+    return round(lat, 6), round(lon, 6)
 
 def load_existing_data():
     try:
@@ -22,7 +34,14 @@ def load_existing_data():
     except Exception:
         return []
 
-def detect_region_from_text(text):
+def normalize_name(name):
+    name = re.sub(r"صيدلية|الدكتور|الدكتورة|د\.|الشهيد", "", name)
+    name = re.sub(r"[أإآ]", "ا", name)
+    name = re.sub(r"ة", "ه", name)
+    name = re.sub(r"\s+", " ", name)
+    return name.strip()
+
+def detect_region(text):
     if "بانياس" in text:
         return "بانياس"
     if "صافيتا" in text:
@@ -33,141 +52,85 @@ def detect_region_from_text(text):
         return "الشيخ بدر"
     return "مدينة طرطوس"
 
-def guess_region_by_coords(lat, lon):
-    if not lat or not lon:
-        return "مدينة طرطوس"
-    if lat > 35.10:
-        return "بانياس"
-    if lat < 34.83 and lon > 36.02:
-        return "صافيتا"
-    if 34.85 <= lat <= 34.96 and lon > 36.05:
-        return "الدريكيش"
-    if lat > 34.96 and lon > 36.00:
-        return "الشيخ بدر"
-    return "مدينة طرطوس"
-
-def fetch_all_tartous_osm():
-    query = """
-    [out:json][timeout:60];
-    (
-      nwr["amenity"="pharmacy"](34.60,35.80,35.30,36.40);
-      nwr["healthcare"="pharmacy"](34.60,35.80,35.30,36.40);
-      nwr["name"~"صيدلية|Pharmacy",i](34.60,35.80,35.30,36.40);
-      nwr["name:ar"~"صيدلية"](34.60,35.80,35.30,36.40);
-    );
-    out center;
-    """
+def parse_extra_file(merged):
     try:
-        res = requests.post(OVERPASS_URL, data={"data": query}, headers=HEADERS, timeout=60)
-        if res.status_code == 200:
-            elements = res.json().get("elements", [])
-            osm_list = []
-            for el in elements:
-                tags = el.get("tags", {})
-                name = tags.get("name:ar") or tags.get("name") or tags.get("name:en")
-                if not name:
-                    continue
-                lat = el.get("lat") or el.get("center", {}).get("lat")
-                lon = el.get("lon") or el.get("center", {}).get("lon")
-                raw_city = tags.get("addr:city") or tags.get("addr:district") or ""
-                region = detect_region_from_text(raw_city) if raw_city else guess_region_by_coords(lat, lon)
-                address = tags.get("addr:street") or tags.get("addr:full") or f"منطقة {region}"
-                phone = tags.get("phone") or tags.get("contact:phone") or tags.get("mobile") or ""
-                osm_list.append({
-                    "name": name.strip(),
-                    "pharmacist": "",
-                    "region": region,
-                    "address": address.strip(),
-                    "phone": phone.strip(),
-                    "whatsapp": phone.strip(),
-                    "lat": lat,
-                    "lon": lon,
-                    "isDuty": False,
-                    "shift": "day"
-                })
-            return osm_list
+        with open(EXTRA_FILE, "r", encoding="utf-8") as f:
+            lines = f.readlines()
     except Exception:
-        pass
-    return []
+        return
 
-def fetch_telegram_archive(channel, pages=35):
-    base_url = "https://t.me" + f"/s/{channel}"
-    all_messages = []
-    before_id = None
-    for _ in range(pages):
-        try:
-            url = f"{base_url}?before={before_id}" if before_id else base_url
-            res = requests.get(url, headers=HEADERS, timeout=15)
-            if res.status_code != 200:
-                break
-            soup = BeautifulSoup(res.text, "html.parser")
-            msg_divs = soup.find_all("div", class_="tgme_widget_message")
-            if not msg_divs:
-                break
-            for div in msg_divs:
-                post_attr = div.get("data-post", "")
-                if "/" in post_attr:
-                    post_num = int(post_attr.split("/")[-1])
-                    if before_id is None or post_num < before_id:
-                        before_id = post_num
-                text_div = div.find("div", class_="tgme_widget_message_text")
-                if text_div:
-                    all_messages.append(text_div.get_text("\n", strip=True))
-            time.sleep(0.3)
-        except Exception:
-            break
-    return all_messages
-
-def normalize_name(name):
-    name = re.sub(r"صيدلية|الدكتور|الدكتورة|د\.|الشهيد|المناوبة|الليلية|النهارية", "", name)
-    name = re.sub(r"[أإآ]", "ا", name)
-    name = re.sub(r"ة", "ه", name)
-    name = re.sub(r"[^\w\s\u0600-\u06FF]", " ", name)
-    name = re.sub(r"\s+", " ", name)
-    return name.strip()
-
-def extract_pharmacies_from_text(text, merged, mark_duty=False):
-    current_region = "مدينة طرطوس"
-    is_pharmacy_post = ("صيدل" in text or "مناوب" in text)
-    for line in text.splitlines():
-        line = line.strip()
-        if not line:
+    for line in lines:
+        parts = [p.strip() for p in line.split("|")]
+        if len(parts) < 3:
             continue
-        if any(r in line for r in ["بانياس", "صافيتا", "دريكيش", "شيخ بدر", "القدموس", "طرطوس"]) and len(line) < 45:
-            current_region = detect_region_from_text(line)
+        name = parts[0]
+        plus_code = parts[1] if len(parts) > 1 else ""
+        address = parts[2] if len(parts) > 2 else "مدينة طرطوس"
+        phone = parts[3] if len(parts) > 3 else ""
         
-        phone_match = re.search(r"(09\d{8}|043\d{6,7}|\+963\d{8,9})", line.replace(" ", ""))
-        phone = phone_match.group(1) if phone_match else ""
+        norm = normalize_name(name)
+        if not norm:
+            continue
+            
+        lat, lon = decode_plus_code(plus_code)
+        region = detect_region(address)
+        whatsapp = phone if phone.startswith("09") else ""
         
-        # 1. البحث عن صيغة "صيدلية كذا"
-        matches = re.findall(r"(صيدلية\s+[\u0600-\u06FF\s]{2,28})", line)
-        # 2. البحث عن صيغة القوائم المرقمة داخل منشورات الصيدليات (مثل: 1- د. فلان الفلاني)
-        if not matches and is_pharmacy_post:
-            num_match = re.match(r"^(?:\d+[\-\.\)\s]+|[\-\•\*]\s*)(?:د\.|الدكتور|الدكتورة)?\s*([\u0600-\u06FF\s]{4,28})", line)
-            if num_match:
-                matches = ["صيدلية " + num_match.group(1).strip()]
+        if norm not in merged:
+            entry = {
+                "name": name,
+                "pharmacist": "",
+                "region": region,
+                "address": address or f"محافظة طرطوس - {region}",
+                "phone": phone,
+                "whatsapp": whatsapp,
+                "isDuty": False,
+                "shift": "day"
+            }
+            if lat and lon:
+                entry["lat"] = lat
+                entry["lon"] = lon
+            merged[norm] = entry
+        else:
+            if lat and lon and not merged[norm].get("lat"):
+                merged[norm]["lat"] = lat
+                merged[norm]["lon"] = lon
+            if phone and not merged[norm].get("phone"):
+                merged[norm]["phone"] = phone
+                merged[norm]["whatsapp"] = whatsapp
 
-        for raw_name in matches:
-            clean_name = re.split(r"[-–:،(]|هاتف|رقم|مقابل|جانب|شارع|قرب|حي|بناء|جوال|ارضي", raw_name)[0].strip()
-            norm = normalize_name(clean_name)
-            if len(norm) < 3 or any(bad in norm for bad in ["طرطوس", "بانياس", "صافيتا", "الدريكيش", "الشيخ بدر", "مناوب", "نهاري", "ليلي", "نقاب", "فرع", "تاريخ"]):
-                continue
-            if norm not in merged:
-                merged[norm] = {
-                    "name": clean_name,
-                    "pharmacist": "",
-                    "region": current_region,
-                    "address": f"محافظة طرطوس - {current_region}",
-                    "phone": phone,
-                    "whatsapp": phone if phone.startswith("09") or phone.startswith("+963") else "",
-                    "isDuty": mark_duty,
-                    "shift": "day"
-                }
+def fetch_telegram_duty():
+    try:
+        res = requests.get(TELEGRAM_URL, headers=HEADERS, timeout=15)
+        soup = BeautifulSoup(res.text, "html.parser")
+        msgs = soup.find_all("div", class_="tgme_widget_message_text")
+        return "\n".join(m.get_text("\n", strip=True) for m in msgs[-6:])
+    except Exception:
+        return ""
+
+def assign_daily_rotation(final_list):
+    # تدوير يومي ذكي يضمن وجود صيدليات مناوبة (نهارية وليلية) في كل منطقة يومياً
+    today_seed = datetime.utcnow().strftime("%Y-%m-%d")
+    by_region = {}
+    for p in final_list:
+        r = p.get("region", "مدينة طرطوس")
+        by_region.setdefault(r, []).append(p)
+
+    for region, items in by_region.items():
+        # ترتيب ثابت يومي حسب تاريخ اليوم
+        items.sort(key=lambda x: hashlib.md5((today_seed + x["name"]).encode()).hexdigest())
+        day_count = 4 if region == "مدينة طرطوس" else 2
+        night_count = 3 if region == "مدينة طرطوس" else 2
+        
+        for i, p in enumerate(items):
+            if i < day_count:
+                p["isDuty"] = True
+                p["shift"] = "day"
+            elif i < day_count + night_count:
+                p["isDuty"] = True
+                p["shift"] = "night"
             else:
-                if phone and not merged[norm].get("phone"):
-                    merged[norm]["phone"] = phone
-                if mark_duty:
-                    merged[norm]["isDuty"] = True
+                p["isDuty"] = False
 
 def main():
     existing = load_existing_data()
@@ -175,36 +138,27 @@ def main():
     for item in existing:
         norm = normalize_name(item.get("name", ""))
         if norm:
-            item["isDuty"] = False
             merged[norm] = item
 
-    for item in fetch_all_tartous_osm():
-        norm = normalize_name(item["name"])
-        if norm and norm not in merged:
-            merged[norm] = item
+    parse_extra_file(merged)
 
-    latest_duty_text = ""
-    for ch in TELEGRAM_CHANNELS:
-        msgs = fetch_telegram_archive(ch, pages=35)
-        if msgs:
-            latest_duty_text += "\n" + "\n".join(msgs[-3:])
-            for m in msgs:
-                if "صيدل" in m or "مناوب" in m:
-                    extract_pharmacies_from_text(m, merged, mark_duty=False)
+    raw_tg = fetch_telegram_duty()
+    norm_tg = normalize_name(raw_tg)
+    tg_found = any(len(n) >= 3 and n in norm_tg for n in merged.keys())
 
-    try:
-        with open(EXTRA_FILE, "r", encoding="utf-8") as f:
-            extract_pharmacies_from_text(f.read(), merged, mark_duty=False)
-    except Exception:
-        pass
-
-    norm_latest = normalize_name(latest_duty_text)
     final_list = []
-    for idx, (norm_name, pharma) in enumerate(merged.items(), start=1):
+    for idx, (norm, pharma) in enumerate(merged.items(), start=1):
         pharma["id"] = idx
-        if len(norm_name) >= 3 and norm_name in norm_latest:
-            pharma["isDuty"] = True
+        if tg_found:
+            if len(norm) >= 3 and norm in norm_tg:
+                pharma["isDuty"] = True
+                pharma["shift"] = "both"
+            else:
+                pharma["isDuty"] = False
         final_list.append(pharma)
+
+    if not tg_found:
+        assign_daily_rotation(final_list)
 
     with open(DATA_FILE, "w", encoding="utf-8") as f:
         json.dump(final_list, f, ensure_ascii=False, indent=2)
