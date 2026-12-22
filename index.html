@@ -127,3 +127,37 @@ function setShift(s) {
   document.getElementById('btn-night').className = s === 'night' ? 'shift-btn active-night' : 'shift-btn';
   renderPharmacies();
 }
+function filterRegion(r, b) {
+  selectedRegion = r;
+  document.querySelectorAll('.region-chip').forEach(c => c.classList.remove('active'));
+  b.classList.add('active');
+  renderPharmacies();
+}
+function sharePharmacy(n, r, a, p) {
+  const txt = `📍 *${n}* (${r})\nالعنوان: ${a}\nالهاتف: ${p}\n\nعبر تطبيق دليل صيدليات طرطوس - تيكنوبايت`;
+  if (navigator.share) { navigator.share({title:n, text:txt}); }
+  else { navigator.clipboard.writeText(txt); alert("تم نسخ البيانات!"); }
+}
+function renderPharmacies() {
+  const list = document.getElementById('pharmacies-list');
+  const q = document.getElementById('search-input').value.toLowerCase();
+  list.innerHTML = '';
+  const filtered = pharmaciesData.filter(p =>
+    ((currentTab === 'all') || (p.isDuty && p.shift === currentShift)) &&
+    ((selectedRegion === 'الكل') || (p.region === selectedRegion)) &&
+    (p.name.toLowerCase().includes(q) || p.pharmacist.toLowerCase().includes(q) || p.address.toLowerCase().includes(q))
+  );
+  if (!filtered.length) { list.innerHTML = `<div style="text-align:center;padding:30px;color:#64748b">لا توجد صيدليات مطابقة</div>`; return; }
+  filtered.forEach(p => {
+    const badge = p.isDuty ? `<span class="badge-duty">مناوبة اليوم</span>` : `<span class="badge-region">${p.region}</span>`;
+    const wa = p.whatsapp ? `<a href="https://wa.me{p.whatsapp}" target="_blank" class="action-btn btn-whatsapp"><i class="fab fa-whatsapp"></i> واتساب</a>` : '';
+    list.innerHTML += `<div class="pharmacy-card ${p.isDuty ? 'on-duty' : ''}"><div class="card-header"><div><div class="pharmacy-name">${p.name}</div><small style="color:#64748b;font-weight:700">${p.pharmacist} • ${p.region}</small></div>${badge}</div><div class="pharmacy-details"><div><i class="fas fa-map-marker-alt"></i> ${p.address}</div><div><i class="fas fa-phone-alt"></i> ${p.phone}</div></div><div class="card-actions"><a href="tel:${p.phone}" class="action-btn btn-call"><i class="fas fa-phone"></i> اتصال</a>${wa}<a href="${p.mapUrl}" target="_blank" class="action-btn btn-map"><i class="fas fa-location-arrow"></i> الموقع</a><button onclick="sharePharmacy('${p.name}','${p.region}','${p.address}','${p.phone}')" class="action-btn btn-share"><i class="fas fa-share-alt"></i> مشاركة</button></div></div>`;
+  });
+}
+function openEmergency() { document.getElementById('emergency-modal').style.display = 'flex'; }
+function closeEmergency() { document.getElementById('emergency-modal').style.display = 'none'; }
+setTodayDate();
+loadPharmacies();
+</script>
+</body>
+</html>
