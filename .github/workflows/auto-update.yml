@@ -1,0 +1,34 @@
+name: Auto Update Tartous Pharmacies
+
+on:
+  schedule:
+    - cron: '0 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-data:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: pip install requests beautifulsoup4
+
+      - name: Run update script
+        run: python update_pharmacies.py
+
+      - name: Commit and push updated data.json
+        run: |
+          git config --global user.name "TechnoByte Bot"
+          git config --global user.email "bot@technobyte.sy"
+          git add data.json
+          git diff --quiet && git diff --staged --quiet || (git commit -m "تحديث تلقائي للصيدليات والمناوبات" && git push)
