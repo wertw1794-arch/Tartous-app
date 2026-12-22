@@ -26,10 +26,12 @@ jobs:
       - name: Build TWA APK
         run: |
           mkdir app-build && cd app-build
-          cat << 'EOF' > twa-manifest.json
+          HOST="wertw1794-arch.github.io"
+          BASE="https://$HOST/Tartous-app"
+          cat << EOF > twa-manifest.json
           {
             "packageId": "sy.technobyte.tartouspharma",
-            "host": "wertw1794-arch.github.io",
+            "host": "$HOST",
             "name": "دليل صيدليات طرطوس",
             "launcherName": "صيدليات طرطوس",
             "display": "standalone",
@@ -38,7 +40,7 @@ jobs:
             "backgroundColor": "#0A192F",
             "enableNotifications": false,
             "startUrl": "/Tartous-app/index.html",
-            "iconUrl": "https://github.io",
+            "iconUrl": "$BASE/app-logo.png",
             "splashScreenFadeOutDuration": 200,
             "signingKey": {
               "path": "../android.keystore",
@@ -48,7 +50,7 @@ jobs:
             "appVersionName": "1.0.0",
             "shortcuts": [],
             "generatorApp": "bubblewrap-cli",
-            "webManifestUrl": "https://github.io",
+            "webManifestUrl": "$BASE/manifest.json",
             "fallbackType": "customtabs",
             "features": {},
             "alphaDependencies": {
@@ -57,7 +59,7 @@ jobs:
             "enableSiteSettingsShortcut": true,
             "isChromeOSOnly": false,
             "isMetaQuest": false,
-            "fullScopeUrl": "https://github.io",
+            "fullScopeUrl": "$BASE/",
             "minSdkVersion": 21,
             "orientation": "portrait"
           }
