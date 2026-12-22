@@ -6,7 +6,6 @@
 <title>دليل صيدليات طرطوس | تيكنوبايت</title>
 <link rel="preconnect" href="https://googleapis.com">
 <link href="https://googleapis.com" rel="stylesheet" media="print" onload="this.media='all'">
-<link rel="stylesheet" href="https://cloudflare.com" media="print" onload="this.media='all'">
 <style>
 :root{--blue:#0a192f;--blue2:#112240;--gold:#d4af37;--bg:#f4f7f6;--dark:#1e293b;--muted:#64748b;--green:#10b981;--red:#ef4444}
 *{box-sizing:border-box;margin:0;padding:0;font-family:'Tajawal',system-ui,-apple-system,sans-serif}
@@ -29,8 +28,7 @@ header{background:linear-gradient(135deg,var(--blue),var(--blue2));color:#fff;pa
 .shift-btn.active-day{border-color:#f59e0b;background:#fef3c7;color:#b45309}
 .shift-btn.active-night{border-color:var(--blue);background:var(--blue);color:var(--gold)}
 .search-box{position:relative;margin-bottom:10px}
-.search-box input{width:100%;padding:11px 38px 11px 14px;border:1px solid #cbd5e1;border-radius:12px;font-size:14px;outline:none}
-.search-box i{position:absolute;right:13px;top:50%;transform:translateY(-50%);color:var(--muted)}
+.search-box input{width:100%;padding:11px 14px;border:1px solid #cbd5e1;border-radius:12px;font-size:14px;outline:none}
 .regions-filter{display:flex;gap:7px;overflow-x:auto;padding-bottom:8px;margin-bottom:12px}
 .region-chip{padding:6px 13px;background:#fff;border:1px solid #cbd5e1;border-radius:20px;font-size:12px;font-weight:700;white-space:nowrap;cursor:pointer}
 .region-chip.active{background:var(--blue);color:var(--gold);border-color:var(--blue)}
@@ -41,8 +39,7 @@ header{background:linear-gradient(135deg,var(--blue),var(--blue2));color:#fff;pa
 .badge-duty{background:#d1fae5;color:#065f46;font-size:11px;font-weight:800;padding:3px 9px;border-radius:20px}
 .badge-region{background:#e2e8f0;color:var(--dark);font-size:11px;font-weight:700;padding:3px 9px;border-radius:20px}
 .pharmacy-details{font-size:13px;color:var(--muted);margin-bottom:12px;line-height:1.6}
-.pharmacy-details i{color:var(--gold);width:18px}
-.card-actions{display:grid;grid-template-columns:repeat(auto-fit,minmax(80px,1fr));gap:6px}
+.card-actions{display:grid;grid-template-columns:repeat(auto-fit,minmax(75px,1fr));gap:6px}
 .action-btn{padding:8px 6px;border-radius:8px;text-decoration:none;font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center;gap:4px;border:none;cursor:pointer}
 .btn-call{background:#10b981;color:#fff}.btn-whatsapp{background:#25d366;color:#fff}.btn-map{background:#3b82f6;color:#fff}.btn-share{background:#f1f5f9;color:var(--blue);border:1px solid #cbd5e1}
 footer{background:var(--blue);color:#fff;text-align:center;padding:10px;position:fixed;bottom:0;left:0;right:0;width:100%;z-index:99;border-top:2px solid var(--gold);display:flex;align-items:center;justify-content:center;gap:10px}
@@ -70,7 +67,7 @@ footer p{font-size:12px}footer strong{color:var(--gold)}
     <button class="shift-btn active-day" id="btn-day" onclick="setShift('day')">☀️ المناوبة النهارية</button>
     <button class="shift-btn" id="btn-night" onclick="setShift('night')">🌙 المناوبة الليلية</button>
   </div>
-  <div class="search-box"><i class="fas fa-search"></i><input type="text" id="search-input" placeholder="ابحث باسم الصيدلية، الصيدلاني، أو الشارع..." onkeyup="renderPharmacies()"></div>
+  <div class="search-box"><input type="text" id="search-input" placeholder="🔍 ابحث باسم الصيدلية، الصيدلاني، أو الشارع..." onkeyup="renderPharmacies()"></div>
   <div class="regions-filter">
     <button class="region-chip active" onclick="filterRegion('الكل',this)">الكل</button>
     <button class="region-chip" onclick="filterRegion('مدينة طرطوس',this)">مدينة طرطوس</button>
@@ -128,3 +125,12 @@ function switchTab(t) {
 function setShift(s) {
   currentShift = s;
   document.getElementById('btn-day').className = s === 'day' ? 'shift-btn active-day' : 'shift-btn';
+  document.getElementById('btn-night').className = s === 'night' ? 'shift-btn active-night' : 'shift-btn';
+  renderPharmacies();
+}
+function filterRegion(r, b) {
+  selectedRegion = r;
+  document.querySelectorAll('.region-chip').forEach(c => c.classList.remove('active'));
+  b.classList.add('active');
+  renderPharmacies();
+}
