@@ -19,6 +19,16 @@ jobs:
       - name: Install Bubblewrap CLI
         run: npm install -g @bubblewrap/cli
 
+      - name: Configure Bubblewrap Paths
+        run: |
+          mkdir -p ~/.bubblewrap
+          cat << EOF > ~/.bubblewrap/config.json
+          {
+            "jdkPath": "$JAVA_HOME",
+            "androidSdkPath": "$ANDROID_HOME"
+          }
+          EOF
+
       - name: Generate Android Keystore
         run: |
           keytool -genkeypair -v -keystore android.keystore -alias tartous -keyalg RSA -keysize 2048 -validity 10000 -storepass 123456 -keypass 123456 -dname "CN=TechnoByte, OU=Tech, O=TechnoByte, L=Tartous, ST=Tartous, C=SY"
@@ -64,7 +74,7 @@ jobs:
             "orientation": "portrait"
           }
           EOF
-          echo -e "123456\n123456" | bubblewrap build --skipPwaValidation
+          yes "123456" | bubblewrap build --skipPwaValidation
 
       - name: Upload Clean APK
         uses: actions/upload-artifact@v4
