@@ -10,7 +10,9 @@
     "mapUrl": "https://google.com",
     "fbUrl": "",
     "isDuty": false,
-    "shift": "day"
+    "shift": "day",
+    "lat": 40.900127,
+    "lon": -83.12425
   },
   {
     "id": 2,
@@ -49,7 +51,7 @@
     "mapUrl": "https://google.com",
     "fbUrl": "",
     "isDuty": true,
-    "shift": "day"
+    "shift": "both"
   },
   {
     "id": 5,
@@ -62,7 +64,9 @@
     "mapUrl": "https://google.com",
     "fbUrl": "",
     "isDuty": false,
-    "shift": ""
+    "shift": "",
+    "lat": 40.19525,
+    "lon": -83.040245
   },
   {
     "id": 6,
@@ -75,7 +79,9 @@
     "mapUrl": "https://google.com",
     "fbUrl": "",
     "isDuty": false,
-    "shift": ""
+    "shift": "",
+    "lat": 40.880255,
+    "lon": -83.116123
   },
   {
     "id": 7,
@@ -88,7 +94,7 @@
     "mapUrl": "https://google.com",
     "fbUrl": "",
     "isDuty": true,
-    "shift": "day"
+    "shift": "both"
   },
   {
     "id": 8,
@@ -127,7 +133,7 @@
     "mapUrl": "https://google.com",
     "fbUrl": "",
     "isDuty": true,
-    "shift": "day"
+    "shift": "both"
   },
   {
     "id": 11,
@@ -179,7 +185,7 @@
     "mapUrl": "https://google.com",
     "fbUrl": "",
     "isDuty": true,
-    "shift": "day"
+    "shift": "both"
   },
   {
     "id": 15,
@@ -397,8 +403,10 @@
     "phone": "043327818",
     "whatsapp": "",
     "isDuty": true,
-    "shift": "day",
-    "id": 31
+    "shift": "both",
+    "id": 31,
+    "lat": 40.88525,
+    "lon": -83.118497
   },
   {
     "name": "صيدلية الخالد",
@@ -408,8 +416,10 @@
     "phone": "",
     "whatsapp": "",
     "isDuty": true,
-    "shift": "day",
-    "id": 32
+    "shift": "both",
+    "id": 32,
+    "lat": 40.8955,
+    "lon": -83.11862
   },
   {
     "name": "صيدلية رولا جنيدي",
@@ -419,7 +429,7 @@
     "phone": "",
     "whatsapp": "",
     "isDuty": true,
-    "shift": "day",
+    "shift": "both",
     "id": 33
   },
   {
@@ -430,7 +440,7 @@
     "phone": "",
     "whatsapp": "",
     "isDuty": true,
-    "shift": "day",
+    "shift": "both",
     "id": 34
   },
   {
@@ -441,7 +451,7 @@
     "phone": "",
     "whatsapp": "",
     "isDuty": true,
-    "shift": "day",
+    "shift": "both",
     "id": 35
   },
   {
@@ -452,7 +462,7 @@
     "phone": "",
     "whatsapp": "",
     "isDuty": true,
-    "shift": "day",
+    "shift": "both",
     "id": 36
   },
   {
@@ -463,7 +473,7 @@
     "phone": "",
     "whatsapp": "",
     "isDuty": true,
-    "shift": "day",
+    "shift": "both",
     "id": 37
   },
   {
@@ -474,7 +484,7 @@
     "phone": "",
     "whatsapp": "",
     "isDuty": true,
-    "shift": "day",
+    "shift": "both",
     "id": 38
   },
   {
@@ -485,7 +495,7 @@
     "phone": "",
     "whatsapp": "",
     "isDuty": true,
-    "shift": "day",
+    "shift": "both",
     "id": 39
   },
   {
@@ -496,7 +506,7 @@
     "phone": "",
     "whatsapp": "",
     "isDuty": true,
-    "shift": "day",
+    "shift": "both",
     "id": 40
   },
   {
@@ -507,7 +517,7 @@
     "phone": "",
     "whatsapp": "",
     "isDuty": true,
-    "shift": "day",
+    "shift": "both",
     "id": 41
   },
   {
@@ -518,7 +528,7 @@
     "phone": "",
     "whatsapp": "",
     "isDuty": true,
-    "shift": "day",
+    "shift": "both",
     "id": 42
   },
   {
@@ -529,7 +539,7 @@
     "phone": "",
     "whatsapp": "",
     "isDuty": true,
-    "shift": "day",
+    "shift": "both",
     "id": 43
   },
   {
@@ -540,8 +550,10 @@
     "phone": "",
     "whatsapp": "",
     "isDuty": true,
-    "shift": "day",
-    "id": 44
+    "shift": "both",
+    "id": 44,
+    "lat": 40.901505,
+    "lon": -83.107623
   },
   {
     "name": "صيدلية ليلى وهبي",
@@ -551,7 +563,7 @@
     "phone": "",
     "whatsapp": "",
     "isDuty": true,
-    "shift": "day",
+    "shift": "both",
     "id": 45
   },
   {
@@ -562,8 +574,10 @@
     "phone": "",
     "whatsapp": "",
     "isDuty": true,
-    "shift": "day",
-    "id": 46
+    "shift": "both",
+    "id": 46,
+    "lat": 40.874376,
+    "lon": -83.11562
   },
   {
     "name": "صيدلية إيمان مفيد سليمان",
@@ -573,7 +587,7 @@
     "phone": "",
     "whatsapp": "",
     "isDuty": true,
-    "shift": "day",
+    "shift": "both",
     "id": 47
   },
   {
@@ -584,7 +598,7 @@
     "phone": "",
     "whatsapp": "",
     "isDuty": true,
-    "shift": "day",
+    "shift": "both",
     "id": 48
   },
   {
@@ -595,7 +609,7 @@
     "phone": "",
     "whatsapp": "",
     "isDuty": true,
-    "shift": "day",
+    "shift": "both",
     "id": 49
   },
   {
@@ -606,7 +620,7 @@
     "phone": "",
     "whatsapp": "",
     "isDuty": true,
-    "shift": "day",
+    "shift": "both",
     "id": 50
   },
   {
@@ -617,7 +631,7 @@
     "phone": "",
     "whatsapp": "",
     "isDuty": true,
-    "shift": "day",
+    "shift": "both",
     "id": 51
   },
   {
@@ -628,7 +642,7 @@
     "phone": "",
     "whatsapp": "",
     "isDuty": true,
-    "shift": "day",
+    "shift": "both",
     "id": 52
   },
   {
@@ -640,7 +654,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 53
+    "id": 53,
+    "lat": 40.888001,
+    "lon": -83.11612
   },
   {
     "name": "صيدلية لونا عدبا",
@@ -651,7 +667,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 54
+    "id": 54,
+    "lat": 40.88875,
+    "lon": -83.11512
   },
   {
     "name": "صيدلية ميساء ريشة",
@@ -662,7 +680,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 55
+    "id": 55,
+    "lat": 40.886379,
+    "lon": -83.117123
   },
   {
     "name": "صيدلية فايزر",
@@ -673,7 +693,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 56
+    "id": 56,
+    "lat": 40.88838,
+    "lon": -83.117372
   },
   {
     "name": "صيدلية الحكمة شاديا معماري",
@@ -684,7 +706,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 57
+    "id": 57,
+    "lat": 40.887005,
+    "lon": -83.11987
   },
   {
     "name": "صيدلية رهف",
@@ -695,7 +719,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 58
+    "id": 58,
+    "lat": 40.885127,
+    "lon": -83.115997
   },
   {
     "name": "صيدلية إلهام حسامو",
@@ -706,7 +732,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 59
+    "id": 59,
+    "lat": 40.887625,
+    "lon": -83.117745
   },
   {
     "name": "صيدلية نهلة",
@@ -717,7 +745,9 @@
     "whatsapp": "0936461712",
     "isDuty": false,
     "shift": "day",
-    "id": 60
+    "id": 60,
+    "lat": 40.888501,
+    "lon": -83.12
   },
   {
     "name": "صيدلية نور محمد",
@@ -728,7 +758,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 61
+    "id": 61,
+    "lat": 40.8845,
+    "lon": -83.117498
   },
   {
     "name": "صيدلية باسل حسن",
@@ -739,7 +771,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 62
+    "id": 62,
+    "lat": 40.889,
+    "lon": -83.112122
   },
   {
     "name": "صيدلية السقا",
@@ -750,7 +784,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 63
+    "id": 63,
+    "lat": 40.889378,
+    "lon": -83.121998
   },
   {
     "name": "صيدلية أيفون",
@@ -761,7 +797,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 64
+    "id": 64,
+    "lat": 40.884376,
+    "lon": -83.116375
   },
   {
     "name": "صيدلية غنوة",
@@ -772,7 +810,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 65
+    "id": 65,
+    "lat": 40.89,
+    "lon": -83.116247
   },
   {
     "name": "صيدلية تغريد معلا",
@@ -783,7 +823,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 66
+    "id": 66,
+    "lat": 40.885001,
+    "lon": -83.109872
   },
   {
     "name": "صيدلية فرح قدور",
@@ -794,7 +836,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 67
+    "id": 67,
+    "lat": 40.884628,
+    "lon": -83.118
   },
   {
     "name": "صيدلية بيسان",
@@ -805,7 +849,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 68
+    "id": 68,
+    "lat": 40.885752,
+    "lon": -83.116372
   },
   {
     "name": "صيدلية المحبة",
@@ -815,8 +861,10 @@
     "phone": "",
     "whatsapp": "",
     "isDuty": true,
-    "shift": "day",
-    "id": 69
+    "shift": "both",
+    "id": 69,
+    "lat": 40.885629,
+    "lon": -83.115997
   },
   {
     "name": "صيدلية مرام حسن",
@@ -827,7 +875,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 70
+    "id": 70,
+    "lat": 40.891504,
+    "lon": -83.1195
   },
   {
     "name": "صيدلية هبة",
@@ -838,7 +888,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 71
+    "id": 71,
+    "lat": 40.88625,
+    "lon": -83.11637
   },
   {
     "name": "صيدلية ميادة داوود",
@@ -849,7 +901,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 72
+    "id": 72,
+    "lat": 40.883505,
+    "lon": -83.1145
   },
   {
     "name": "صيدلية نيكول",
@@ -860,7 +914,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 73
+    "id": 73,
+    "lat": 40.888129,
+    "lon": -83.116245
   },
   {
     "name": "صيدلية الوكالات",
@@ -870,8 +926,10 @@
     "phone": "",
     "whatsapp": "",
     "isDuty": true,
-    "shift": "day",
-    "id": 74
+    "shift": "both",
+    "id": 74,
+    "lat": 40.885129,
+    "lon": -83.11875
   },
   {
     "name": "صيدلية لبانة",
@@ -882,7 +940,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 75
+    "id": 75,
+    "lat": 40.892505,
+    "lon": -83.113625
   },
   {
     "name": "صيدلية سامي أحمد",
@@ -893,7 +953,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 76
+    "id": 76,
+    "lat": 40.883875,
+    "lon": -83.115247
   },
   {
     "name": "صيدلية مروة",
@@ -904,7 +966,9 @@
     "whatsapp": "0998257295",
     "isDuty": false,
     "shift": "day",
-    "id": 77
+    "id": 77,
+    "lat": 40.887629,
+    "lon": -83.11912
   },
   {
     "name": "صيدلية مريم",
@@ -915,7 +979,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 78
+    "id": 78,
+    "lat": 40.891751,
+    "lon": -83.104997
   },
   {
     "name": "صيدلية رنا جافي",
@@ -926,7 +992,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 79
+    "id": 79,
+    "lat": 40.893251,
+    "lon": -83.10725
   },
   {
     "name": "صيدلية لميس علي",
@@ -937,7 +1005,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 80
+    "id": 80,
+    "lat": 40.880505,
+    "lon": -83.11512
   },
   {
     "name": "صيدلية نهى حسين",
@@ -959,7 +1029,9 @@
     "whatsapp": "0932969352",
     "isDuty": false,
     "shift": "day",
-    "id": 82
+    "id": 82,
+    "lat": 40.891626,
+    "lon": -83.1075
   },
   {
     "name": "صيدلية الثورة",
@@ -969,8 +1041,10 @@
     "phone": "",
     "whatsapp": "",
     "isDuty": true,
-    "shift": "day",
-    "id": 83
+    "shift": "both",
+    "id": 83,
+    "lat": 40.88825,
+    "lon": -83.117748
   },
   {
     "name": "صيدلية العمالية",
@@ -992,7 +1066,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 85
+    "id": 85,
+    "lat": 40.88213,
+    "lon": -83.114245
   },
   {
     "name": "صيدلية لينا فارما",
@@ -1003,7 +1079,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 86
+    "id": 86,
+    "lat": 40.896379,
+    "lon": -83.116372
   },
   {
     "name": "صيدلية الدكتور علي حسن",
@@ -1025,7 +1103,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 88
+    "id": 88,
+    "lat": 40.880129,
+    "lon": -83.113
   },
   {
     "name": "صيدلية العريض",
@@ -1036,7 +1116,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 89
+    "id": 89,
+    "lat": 40.882126,
+    "lon": -83.117372
   },
   {
     "name": "صيدلية خديجة أبو دياب",
@@ -1047,7 +1129,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 90
+    "id": 90,
+    "lat": 40.892626,
+    "lon": -83.10487
   },
   {
     "name": "صيدلية الزراعية",
@@ -1069,7 +1153,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 92
+    "id": 92,
+    "lat": 40.88625,
+    "lon": -83.115622
   },
   {
     "name": "صيدلية سيرين تلة",
@@ -1080,7 +1166,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 93
+    "id": 93,
+    "lat": 40.890001,
+    "lon": -83.111375
   },
   {
     "name": "صيدلية حجار",
@@ -1091,7 +1179,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 94
+    "id": 94,
+    "lat": 40.895878,
+    "lon": -83.113375
   },
   {
     "name": "صيدلية ابتسام بطيخ",
@@ -1113,7 +1203,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 96
+    "id": 96,
+    "lat": 40.89263,
+    "lon": -83.121125
   },
   {
     "name": "صيدلية منار شاش",
@@ -1124,7 +1216,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 97
+    "id": 97,
+    "lat": 40.888375,
+    "lon": -83.103995
   },
   {
     "name": "صيدلية كارلا",
@@ -1135,7 +1229,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 98
+    "id": 98,
+    "lat": 40.885254,
+    "lon": -83.11125
   },
   {
     "name": "صيدلية همام",
@@ -1146,7 +1242,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 99
+    "id": 99,
+    "lat": 40.883005,
+    "lon": -83.117495
   },
   {
     "name": "صيدلية نغم محفوض",
@@ -1157,7 +1255,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 100
+    "id": 100,
+    "lat": 40.890005,
+    "lon": -83.117872
   },
   {
     "name": "صيدلية كنانة",
@@ -1168,7 +1268,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 101
+    "id": 101,
+    "lat": 40.881629,
+    "lon": -83.109123
   },
   {
     "name": "صيدلية رامي هواش",
@@ -1179,7 +1281,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 102
+    "id": 102,
+    "lat": 40.8885,
+    "lon": -83.112625
   },
   {
     "name": "صيدلية ريم عبود",
@@ -1190,7 +1294,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 103
+    "id": 103,
+    "lat": 40.878628,
+    "lon": -83.114245
   },
   {
     "name": "صيدلية مريم الهيفي",
@@ -1201,7 +1307,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 104
+    "id": 104,
+    "lat": 40.89075,
+    "lon": -83.119995
   },
   {
     "name": "صيدلية لانا قرفول",
@@ -1212,7 +1320,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 105
+    "id": 105,
+    "lat": 40.880876,
+    "lon": -83.112748
   },
   {
     "name": "صيدلية فدوى رسلان",
@@ -1223,7 +1333,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 106
+    "id": 106,
+    "lat": 40.900625,
+    "lon": -83.10287
   },
   {
     "name": "صيدلية صبا",
@@ -1233,8 +1345,10 @@
     "phone": "",
     "whatsapp": "",
     "isDuty": true,
-    "shift": "day",
-    "id": 107
+    "shift": "both",
+    "id": 107,
+    "lat": 40.881879,
+    "lon": -83.112998
   },
   {
     "name": "صيدلية عفراء",
@@ -1245,7 +1359,9 @@
     "whatsapp": "0966232211",
     "isDuty": false,
     "shift": "day",
-    "id": 108
+    "id": 108,
+    "lat": 40.890501,
+    "lon": -83.122875
   },
   {
     "name": "صيدلية الحسن الزراعية",
@@ -1256,7 +1372,9 @@
     "whatsapp": "0944216182",
     "isDuty": false,
     "shift": "day",
-    "id": 109
+    "id": 109,
+    "lat": 40.887501,
+    "lon": -83.117372
   },
   {
     "name": "صيدلية رزان",
@@ -1267,7 +1385,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 110
+    "id": 110,
+    "lat": 40.895879,
+    "lon": -83.116245
   },
   {
     "name": "صيدلية نجوى عيسى",
@@ -1278,7 +1398,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 111
+    "id": 111,
+    "lat": 40.890251,
+    "lon": -83.11987
   },
   {
     "name": "صيدلية سونا",
@@ -1289,7 +1411,9 @@
     "whatsapp": "0933897871",
     "isDuty": false,
     "shift": "day",
-    "id": 112
+    "id": 112,
+    "lat": 40.89975,
+    "lon": -83.107
   },
   {
     "name": "صيدلية عبير الخير",
@@ -1311,7 +1435,9 @@
     "whatsapp": "0936711879",
     "isDuty": false,
     "shift": "day",
-    "id": 114
+    "id": 114,
+    "lat": 40.896754,
+    "lon": -83.109245
   },
   {
     "name": "صيدلية منى",
@@ -1322,7 +1448,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 115
+    "id": 115,
+    "lat": 40.898252,
+    "lon": -83.113247
   },
   {
     "name": "صيدلية ابتهاج علي",
@@ -1333,7 +1461,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 116
+    "id": 116,
+    "lat": 40.899003,
+    "lon": -83.114125
   },
   {
     "name": "صيدلية الشيخ",
@@ -1344,7 +1474,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 117
+    "id": 117,
+    "lat": 40.87738,
+    "lon": -83.112125
   },
   {
     "name": "صيدلية ديما زغيبي",
@@ -1355,7 +1487,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 118
+    "id": 118,
+    "lat": 40.889128,
+    "lon": -83.115745
   },
   {
     "name": "صيدلية عمار درميني",
@@ -1366,7 +1500,9 @@
     "whatsapp": "0932585158",
     "isDuty": false,
     "shift": "day",
-    "id": 119
+    "id": 119,
+    "lat": 40.883251,
+    "lon": -83.116748
   },
   {
     "name": "صيدلية فارس",
@@ -1377,7 +1513,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 120
+    "id": 120,
+    "lat": 40.893505,
+    "lon": -83.10862
   },
   {
     "name": "صيدلية علي حسين حسن",
@@ -1388,7 +1526,9 @@
     "whatsapp": "0940664446",
     "isDuty": false,
     "shift": "day",
-    "id": 121
+    "id": 121,
+    "lat": 40.898628,
+    "lon": -83.10475
   },
   {
     "name": "صيدلية غادة أحمد",
@@ -1399,7 +1539,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 122
+    "id": 122,
+    "lat": 40.877005,
+    "lon": -83.11025
   },
   {
     "name": "صيدلية وهاد",
@@ -1410,7 +1552,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 123
+    "id": 123,
+    "lat": 40.894005,
+    "lon": -83.11212
   },
   {
     "name": "صيدلية الخطيب",
@@ -1421,7 +1565,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 124
+    "id": 124,
+    "lat": 40.895878,
+    "lon": -83.113375
   },
   {
     "name": "صيدلية أحلام معنا",
@@ -1432,7 +1578,9 @@
     "whatsapp": "0985072013",
     "isDuty": false,
     "shift": "day",
-    "id": 125
+    "id": 125,
+    "lat": 40.890003,
+    "lon": -83.112375
   },
   {
     "name": "صيدلية امالي",
@@ -1443,7 +1591,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 126
+    "id": 126,
+    "lat": 40.896501,
+    "lon": -83.12375
   },
   {
     "name": "صيدلية راما",
@@ -1454,7 +1604,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 127
+    "id": 127,
+    "lat": 40.88925,
+    "lon": -83.11237
   },
   {
     "name": "صيدلية الرازي",
@@ -1465,7 +1617,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 128
+    "id": 128,
+    "lat": 40.879751,
+    "lon": -83.11562
   },
   {
     "name": "صيدلية محسن بلال",
@@ -1476,7 +1630,9 @@
     "whatsapp": "0932622120",
     "isDuty": false,
     "shift": "day",
-    "id": 129
+    "id": 129,
+    "lat": 40.893252,
+    "lon": -83.110748
   },
   {
     "name": "صيدلية فريد منصور",
@@ -1487,7 +1643,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 130
+    "id": 130,
+    "lat": 40.89,
+    "lon": -83.121623
   },
   {
     "name": "صيدلية أريج يوسف",
@@ -1498,7 +1656,9 @@
     "whatsapp": "0944316704",
     "isDuty": false,
     "shift": "day",
-    "id": 131
+    "id": 131,
+    "lat": 40.890879,
+    "lon": -83.117122
   },
   {
     "name": "صيدلية حسان شتيان",
@@ -1509,7 +1669,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 132
+    "id": 132,
+    "lat": 40.893126,
+    "lon": -83.10837
   },
   {
     "name": "صيدلية وائل اسماعيل",
@@ -1520,7 +1682,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 133
+    "id": 133,
+    "lat": 40.883003,
+    "lon": -83.114
   },
   {
     "name": "صيدلية الدواء و الجمال",
@@ -1531,7 +1695,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 134
+    "id": 134,
+    "lat": 40.897254,
+    "lon": -83.104125
   },
   {
     "name": "صيدلية جمال",
@@ -1542,7 +1708,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 135
+    "id": 135,
+    "lat": 40.878005,
+    "lon": -83.113995
   },
   {
     "name": "صيدلية جولي",
@@ -1553,7 +1721,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 136
+    "id": 136,
+    "lat": 40.878379,
+    "lon": -83.116123
   },
   {
     "name": "صيدلية جوي",
@@ -1564,7 +1734,9 @@
     "whatsapp": "0997518299",
     "isDuty": false,
     "shift": "day",
-    "id": 137
+    "id": 137,
+    "lat": 40.895626,
+    "lon": -83.123995
   },
   {
     "name": "صيدلية دانا",
@@ -1575,7 +1747,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 138
+    "id": 138,
+    "lat": 40.8945,
+    "lon": -83.113373
   },
   {
     "name": "صيدلية عامر",
@@ -1608,7 +1782,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 141
+    "id": 141,
+    "lat": 40.88438,
+    "lon": -83.102872
   },
   {
     "name": "صيدلية يمن",
@@ -1619,7 +1795,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 142
+    "id": 142,
+    "lat": 40.89713,
+    "lon": -83.116995
   },
   {
     "name": "صيدلية آدم",
@@ -1630,7 +1808,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 143
+    "id": 143,
+    "lat": 40.899628,
+    "lon": -83.124498
   },
   {
     "name": "صيدلية يارا حمدان",
@@ -1641,7 +1821,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 144
+    "id": 144,
+    "lat": 40.89763,
+    "lon": -83.101373
   },
   {
     "name": "صيدلية أمل عيسى",
@@ -1652,7 +1834,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 145
+    "id": 145,
+    "lat": 40.881255,
+    "lon": -83.1165
   },
   {
     "name": "صيدلية ربا منصور",
@@ -1663,7 +1847,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 146
+    "id": 146,
+    "lat": 40.883878,
+    "lon": -83.109748
   },
   {
     "name": "صيدلية التوفيق",
@@ -1674,7 +1860,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 147
+    "id": 147,
+    "lat": 40.8955,
+    "lon": -83.114872
   },
   {
     "name": "صيدلية رهام",
@@ -1685,7 +1873,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 148
+    "id": 148,
+    "lat": 40.881,
+    "lon": -83.11512
   },
   {
     "name": "صيدلية الرفاه",
@@ -1696,7 +1886,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 149
+    "id": 149,
+    "lat": 40.895878,
+    "lon": -83.123122
   },
   {
     "name": "صيدلية هيا فارما",
@@ -1707,7 +1899,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 150
+    "id": 150,
+    "lat": 40.894501,
+    "lon": -83.112622
   },
   {
     "name": "صيدلية يارا",
@@ -1717,8 +1911,10 @@
     "phone": "",
     "whatsapp": "",
     "isDuty": true,
-    "shift": "day",
-    "id": 151
+    "shift": "both",
+    "id": 151,
+    "lat": 40.907505,
+    "lon": -83.082623
   },
   {
     "name": "صيدلية رند",
@@ -1729,7 +1925,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 152
+    "id": 152,
+    "lat": 40.881001,
+    "lon": -83.11362
   },
   {
     "name": "صيدلية نرمين يونس",
@@ -1740,7 +1938,9 @@
     "whatsapp": "0935401395",
     "isDuty": false,
     "shift": "day",
-    "id": 153
+    "id": 153,
+    "lat": 40.897375,
+    "lon": -83.108748
   },
   {
     "name": "صيدلية علا نزيه صالح",
@@ -1751,7 +1951,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 154
+    "id": 154,
+    "lat": 40.895878,
+    "lon": -83.113375
   },
   {
     "name": "صيدلية بشار نجم",
@@ -1762,7 +1964,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 155
+    "id": 155,
+    "lat": 40.897629,
+    "lon": -83.121247
   },
   {
     "name": "صيدلية روفيلا يوسف سلمان",
@@ -1773,7 +1977,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 156
+    "id": 156,
+    "lat": 40.878128,
+    "lon": -83.107622
   },
   {
     "name": "صيدلية عبير عدنان خرفوش",
@@ -1784,7 +1990,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 157
+    "id": 157,
+    "lat": 40.883376,
+    "lon": -83.104123
   },
   {
     "name": "صيدلية فرح عدلا",
@@ -1795,7 +2003,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 158
+    "id": 158,
+    "lat": 40.895878,
+    "lon": -83.113375
   },
   {
     "name": "صيدلية حلا ناصيف",
@@ -1806,7 +2016,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 159
+    "id": 159,
+    "lat": 40.875126,
+    "lon": -83.114623
   },
   {
     "name": "صيدلية مرام شريف",
@@ -1817,7 +2029,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 160
+    "id": 160,
+    "lat": 40.891379,
+    "lon": -83.119498
   },
   {
     "name": "صيدلية منى علي منصور",
@@ -1839,7 +2053,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 162
+    "id": 162,
+    "lat": 40.897379,
+    "lon": -83.880622
   },
   {
     "name": "صيدلية لينا هاني عابدين",
@@ -1850,7 +2066,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 163
+    "id": 163,
+    "lat": 40.184379,
+    "lon": -83.050373
   },
   {
     "name": "صيدلية راما دوز",
@@ -1861,7 +2079,9 @@
     "whatsapp": "0981645783",
     "isDuty": false,
     "shift": "day",
-    "id": 164
+    "id": 164,
+    "lat": 40.182127,
+    "lon": -83.052995
   },
   {
     "name": "صيدلية القيصر",
@@ -1872,7 +2092,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 165
+    "id": 165,
+    "lat": 40.193505,
+    "lon": -83.04387
   },
   {
     "name": "صيدلية رامي وحود",
@@ -1883,7 +2105,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 166
+    "id": 166,
+    "lat": 40.182879,
+    "lon": -83.05475
   },
   {
     "name": "صيدلية راني السباعي",
@@ -1894,7 +2118,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 167
+    "id": 167,
+    "lat": 40.18238,
+    "lon": -83.055495
   },
   {
     "name": "صيدلية رويدة احمد",
@@ -1905,7 +2131,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 168
+    "id": 168,
+    "lat": 40.191875,
+    "lon": -83.042375
   },
   {
     "name": "صيدلية معن ميهوب",
@@ -1916,7 +2144,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 169
+    "id": 169,
+    "lat": 40.188129,
+    "lon": -83.049498
   },
   {
     "name": "صيدلية المحار",
@@ -1927,7 +2157,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 170
+    "id": 170,
+    "lat": 40.894004,
+    "lon": -83.857497
   },
   {
     "name": "صيدلية نغم",
@@ -1938,7 +2170,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 171
+    "id": 171,
+    "lat": 40.896755,
+    "lon": -83.867
   },
   {
     "name": "صيدلية جودي حمدان",
@@ -1949,7 +2183,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 172
+    "id": 172,
+    "lat": 40.890125,
+    "lon": -83.873125
   },
   {
     "name": "صيدلية اسراء",
@@ -1960,7 +2196,9 @@
     "whatsapp": "0994586908",
     "isDuty": false,
     "shift": "day",
-    "id": 173
+    "id": 173,
+    "lat": 40.894375,
+    "lon": -83.863247
   },
   {
     "name": "صيدلية دارين عبد الله",
@@ -1971,7 +2209,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 174
+    "id": 174,
+    "lat": 40.893752,
+    "lon": -83.85825
   },
   {
     "name": "صيدلية جودت",
@@ -1982,7 +2222,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 175
+    "id": 175,
+    "lat": 40.893377,
+    "lon": -83.85937
   },
   {
     "name": "صيدلية شذا",
@@ -1993,7 +2235,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 176
+    "id": 176,
+    "lat": 40.897505,
+    "lon": -83.866123
   },
   {
     "name": "صيدلية الماجد",
@@ -2004,7 +2248,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 177
+    "id": 177,
+    "lat": 40.188504,
+    "lon": -83.04725
   },
   {
     "name": "صيدلية رانيا",
@@ -2015,7 +2261,9 @@
     "whatsapp": "0994266248",
     "isDuty": false,
     "shift": "day",
-    "id": 178
+    "id": 178,
+    "lat": 40.198127,
+    "lon": -83.036623
   },
   {
     "name": "صيدلية مايا",
@@ -2026,7 +2274,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 179
+    "id": 179,
+    "lat": 40.189876,
+    "lon": -83.046625
   },
   {
     "name": "صيدلية امنية",
@@ -2037,7 +2287,9 @@
     "whatsapp": "0938306651",
     "isDuty": false,
     "shift": "day",
-    "id": 180
+    "id": 180,
+    "lat": 40.181755,
+    "lon": -83.055873
   },
   {
     "name": "صيدلية ناديا عثمان",
@@ -2048,7 +2300,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 181
+    "id": 181,
+    "lat": 40.190125,
+    "lon": -83.042122
   },
   {
     "name": "صيدلية رنا عثمان",
@@ -2059,7 +2313,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 182
+    "id": 182,
+    "lat": 40.896879,
+    "lon": -83.864
   },
   {
     "name": "صيدلية نور سعيد",
@@ -2070,7 +2326,9 @@
     "whatsapp": "0984285781",
     "isDuty": false,
     "shift": "day",
-    "id": 183
+    "id": 183,
+    "lat": 40.895,
+    "lon": -83.863375
   },
   {
     "name": "صيدلية البراءة",
@@ -2081,7 +2339,9 @@
     "whatsapp": "0995856991",
     "isDuty": false,
     "shift": "day",
-    "id": 184
+    "id": 184,
+    "lat": 40.89425,
+    "lon": -83.8565
   },
   {
     "name": "صيدلية ديمة عبد الرحمن",
@@ -2092,7 +2352,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 185
+    "id": 185,
+    "lat": 40.894627,
+    "lon": -83.869745
   },
   {
     "name": "صيدلية نور ميهوب",
@@ -2103,7 +2365,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 186
+    "id": 186,
+    "lat": 40.18525,
+    "lon": -83.046747
   },
   {
     "name": "صيدلية الملاك",
@@ -2114,7 +2378,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 187
+    "id": 187,
+    "lat": 40.896001,
+    "lon": -83.851125
   },
   {
     "name": "صيدلية الباني",
@@ -2125,7 +2391,9 @@
     "whatsapp": "0932534255",
     "isDuty": false,
     "shift": "day",
-    "id": 188
+    "id": 188,
+    "lat": 40.18713,
+    "lon": -83.04875
   },
   {
     "name": "صيدلية علي قاسم",
@@ -2136,7 +2404,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 189
+    "id": 189,
+    "lat": 40.897255,
+    "lon": -83.862125
   },
   {
     "name": "صيدلية لين",
@@ -2147,7 +2417,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 190
+    "id": 190,
+    "lat": 40.893003,
+    "lon": -83.872247
   },
   {
     "name": "صيدلية ميرنا",
@@ -2158,7 +2430,9 @@
     "whatsapp": "0998588691",
     "isDuty": false,
     "shift": "day",
-    "id": 191
+    "id": 191,
+    "lat": 40.196879,
+    "lon": -83.034622
   },
   {
     "name": "صيدلية ميس حسن",
@@ -2169,7 +2443,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 192
+    "id": 192,
+    "lat": 40.897503,
+    "lon": -83.881247
   },
   {
     "name": "صيدلية قصي ديوب",
@@ -2180,7 +2456,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 193
+    "id": 193,
+    "lat": 40.897625,
+    "lon": -83.884623
   },
   {
     "name": "صيدلية الوسام",
@@ -2191,7 +2469,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 194
+    "id": 194,
+    "lat": 40.189375,
+    "lon": -83.046625
   },
   {
     "name": "صيدلية زبيدة عيسى",
@@ -2202,7 +2482,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 195
+    "id": 195,
+    "lat": 40.189879,
+    "lon": -83.035372
   },
   {
     "name": "صيدلية وعد",
@@ -2213,7 +2495,9 @@
     "whatsapp": "0998051084",
     "isDuty": false,
     "shift": "day",
-    "id": 196
+    "id": 196,
+    "lat": 40.896875,
+    "lon": -83.877995
   },
   {
     "name": "صيدلية الرزوق",
@@ -2224,7 +2508,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 197
+    "id": 197,
+    "lat": 40.197001,
+    "lon": -83.035747
   },
   {
     "name": "صيدلية العزيز",
@@ -2235,7 +2521,9 @@
     "whatsapp": "0934150426",
     "isDuty": false,
     "shift": "day",
-    "id": 198
+    "id": 198,
+    "lat": 40.896255,
+    "lon": -83.8755
   },
   {
     "name": "صيدلية حسان عبد الرحمن",
@@ -2246,7 +2534,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 199
+    "id": 199,
+    "lat": 40.896126,
+    "lon": -83.872875
   },
   {
     "name": "صيدلية ليندا يونس",
@@ -2257,7 +2547,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 200
+    "id": 200,
+    "lat": 40.191626,
+    "lon": -83.03987
   },
   {
     "name": "صيدلية سلام بكور",
@@ -2268,7 +2560,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 201
+    "id": 201,
+    "lat": 40.178,
+    "lon": -83.06137
   },
   {
     "name": "صيدلية الشريف",
@@ -2279,7 +2573,9 @@
     "whatsapp": "0932118463",
     "isDuty": false,
     "shift": "day",
-    "id": 202
+    "id": 202,
+    "lat": 40.903377,
+    "lon": -83.772747
   },
   {
     "name": "صيدلية لجين",
@@ -2301,7 +2597,9 @@
     "whatsapp": "0957927866",
     "isDuty": false,
     "shift": "day",
-    "id": 204
+    "id": 204,
+    "lat": 40.178255,
+    "lon": -83.057247
   },
   {
     "name": "صيدلية رؤى",
@@ -2312,7 +2610,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 205
+    "id": 205,
+    "lat": 40.196753,
+    "lon": -83.03925
   },
   {
     "name": "صيدلية عائشة محمد",
@@ -2323,7 +2623,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 206
+    "id": 206,
+    "lat": 40.180875,
+    "lon": -83.057997
   },
   {
     "name": "صيدلية ولادة",
@@ -2334,7 +2636,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 207
+    "id": 207,
+    "lat": 40.180129,
+    "lon": -83.058872
   },
   {
     "name": "صيدلية فاتن",
@@ -2345,7 +2649,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 208
+    "id": 208,
+    "lat": 40.894626,
+    "lon": -83.864873
   },
   {
     "name": "صيدلية زمزم طه",
@@ -2356,7 +2662,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 209
+    "id": 209,
+    "lat": 40.180752,
+    "lon": -83.051375
   },
   {
     "name": "صيدلية هديل يونس",
@@ -2367,7 +2675,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 210
+    "id": 210,
+    "lat": 40.894005,
+    "lon": -83.861495
   },
   {
     "name": "صيدلية عبير",
@@ -2389,7 +2699,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 212
+    "id": 212,
+    "lat": 40.183125,
+    "lon": -83.053998
   },
   {
     "name": "صيدلية فراس ش",
@@ -2411,7 +2723,9 @@
     "whatsapp": "0938213322",
     "isDuty": false,
     "shift": "day",
-    "id": 214
+    "id": 214,
+    "lat": 40.2045,
+    "lon": -83.0355
   },
   {
     "name": "صيدلية احمد عون",
@@ -2422,7 +2736,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 215
+    "id": 215,
+    "lat": 40.186502,
+    "lon": -83.050125
   },
   {
     "name": "صيدلية ديانا",
@@ -2433,7 +2749,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 216
+    "id": 216,
+    "lat": 40.199752,
+    "lon": -83.040998
   },
   {
     "name": "صيدلية ساميا سليمان",
@@ -2444,7 +2762,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 217
+    "id": 217,
+    "lat": 40.894377,
+    "lon": -83.871997
   },
   {
     "name": "صيدلية الرحمة",
@@ -2455,7 +2775,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 218
+    "id": 218,
+    "lat": 40.189876,
+    "lon": -83.046625
   },
   {
     "name": "صيدلية الهدى",
@@ -2466,7 +2788,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 219
+    "id": 219,
+    "lat": 40.201375,
+    "lon": -83.041245
   },
   {
     "name": "صيدلية المدينة",
@@ -2477,7 +2801,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 220
+    "id": 220,
+    "lat": 40.897,
+    "lon": -83.86712
   },
   {
     "name": "صيدلية نور السلام",
@@ -2488,7 +2814,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 221
+    "id": 221,
+    "lat": 40.190251,
+    "lon": -83.041498
   },
   {
     "name": "صيدلية زينب",
@@ -2499,7 +2827,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 222
+    "id": 222,
+    "lat": 40.188251,
+    "lon": -83.04837
   },
   {
     "name": "صيدلية ابتسام ربيع",
@@ -2510,7 +2840,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 223
+    "id": 223,
+    "lat": 40.189253,
+    "lon": -83.047245
   },
   {
     "name": "صيدلية امل غانم",
@@ -2521,7 +2853,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 224
+    "id": 224,
+    "lat": 40.894254,
+    "lon": -83.872498
   },
   {
     "name": "صيدلية عروة",
@@ -2532,7 +2866,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 225
+    "id": 225,
+    "lat": 40.19663,
+    "lon": -83.03787
   },
   {
     "name": "صيدلية فاتنة عبد الله",
@@ -2543,7 +2879,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 226
+    "id": 226,
+    "lat": 40.89313,
+    "lon": -83.863373
   },
   {
     "name": "صيدلية ظروف",
@@ -2554,7 +2892,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 227
+    "id": 227,
+    "lat": 40.203254,
+    "lon": -83.042248
   },
   {
     "name": "صيدلية زغيبة",
@@ -2565,7 +2905,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 228
+    "id": 228,
+    "lat": 40.191002,
+    "lon": -83.039123
   },
   {
     "name": "صيدلية نور علي",
@@ -2576,7 +2918,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 229
+    "id": 229,
+    "lat": 40.8985,
+    "lon": -83.866123
   },
   {
     "name": "صيدلية الرضا",
@@ -2587,7 +2931,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 230
+    "id": 230,
+    "lat": 40.895004,
+    "lon": -83.86225
   },
   {
     "name": "صيدلية صالح",
@@ -2597,8 +2943,10 @@
     "phone": "",
     "whatsapp": "",
     "isDuty": true,
-    "shift": "day",
-    "id": 231
+    "shift": "both",
+    "id": 231,
+    "lat": 40.180379,
+    "lon": -83.05262
   },
   {
     "name": "صيدلية باسل مصة",
@@ -2609,7 +2957,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 232
+    "id": 232,
+    "lat": 40.896751,
+    "lon": -83.863622
   },
   {
     "name": "صيدلية احلام بوعلي",
@@ -2620,7 +2970,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 233
+    "id": 233,
+    "lat": 40.896375,
+    "lon": -83.863247
   },
   {
     "name": "صيدلية هيا",
@@ -2630,8 +2982,10 @@
     "phone": "0962071170",
     "whatsapp": "0962071170",
     "isDuty": true,
-    "shift": "day",
-    "id": 234
+    "shift": "both",
+    "id": 234,
+    "lat": 40.199004,
+    "lon": -83.042625
   },
   {
     "name": "صيدلية عروة المصفاة",
@@ -2642,7 +2996,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 235
+    "id": 235,
+    "lat": 40.189876,
+    "lon": -83.046625
   },
   {
     "name": "صيدلية غاندي جديد",
@@ -2653,7 +3009,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 236
+    "id": 236,
+    "lat": 40.89413,
+    "lon": -83.870625
   },
   {
     "name": "صيدلية كنان سليمان",
@@ -2664,7 +3022,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 237
+    "id": 237,
+    "lat": 40.189876,
+    "lon": -83.046625
   },
   {
     "name": "صيدلية غادا قشعور",
@@ -2675,7 +3035,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 238
+    "id": 238,
+    "lat": 40.195125,
+    "lon": -83.042998
   },
   {
     "name": "صيدلية هديل",
@@ -2686,7 +3048,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 239
+    "id": 239,
+    "lat": 40.893876,
+    "lon": -83.911498
   },
   {
     "name": "صيدلية أمارة",
@@ -2697,7 +3061,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 240
+    "id": 240,
+    "lat": 40.894001,
+    "lon": -83.863997
   },
   {
     "name": "صيدلية الريم",
@@ -2708,7 +3074,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 241
+    "id": 241,
+    "lat": 40.204503,
+    "lon": -83.042
   },
   {
     "name": "صيدلية العلاء",
@@ -2719,7 +3087,9 @@
     "whatsapp": "0935181323",
     "isDuty": false,
     "shift": "day",
-    "id": 242
+    "id": 242,
+    "lat": 40.898126,
+    "lon": -83.864872
   },
   {
     "name": "صيدلية القصور",
@@ -2729,8 +3099,10 @@
     "phone": "",
     "whatsapp": "",
     "isDuty": true,
-    "shift": "day",
-    "id": 243
+    "shift": "both",
+    "id": 243,
+    "lat": 40.193629,
+    "lon": -83.040125
   },
   {
     "name": "صيدلية صبح",
@@ -2741,7 +3113,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 244
+    "id": 244,
+    "lat": 40.199254,
+    "lon": -83.035122
   },
   {
     "name": "صيدلية دار الدواء",
@@ -2763,7 +3137,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 246
+    "id": 246,
+    "lat": 40.197254,
+    "lon": -83.034373
   },
   {
     "name": "صيدلية رولا يونس",
@@ -2774,7 +3150,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 247
+    "id": 247,
+    "lat": 40.893504,
+    "lon": -83.862872
   },
   {
     "name": "صيدلية خلود",
@@ -2785,7 +3163,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 248
+    "id": 248,
+    "lat": 40.960377,
+    "lon": -83.908998
   },
   {
     "name": "صيدلية افتخار ابراهيم",
@@ -2796,7 +3176,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 249
+    "id": 249,
+    "lat": 40.180129,
+    "lon": -83.050998
   },
   {
     "name": "صيدلية اريج عطية",
@@ -2807,7 +3189,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 250
+    "id": 250,
+    "lat": 40.177501,
+    "lon": -83.030998
   },
   {
     "name": "صيدلية زين",
@@ -2818,7 +3202,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 251
+    "id": 251,
+    "lat": 40.201504,
+    "lon": -83.042125
   },
   {
     "name": "صيدلية المروج",
@@ -2829,7 +3215,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 252
+    "id": 252,
+    "lat": 40.201004,
+    "lon": -83.030872
   },
   {
     "name": "صيدلية سناء مرهج",
@@ -2840,7 +3228,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 253
+    "id": 253,
+    "lat": 40.894752,
+    "lon": -83.864248
   },
   {
     "name": "صيدلية لمى عيسى",
@@ -2851,7 +3241,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 254
+    "id": 254,
+    "lat": 40.24163,
+    "lon": -83.036495
   },
   {
     "name": "صيدلية ماجد شدود",
@@ -2862,7 +3254,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 255
+    "id": 255,
+    "lat": 40.187503,
+    "lon": -83.048497
   },
   {
     "name": "صيدلية رؤى حبيب",
@@ -2873,7 +3267,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 256
+    "id": 256,
+    "lat": 40.180129,
+    "lon": -83.058872
   },
   {
     "name": "صيدلية الروز",
@@ -2884,7 +3280,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 257
+    "id": 257,
+    "lat": 40.824377,
+    "lon": -83.868995
   },
   {
     "name": "صيدلية الفاتح",
@@ -2895,7 +3293,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 258
+    "id": 258,
+    "lat": 40.192501,
+    "lon": -83.034747
   },
   {
     "name": "صيدلية نورة",
@@ -2906,7 +3306,9 @@
     "whatsapp": "0992093591",
     "isDuty": false,
     "shift": "day",
-    "id": 259
+    "id": 259,
+    "lat": 40.198752,
+    "lon": -83.039125
   },
   {
     "name": "صيدلية الفارس",
@@ -2917,7 +3319,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 260
+    "id": 260,
+    "lat": 40.190002,
+    "lon": -83.035875
   },
   {
     "name": "صيدلية علاء احمد",
@@ -2928,7 +3332,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 261
+    "id": 261,
+    "lat": 40.894505,
+    "lon": -83.923625
   },
   {
     "name": "صيدلية بارمايا",
@@ -2950,7 +3356,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 263
+    "id": 263,
+    "lat": 40.993001,
+    "lon": -83.919997
   },
   {
     "name": "صيدلية سماح بوبو",
@@ -2961,7 +3369,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 264
+    "id": 264,
+    "lat": 40.991255,
+    "lon": -83.923495
   },
   {
     "name": "صيدلية الوئام",
@@ -2972,7 +3382,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 265
+    "id": 265,
+    "lat": 40.993501,
+    "lon": -83.908497
   },
   {
     "name": "صيدلية الين",
@@ -2983,7 +3395,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 266
+    "id": 266,
+    "lat": 40.991001,
+    "lon": -83.920622
   },
   {
     "name": "صيدلية الشمعة",
@@ -2994,7 +3408,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 267
+    "id": 267,
+    "lat": 40.991125,
+    "lon": -83.92225
   },
   {
     "name": "صيدلية اريج",
@@ -3005,7 +3421,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 268
+    "id": 268,
+    "lat": 40.044877,
+    "lon": -83.027498
   },
   {
     "name": "صيدلية رشا سليمان",
@@ -3016,7 +3434,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 269
+    "id": 269,
+    "lat": 40.992126,
+    "lon": -83.918875
   },
   {
     "name": "صيدلية رشا",
@@ -3027,7 +3447,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 270
+    "id": 270,
+    "lat": 40.01475,
+    "lon": -83.876995
   },
   {
     "name": "صيدلية علي",
@@ -3037,8 +3459,10 @@
     "phone": "",
     "whatsapp": "",
     "isDuty": true,
-    "shift": "day",
-    "id": 271
+    "shift": "both",
+    "id": 271,
+    "lat": 40.989,
+    "lon": -83.9305
   },
   {
     "name": "صيدلية روز ابراهيم",
@@ -3049,7 +3473,9 @@
     "whatsapp": "0967898812",
     "isDuty": false,
     "shift": "day",
-    "id": 272
+    "id": 272,
+    "lat": 40.04638,
+    "lon": -83.067623
   },
   {
     "name": "صيدلية حلا",
@@ -3060,7 +3486,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 273
+    "id": 273,
+    "lat": 40.07413,
+    "lon": -83.107373
   },
   {
     "name": "صيدلية الزهراوي",
@@ -3071,7 +3499,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 274
+    "id": 274,
+    "lat": 40.220505,
+    "lon": -83.00362
   },
   {
     "name": "صيدلية جوليت مراد",
@@ -3082,7 +3512,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 275
+    "id": 275,
+    "lat": 40.084501,
+    "lon": -83.1065
   },
   {
     "name": "صيدلية لارا",
@@ -3093,7 +3525,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 276
+    "id": 276,
+    "lat": 40.121375,
+    "lon": -83.029998
   },
   {
     "name": "صيدلية يزن",
@@ -3104,7 +3538,9 @@
     "whatsapp": "0934571998",
     "isDuty": false,
     "shift": "day",
-    "id": 277
+    "id": 277,
+    "lat": 40.122504,
+    "lon": -83.021623
   },
   {
     "name": "صيدلية هيا صالح",
@@ -3115,7 +3551,9 @@
     "whatsapp": "0988865552",
     "isDuty": false,
     "shift": "day",
-    "id": 278
+    "id": 278,
+    "lat": 40.078001,
+    "lon": -83.93875
   },
   {
     "name": "صيدلية كندة يونان المشحرة",
@@ -3126,7 +3564,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 279
+    "id": 279,
+    "lat": 40.098502,
+    "lon": -83.110622
   },
   {
     "name": "صيدلية الماسة",
@@ -3137,7 +3577,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 280
+    "id": 280,
+    "lat": 40.188628,
+    "lon": -83.028625
   },
   {
     "name": "صيدلية ميشال برهوم",
@@ -3159,7 +3601,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 282
+    "id": 282,
+    "lat": 40.09688,
+    "lon": -83.106745
   },
   {
     "name": "صيدلية رباب ديب",
@@ -3170,7 +3614,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 283
+    "id": 283,
+    "lat": 40.202001,
+    "lon": -83.032122
   },
   {
     "name": "صيدلية تمارا محمد",
@@ -3181,7 +3627,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 284
+    "id": 284,
+    "lat": 40.158875,
+    "lon": -83.993995
   },
   {
     "name": "صيدلية المرام",
@@ -3192,7 +3640,9 @@
     "whatsapp": "0957936604",
     "isDuty": false,
     "shift": "day",
-    "id": 285
+    "id": 285,
+    "lat": 40.19388,
+    "lon": -83.04075
   },
   {
     "name": "صيدلية البتول",
@@ -3203,7 +3653,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 286
+    "id": 286,
+    "lat": 40.200375,
+    "lon": -83.036125
   },
   {
     "name": "صيدلية محمد عزات الزراعية",
@@ -3214,7 +3666,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 287
+    "id": 287,
+    "lat": 40.188628,
+    "lon": -83.028625
   },
   {
     "name": "صيدلية كلوديت",
@@ -3225,7 +3679,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 288
+    "id": 288,
+    "lat": 40.218255,
+    "lon": -83.936123
   },
   {
     "name": "صيدلية الريم تالين",
@@ -3236,7 +3692,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 289
+    "id": 289,
+    "lat": 40.230504,
+    "lon": -83.00512
   },
   {
     "name": "صيدلية غفار",
@@ -3247,7 +3705,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 290
+    "id": 290,
+    "lat": 40.147501,
+    "lon": -83.966247
   },
   {
     "name": "صيدلية محمد ناصر",
@@ -3258,7 +3718,9 @@
     "whatsapp": "0930539026",
     "isDuty": false,
     "shift": "day",
-    "id": 291
+    "id": 291,
+    "lat": 40.17988,
+    "lon": -83.059498
   },
   {
     "name": "صيدلية ايزيس",
@@ -3269,7 +3731,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 292
+    "id": 292,
+    "lat": 40.824126,
+    "lon": -83.867495
   },
   {
     "name": "صيدلية وداد",
@@ -3280,7 +3744,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 293
+    "id": 293,
+    "lat": 40.822625,
+    "lon": -83.871248
   },
   {
     "name": "صيدلية سحر كتوب",
@@ -3291,7 +3757,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 294
+    "id": 294,
+    "lat": 40.8205,
+    "lon": -83.876
   },
   {
     "name": "صيدلية الصومعة",
@@ -3302,7 +3770,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 295
+    "id": 295,
+    "lat": 40.855004,
+    "lon": -83.86862
   },
   {
     "name": "صيدلية سوزان احمد",
@@ -3313,7 +3783,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 296
+    "id": 296,
+    "lat": 40.821505,
+    "lon": -83.92625
   },
   {
     "name": "صيدلية ماهر منصور",
@@ -3324,7 +3796,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 297
+    "id": 297,
+    "lat": 40.820626,
+    "lon": -83.906123
   },
   {
     "name": "صيدلية مدى عقل محمود",
@@ -3335,7 +3809,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 298
+    "id": 298,
+    "lat": 40.823501,
+    "lon": -83.927372
   },
   {
     "name": "صيدلية صوفي",
@@ -3346,7 +3822,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 299
+    "id": 299,
+    "lat": 40.822627,
+    "lon": -83.884372
   },
   {
     "name": "صيدلية علي نصر",
@@ -3357,7 +3835,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 300
+    "id": 300,
+    "lat": 40.834004,
+    "lon": -83.856248
   },
   {
     "name": "صيدلية جويل",
@@ -3368,7 +3848,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 301
+    "id": 301,
+    "lat": 40.852001,
+    "lon": -83.822497
   },
   {
     "name": "صيدلية القاضي",
@@ -3379,7 +3861,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 302
+    "id": 302,
+    "lat": 40.832879,
+    "lon": -83.792248
   },
   {
     "name": "صيدلية داني الحموي",
@@ -3390,7 +3874,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 303
+    "id": 303,
+    "lat": 40.821251,
+    "lon": -83.878995
   },
   {
     "name": "صيدلية رباب محمود",
@@ -3401,7 +3887,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 304
+    "id": 304,
+    "lat": 40.81975,
+    "lon": -83.903375
   },
   {
     "name": "صيدلية محمد ابراهيم",
@@ -3412,7 +3900,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 305
+    "id": 305,
+    "lat": 40.821626,
+    "lon": -83.872875
   },
   {
     "name": "صيدلية هيلين",
@@ -3423,7 +3913,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 306
+    "id": 306,
+    "lat": 40.822128,
+    "lon": -83.872248
   },
   {
     "name": "صيدلية سهر سليمان",
@@ -3434,7 +3926,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 307
+    "id": 307,
+    "lat": 40.823755,
+    "lon": -83.864245
   },
   {
     "name": "صيدلية حلا جورج الحواط",
@@ -3445,7 +3939,9 @@
     "whatsapp": "0994038218",
     "isDuty": false,
     "shift": "day",
-    "id": 308
+    "id": 308,
+    "lat": 40.81863,
+    "lon": -83.881247
   },
   {
     "name": "صيدلية شربل",
@@ -3456,7 +3952,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 309
+    "id": 309,
+    "lat": 40.852005,
+    "lon": -83.822372
   },
   {
     "name": "صيدلية دانا بيطار",
@@ -3467,7 +3965,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 310
+    "id": 310,
+    "lat": 40.819251,
+    "lon": -83.87487
   },
   {
     "name": "صيدلية حمزة محمد",
@@ -3478,7 +3978,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 311
+    "id": 311,
+    "lat": 40.82713,
+    "lon": -83.860495
   },
   {
     "name": "صيدلية ميس هيثم الجمال",
@@ -3489,7 +3991,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 312
+    "id": 312,
+    "lat": 40.821625,
+    "lon": -83.883122
   },
   {
     "name": "صيدلية كارينا",
@@ -3510,8 +4014,10 @@
     "phone": "",
     "whatsapp": "",
     "isDuty": true,
-    "shift": "day",
-    "id": 314
+    "shift": "both",
+    "id": 314,
+    "lat": 40.843252,
+    "lon": -83.842997
   },
   {
     "name": "صيدلية تيما",
@@ -3522,7 +4028,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 315
+    "id": 315,
+    "lat": 40.821378,
+    "lon": -83.881748
   },
   {
     "name": "صيدلية البيان البازار",
@@ -3533,7 +4041,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 316
+    "id": 316,
+    "lat": 40.818504,
+    "lon": -83.874997
   },
   {
     "name": "صيدلية ريم الكحت",
@@ -3544,7 +4054,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 317
+    "id": 317,
+    "lat": 40.819001,
+    "lon": -83.875248
   },
   {
     "name": "صيدلية إيفا معروف",
@@ -3555,7 +4067,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 318
+    "id": 318,
+    "lat": 40.820625,
+    "lon": -83.874995
   },
   {
     "name": "صيدلية علاء",
@@ -3566,7 +4080,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 319
+    "id": 319,
+    "lat": 40.825254,
+    "lon": -83.936248
   },
   {
     "name": "صيدلية علي علوش",
@@ -3577,7 +4093,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 320
+    "id": 320,
+    "lat": 40.842127,
+    "lon": -83.846372
   },
   {
     "name": "صيدلية ميس",
@@ -3588,7 +4106,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 321
+    "id": 321,
+    "lat": 40.84513,
+    "lon": -83.914125
   },
   {
     "name": "صيدلية كامل ابراهيم الزراعية",
@@ -3599,7 +4119,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 322
+    "id": 322,
+    "lat": 40.819001,
+    "lon": -83.880875
   },
   {
     "name": "صيدلية ميساء محمد",
@@ -3610,7 +4132,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 323
+    "id": 323,
+    "lat": 40.819001,
+    "lon": -83.880875
   },
   {
     "name": "صيدلية ماري باشور",
@@ -3621,7 +4145,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 324
+    "id": 324,
+    "lat": 40.819001,
+    "lon": -83.880875
   },
   {
     "name": "صيدلية تهامة الياس",
@@ -3632,7 +4158,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 325
+    "id": 325,
+    "lat": 40.782625,
+    "lon": -83.915875
   },
   {
     "name": "صيدلية غيث",
@@ -3643,7 +4171,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 326
+    "id": 326,
+    "lat": 40.848254,
+    "lon": -83.912248
   },
   {
     "name": "صيدلية العوجان الزراعية",
@@ -3654,7 +4184,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 327
+    "id": 327,
+    "lat": 40.843,
+    "lon": -83.82037
   },
   {
     "name": "صيدلية الرضوان",
@@ -3665,7 +4197,9 @@
     "whatsapp": "0987374324",
     "isDuty": false,
     "shift": "day",
-    "id": 328
+    "id": 328,
+    "lat": 40.852501,
+    "lon": -83.955373
   },
   {
     "name": "صيدلية مروان البابا",
@@ -3676,7 +4210,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 329
+    "id": 329,
+    "lat": 40.820876,
+    "lon": -83.87637
   },
   {
     "name": "صيدلية ريمة",
@@ -3687,7 +4223,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 330
+    "id": 330,
+    "lat": 40.81863,
+    "lon": -83.881247
   },
   {
     "name": "صيدلية هبة ديب",
@@ -3698,7 +4236,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 331
+    "id": 331,
+    "lat": 40.777001,
+    "lon": -83.846498
   },
   {
     "name": "صيدلية علاء ابراهيم",
@@ -3709,7 +4249,9 @@
     "whatsapp": "0955770221",
     "isDuty": false,
     "shift": "day",
-    "id": 332
+    "id": 332,
+    "lat": 40.774001,
+    "lon": -83.851123
   },
   {
     "name": "صيدلية سومر",
@@ -3720,7 +4262,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 333
+    "id": 333,
+    "lat": 40.8485,
+    "lon": -83.911875
   },
   {
     "name": "صيدلية حلا الحواط",
@@ -3731,7 +4275,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 334
+    "id": 334,
+    "lat": 40.817254,
+    "lon": -83.87375
   },
   {
     "name": "صيدلية يونس اسبر",
@@ -3742,7 +4288,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 335
+    "id": 335,
+    "lat": 40.851251,
+    "lon": -83.91225
   },
   {
     "name": "صيدلية ياسر ونوس",
@@ -3753,7 +4301,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 336
+    "id": 336,
+    "lat": 40.848254,
+    "lon": -83.912248
   },
   {
     "name": "صيدلية رغد محمود",
@@ -3764,7 +4314,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 337
+    "id": 337,
+    "lat": 40.843126,
+    "lon": -83.914498
   },
   {
     "name": "صيدلية فاطمة حسن",
@@ -3775,7 +4327,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 338
+    "id": 338,
+    "lat": 40.821129,
+    "lon": -83.8735
   },
   {
     "name": "صيدلية لمى بدور",
@@ -3786,7 +4340,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 339
+    "id": 339,
+    "lat": 40.818501,
+    "lon": -83.87262
   },
   {
     "name": "صيدلية عين ال",
@@ -3797,7 +4353,9 @@
     "whatsapp": "0931813332",
     "isDuty": false,
     "shift": "day",
-    "id": 340
+    "id": 340,
+    "lat": 40.772876,
+    "lon": -83.848875
   },
   {
     "name": "صيدلية رنيم مقصود",
@@ -3819,7 +4377,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 342
+    "id": 342,
+    "lat": 40.843879,
+    "lon": -83.91412
   },
   {
     "name": "صيدلية مها حمدان",
@@ -3830,7 +4390,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 343
+    "id": 343,
+    "lat": 40.819751,
+    "lon": -83.87537
   },
   {
     "name": "صيدلية غيث شعبان",
@@ -3841,7 +4403,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 344
+    "id": 344,
+    "lat": 40.843879,
+    "lon": -83.91412
   },
   {
     "name": "صيدلية سانت",
@@ -3852,7 +4416,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 345
+    "id": 345,
+    "lat": 40.820626,
+    "lon": -83.881248
   },
   {
     "name": "صيدلية أمحوش",
@@ -3863,7 +4429,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 346
+    "id": 346,
+    "lat": 40.767004,
+    "lon": -83.874873
   },
   {
     "name": "صيدلية رنيم غانم علي",
@@ -3874,7 +4442,9 @@
     "whatsapp": "0936536949",
     "isDuty": false,
     "shift": "day",
-    "id": 347
+    "id": 347,
+    "lat": 40.848252,
+    "lon": -83.912248
   },
   {
     "name": "صيدلية ريتا",
@@ -3885,7 +4455,9 @@
     "whatsapp": "",
     "isDuty": false,
     "shift": "day",
-    "id": 348
+    "id": 348,
+    "lat": 40.8365,
+    "lon": -83.91975
   },
   {
     "name": "صيدلية ماهر",
@@ -3896,7 +4468,9 @@
     "whatsapp": "0935631612",
     "isDuty": false,
     "shift": "day",
-    "id": 349
+    "id": 349,
+    "lat": 40.855003,
+    "lon": -83.063497
   },
   {
     "name": "صيدلية فائزوسوف",
@@ -4402,7 +4976,7 @@
     "lat": 34.8778467,
     "lon": 35.8940859,
     "isDuty": true,
-    "shift": "day",
+    "shift": "both",
     "id": 388
   },
   {
@@ -4961,7 +5535,7 @@
     "lat": 34.9090368,
     "lon": 35.9291691,
     "isDuty": true,
-    "shift": "day",
+    "shift": "both",
     "id": 431
   },
   {
@@ -5065,7 +5639,7 @@
     "lat": 35.0975607,
     "lon": 36.1968997,
     "isDuty": true,
-    "shift": "day",
+    "shift": "both",
     "id": 439
   },
   {
@@ -5676,7 +6250,456 @@
     "lat": 34.7100285,
     "lon": 36.3710261,
     "isDuty": true,
-    "shift": "day",
+    "shift": "both",
     "id": 486
+  },
+  {
+    "name": "صيدلية ليلي",
+    "pharmacist": "",
+    "region": "مدينة طرطوس",
+    "address": "كنيسة السيدة طرطوس غرب المتحف شمال",
+    "phone": "043322104",
+    "whatsapp": "",
+    "isDuty": true,
+    "shift": "both",
+    "id": 487
+  },
+  {
+    "name": "الصيدلية الزراعية",
+    "pharmacist": "",
+    "region": "مدينة طرطوس",
+    "address": "شارع الثورة طرطوس",
+    "phone": "",
+    "whatsapp": "",
+    "isDuty": false,
+    "shift": "day",
+    "lat": 40.886251,
+    "lon": -83.116622,
+    "id": 488
+  },
+  {
+    "name": "صيدلية عامر حيدر",
+    "pharmacist": "",
+    "region": "مدينة طرطوس",
+    "address": "طرطوس",
+    "phone": "",
+    "whatsapp": "",
+    "isDuty": false,
+    "shift": "day",
+    "lat": 40.896125,
+    "lon": -83.121495,
+    "id": 489
+  },
+  {
+    "name": "صيدلية حياة",
+    "pharmacist": "",
+    "region": "مدينة طرطوس",
+    "address": "شارع المينا",
+    "phone": "",
+    "whatsapp": "",
+    "isDuty": false,
+    "shift": "day",
+    "lat": 40.898128,
+    "lon": -83.12437,
+    "id": 490
+  },
+  {
+    "name": "صيدلية الدريكيش",
+    "pharmacist": "",
+    "region": "الدريكيش",
+    "address": "الدريكيش طريق درسة الثورة",
+    "phone": "043568100",
+    "whatsapp": "",
+    "isDuty": false,
+    "shift": "day",
+    "lat": 40.894876,
+    "lon": -83.86162,
+    "id": 491
+  },
+  {
+    "name": "صيدلية بانياس",
+    "pharmacist": "",
+    "region": "بانياس",
+    "address": "بانياس شارع شكري القوتلي",
+    "phone": "",
+    "whatsapp": "",
+    "isDuty": false,
+    "shift": "day",
+    "lat": 40.186379,
+    "lon": -83.049995,
+    "id": 492
+  },
+  {
+    "name": "صيدلية د. رندة بدر",
+    "pharmacist": "",
+    "region": "بانياس",
+    "address": "بانياس",
+    "phone": "",
+    "whatsapp": "",
+    "isDuty": false,
+    "shift": "day",
+    "lat": 40.189876,
+    "lon": -83.046625,
+    "id": 493
+  },
+  {
+    "name": "صيدلية الحياة غسان سليمان",
+    "pharmacist": "",
+    "region": "بانياس",
+    "address": "بانياس",
+    "phone": "043711981",
+    "whatsapp": "",
+    "isDuty": false,
+    "shift": "day",
+    "lat": 40.188754,
+    "lon": -83.046997,
+    "id": 494
+  },
+  {
+    "name": "صيدلية مريم بانياس",
+    "pharmacist": "",
+    "region": "بانياس",
+    "address": "بانياس",
+    "phone": "",
+    "whatsapp": "",
+    "isDuty": false,
+    "shift": "day",
+    "lat": 40.900125,
+    "lon": -83.8915,
+    "id": 495
+  },
+  {
+    "name": "صيدلية مايا بانياس",
+    "pharmacist": "",
+    "region": "بانياس",
+    "address": "بانياس",
+    "phone": "",
+    "whatsapp": "",
+    "isDuty": false,
+    "shift": "day",
+    "lat": 40.195129,
+    "lon": -83.040872,
+    "id": 496
+  },
+  {
+    "name": "صيدلية فراس شحيدة",
+    "pharmacist": "",
+    "region": "بانياس",
+    "address": "بانياس",
+    "phone": "",
+    "whatsapp": "",
+    "isDuty": false,
+    "shift": "day",
+    "lat": 40.202125,
+    "lon": -83.041873,
+    "id": 497
+  },
+  {
+    "name": "صيدلية لميس علي الدريكيش",
+    "pharmacist": "",
+    "region": "الدريكيش",
+    "address": "الدريكيش شارع الدكتور حيدر مرهج",
+    "phone": "043560024",
+    "whatsapp": "",
+    "isDuty": false,
+    "shift": "day",
+    "lat": 40.894002,
+    "lon": -83.87125,
+    "id": 498
+  },
+  {
+    "name": "صيدلية البيان بانياس",
+    "pharmacist": "",
+    "region": "بانياس",
+    "address": "بانياس",
+    "phone": "",
+    "whatsapp": "",
+    "isDuty": false,
+    "shift": "day",
+    "lat": 40.188628,
+    "lon": -83.028625,
+    "id": 499
+  },
+  {
+    "name": "صيدلية صبا بانياس",
+    "pharmacist": "",
+    "region": "بانياس",
+    "address": "مقابل محطة بانياس للمحروقات",
+    "phone": "0437769126",
+    "whatsapp": "",
+    "isDuty": false,
+    "shift": "day",
+    "lat": 40.199626,
+    "lon": -83.042995,
+    "id": 500
+  },
+  {
+    "name": "صيدلية راما بانياس",
+    "pharmacist": "",
+    "region": "بانياس",
+    "address": "بانياس",
+    "phone": "0995862241",
+    "whatsapp": "0995862241",
+    "isDuty": false,
+    "shift": "day",
+    "lat": 40.186876,
+    "lon": -83.05125,
+    "id": 501
+  },
+  {
+    "name": "صيدلية رنيم بانياس",
+    "pharmacist": "",
+    "region": "بانياس",
+    "address": "بانياس",
+    "phone": "",
+    "whatsapp": "",
+    "isDuty": false,
+    "shift": "day",
+    "lat": 40.196255,
+    "lon": -83.04312,
+    "id": 502
+  },
+  {
+    "name": "صيدلية هبة بانياس",
+    "pharmacist": "",
+    "region": "بانياس",
+    "address": "بانياس",
+    "phone": "",
+    "whatsapp": "",
+    "isDuty": false,
+    "shift": "day",
+    "lat": 40.197627,
+    "lon": -83.037995,
+    "id": 503
+  },
+  {
+    "name": "صيدلية زراعية نقابة المهندسين",
+    "pharmacist": "",
+    "region": "الدريكيش",
+    "address": "الدريكيش",
+    "phone": "",
+    "whatsapp": "",
+    "isDuty": false,
+    "shift": "day",
+    "lat": 40.897379,
+    "lon": -83.880622,
+    "id": 504
+  },
+  {
+    "name": "صيدلية الشيخ بدر - الاء طلال اسماعيل",
+    "pharmacist": "",
+    "region": "الشيخ بدر",
+    "address": "الشيخ بدر",
+    "phone": "",
+    "whatsapp": "",
+    "isDuty": false,
+    "shift": "day",
+    "lat": 40.99088,
+    "lon": -83.921247,
+    "id": 505
+  },
+  {
+    "name": "صيدلية حيدرة",
+    "pharmacist": "",
+    "region": "الشيخ بدر",
+    "address": "مركز الشيخ بدر",
+    "phone": "",
+    "whatsapp": "",
+    "isDuty": false,
+    "shift": "day",
+    "id": 506
+  },
+  {
+    "name": "صيدلية نغم الشيخ بدر",
+    "pharmacist": "",
+    "region": "الشيخ بدر",
+    "address": "الشيخ بدر",
+    "phone": "",
+    "whatsapp": "",
+    "isDuty": false,
+    "shift": "day",
+    "lat": 40.992005,
+    "lon": -83.920745,
+    "id": 507
+  },
+  {
+    "name": "صيدلية لميس الشيخ بدر",
+    "pharmacist": "",
+    "region": "الشيخ بدر",
+    "address": "الشيخ بدر",
+    "phone": "",
+    "whatsapp": "",
+    "isDuty": false,
+    "shift": "day",
+    "lat": 40.99038,
+    "lon": -83.921748,
+    "id": 508
+  },
+  {
+    "name": "صيدلية كنانة سليمان الشيخ بدر",
+    "pharmacist": "",
+    "region": "الشيخ بدر",
+    "address": "الشيخ بدر",
+    "phone": "",
+    "whatsapp": "",
+    "isDuty": false,
+    "shift": "day",
+    "lat": 40.994626,
+    "lon": -83.90375,
+    "id": 509
+  },
+  {
+    "name": "صيدلية زراعية بانياس",
+    "pharmacist": "",
+    "region": "بانياس",
+    "address": "بانياس",
+    "phone": "",
+    "whatsapp": "",
+    "isDuty": false,
+    "shift": "day",
+    "lat": 40.095501,
+    "lon": -83.042875,
+    "id": 510
+  },
+  {
+    "name": "صيدلية البيان صافيتا",
+    "pharmacist": "",
+    "region": "صافيتا",
+    "address": "صافيتا",
+    "phone": "",
+    "whatsapp": "",
+    "isDuty": false,
+    "shift": "day",
+    "lat": 40.819379,
+    "lon": -83.899748,
+    "id": 511
+  },
+  {
+    "name": "صيدلية كنانة صافيتا",
+    "pharmacist": "",
+    "region": "صافيتا",
+    "address": "صافيتا",
+    "phone": "",
+    "whatsapp": "",
+    "isDuty": false,
+    "shift": "day",
+    "lat": 40.799503,
+    "lon": -83.944872,
+    "id": 512
+  },
+  {
+    "name": "صيدلية البتول صافيتا",
+    "pharmacist": "",
+    "region": "صافيتا",
+    "address": "مركز صافيتا",
+    "phone": "0980198138",
+    "whatsapp": "0980198138",
+    "isDuty": false,
+    "shift": "day",
+    "id": 513
+  },
+  {
+    "name": "صيدلية يارا صافيتا",
+    "pharmacist": "",
+    "region": "صافيتا",
+    "address": "صافيتا",
+    "phone": "",
+    "whatsapp": "",
+    "isDuty": false,
+    "shift": "day",
+    "lat": 40.818504,
+    "lon": -83.874997,
+    "id": 514
+  },
+  {
+    "name": "صيدلية الامل صافيتا",
+    "pharmacist": "",
+    "region": "صافيتا",
+    "address": "صافيتا",
+    "phone": "",
+    "whatsapp": "",
+    "isDuty": false,
+    "shift": "day",
+    "lat": 40.821002,
+    "lon": -83.876122,
+    "id": 515
+  },
+  {
+    "name": "صيدلية رنيم مقصود - أبو علاء",
+    "pharmacist": "",
+    "region": "صافيتا",
+    "address": "صافيتا",
+    "phone": "",
+    "whatsapp": "",
+    "isDuty": false,
+    "shift": "day",
+    "lat": 40.758375,
+    "lon": -83.868125,
+    "id": 516
+  },
+  {
+    "name": "مركز صافي الزراعي",
+    "pharmacist": "",
+    "region": "صافيتا",
+    "address": "صافيتا محمود شحادة",
+    "phone": "0932891877",
+    "whatsapp": "0932891877",
+    "isDuty": false,
+    "shift": "day",
+    "lat": 40.820879,
+    "lon": -83.876747,
+    "id": 517
+  },
+  {
+    "name": "صيدلية رهف صافيتا",
+    "pharmacist": "",
+    "region": "صافيتا",
+    "address": "صافيتا",
+    "phone": "0994428278",
+    "whatsapp": "0994428278",
+    "isDuty": false,
+    "shift": "day",
+    "lat": 40.838,
+    "lon": -83.974,
+    "id": 518
+  },
+  {
+    "name": "صيدلية صافيتا المركزية",
+    "pharmacist": "",
+    "region": "صافيتا",
+    "address": "صافيتا",
+    "phone": "0993003952",
+    "whatsapp": "0993003952",
+    "isDuty": false,
+    "shift": "day",
+    "lat": 40.69625,
+    "lon": -83.8865,
+    "id": 519
+  },
+  {
+    "name": "صيدلية علاء صافيتا",
+    "pharmacist": "",
+    "region": "صافيتا",
+    "address": "صافيتا",
+    "phone": "",
+    "whatsapp": "",
+    "isDuty": false,
+    "shift": "day",
+    "lat": 40.734375,
+    "lon": -83.850123,
+    "id": 520
+  },
+  {
+    "name": "صيدلية رنيم صافيتا",
+    "pharmacist": "",
+    "region": "صافيتا",
+    "address": "صافيتا",
+    "phone": "",
+    "whatsapp": "",
+    "isDuty": false,
+    "shift": "day",
+    "lat": 40.853001,
+    "lon": -83.802373,
+    "id": 521
   }
 ]
