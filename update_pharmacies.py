@@ -6,9 +6,11 @@ from bs4 import BeautifulSoup
 DATA_FILE = "data.json"
 OVERPASS_SERVERS = [
     "https://overpass-api.de" + "/api/interpreter",
-    "https://kumi.systems" + "/api/interpreter"
+    "https://kumi.systems" + "/api/interpreter",
+    "https://mail.ru" + "/api/interpreter"
 ]
 TELEGRAM_URL = "https://t.me" + "/s/hilalsabrah"
+HEADERS = {"User-Agent": "TartousPharmaApp/1.0 (TechnoByte)"}
 
 def load_existing_data():
     try:
@@ -46,22 +48,25 @@ def map_region_name(raw_city, lat, lon):
     return guess_region_by_coords(lat, lon)
 
 def fetch_all_tartous_osm():
+    # يبحث عن كل صيدلية بالتصنيف أو بالاسم العربي/الإنكليزي في كامل محافظة طرطوس
     query = """
-    [out:json][timeout:45];
+    [out:json][timeout:60];
     (
-      node["amenity"="pharmacy"](34.62,35.85,35.25,36.35);
-      way["amenity"="pharmacy"](34.62,35.85,35.25,36.35);
-      relation["amenity"="pharmacy"](34.62,35.85,35.25,36.35);
-      node["healthcare"="pharmacy"](34.62,35.85,35.25,36.35);
-      way["healthcare"="pharmacy"](34.62,35.85,35.25,36.35);
+      nwr["amenity"="pharmacy"](34.60,35.80,35.30,36.40);
+      nwr["healthcare"="pharmacy"](34.60,35.80,35.30,36.40);
+      nwr["shop"="chemist"](34.60,35.80,35.30,36.40);
+      nwr["name"~"صيدلية|Pharmacy",i](34.60,35.80,35.30,36.40);
+      nwr["name:ar"~"صيدلية"](34.60,35.80,35.30,36.40);
     );
     out center;
     """
     for url in OVERPASS_SERVERS:
         try:
-            res = requests.post(url, data={"data": query}, timeout=50)
+            res = requests.post(url, data={"data": query}, headers=HEADERS, timeout=60)
+            print(f"Server {url} status: {res.status_code}")
             if res.status_code == 200:
                 elements = res.json().get("elements", [])
+                print(f"Found {len(elements)} raw elements on map")
                 osm_list = []
                 for el in elements:
                     tags = el.get("tags", {})
@@ -89,22 +94,20 @@ def fetch_all_tartous_osm():
                         "shift": "day"
                     })
                 if osm_list:
-                    print(f"Fetched {len(osm_list)} pharmacies from {url}")
                     return osm_list
         except Exception as e:
-            print(f"Server {url} failed:", e)
+            print(f"Server {url} error:", e)
     return []
 
-def fetch_telegram_duty_text():
+def fetch_telegram_messages():
     try:
-        res = requests.get(TELEGRAM_URL, timeout=15)
+        res = requests.get(TELEGRAM_URL, headers=HEADERS, timeout=20)
         soup = BeautifulSoup(res.text, "html.parser")
         messages = soup.find_all("div", class_="tgme_widget_message_text")
-        recent_texts = [m.get_text(" ", strip=True) for m in messages[-5:]]
-        return "\n".join(recent_texts)
+        return [m.get_text("\n", strip=True) for m in messages[-10:]]
     except Exception as e:
         print("Telegram Error:", e)
-        return ""
+        return []
 
 def normalize_name(name):
     name = re.sub(r"صيدلية|الدكتور|الدكتورة|د\.|الشهيد", "", name)
@@ -137,9 +140,29 @@ def main():
                 merged[norm]["phone"] = item["phone"]
                 merged[norm]["whatsapp"] = item["phone"]
 
-    duty_text = fetch_telegram_duty_text()
-    norm_duty_text = normalize_name(duty_text)
+    tg_messages = fetch_telegram_messages()
+    full_tg_text = "\n".join(tg_messages)
     
+    # استخراج أي صيدلية جديدة مذكورة في منشورات تيليجرام وإضافتها للدليل تلقائياً
+    for line in full_tg_text.splitlines():
+        if "صيدلية" in line:
+            match = re.search(r"(صيدلية\s+[\u0600-\u06FF\s]{2,25})", line)
+            if match:
+                raw_name = match.group(1).strip()
+                norm = normalize_name(raw_name)
+                if len(norm) >= 3 and norm not in merged:
+                    merged[norm] = {
+                        "name": raw_name,
+                        "pharmacist": "",
+                        "region": "مدينة طرطوس",
+                        "address": "محافظة طرطوس (محدث من المناوبات)",
+                        "phone": "",
+                        "whatsapp": "",
+                        "isDuty": True,
+                        "shift": "day"
+                    }
+
+    norm_duty_text = normalize_name(full_tg_text)
     final_list = []
     for idx, (norm_name, pharma) in enumerate(merged.items(), start=1):
         pharma["id"] = idx
@@ -149,6 +172,7 @@ def main():
                 pharma["shift"] = "day"
         final_list.append(pharma)
 
+    print(f"Total saved pharmacies: {len(final_list)}")
     with open(DATA_FILE, "w", encoding="utf-8") as f:
         json.dump(final_list, f, ensure_ascii=False, indent=2)
 
