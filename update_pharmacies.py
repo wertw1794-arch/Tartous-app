@@ -10,9 +10,10 @@ OVERPASS_URL = "https://overpass-api.de" + "/api/interpreter"
 TELEGRAM_CHANNELS = [
     "hilalsabrah",
     "tartous_news",
-    "tartousnow"
+    "tartousnow",
+    "tartous_alhadath"
 ]
-HEADERS = {"User-Agent": "TartousPharmaApp/2.0 (TechnoByte)"}
+HEADERS = {"User-Agent": "TartousPharmaApp/3.0 (TechnoByte)"}
 
 def load_existing_data():
     try:
@@ -85,12 +86,11 @@ def fetch_all_tartous_osm():
                     "shift": "day"
                 })
             return osm_list
-    except Exception as e:
-        print("OSM Error:", e)
+    except Exception:
+        pass
     return []
 
-def fetch_telegram_archive(channel, pages=8):
-    # سحب عدة صفحات من أرشيف القناة لجمع أكبر عدد من الصيدليات المناوبة السابقة والحالية
+def fetch_telegram_archive(channel, pages=35):
     base_url = "https://t.me" + f"/s/{channel}"
     all_messages = []
     before_id = None
@@ -113,9 +113,8 @@ def fetch_telegram_archive(channel, pages=8):
                 text_div = div.find("div", class_="tgme_widget_message_text")
                 if text_div:
                     all_messages.append(text_div.get_text("\n", strip=True))
-            time.sleep(0.5)
-        except Exception as e:
-            print(f"Archive error ({channel}):", e)
+            time.sleep(0.3)
+        except Exception:
             break
     return all_messages
 
@@ -129,23 +128,29 @@ def normalize_name(name):
 
 def extract_pharmacies_from_text(text, merged, mark_duty=False):
     current_region = "مدينة طرطوس"
+    is_pharmacy_post = ("صيدل" in text or "مناوب" in text)
     for line in text.splitlines():
         line = line.strip()
         if not line:
             continue
-        # تحديث المنطقة الحالية إذا كان السطر عنواناً لمنطقة (مثل: صيدليات بانياس المناوبة)
         if any(r in line for r in ["بانياس", "صافيتا", "دريكيش", "شيخ بدر", "القدموس", "طرطوس"]) and len(line) < 45:
             current_region = detect_region_from_text(line)
         
-        # البحث عن اسم الصيدلية ورقم الهاتف إن وجد في السطر
-        matches = re.findall(r"(صيدلية\s+[\u0600-\u06FF\s]{2,28})", line)
         phone_match = re.search(r"(09\d{8}|043\d{6,7}|\+963\d{8,9})", line.replace(" ", ""))
         phone = phone_match.group(1) if phone_match else ""
         
+        # 1. البحث عن صيغة "صيدلية كذا"
+        matches = re.findall(r"(صيدلية\s+[\u0600-\u06FF\s]{2,28})", line)
+        # 2. البحث عن صيغة القوائم المرقمة داخل منشورات الصيدليات (مثل: 1- د. فلان الفلاني)
+        if not matches and is_pharmacy_post:
+            num_match = re.match(r"^(?:\d+[\-\.\)\s]+|[\-\•\*]\s*)(?:د\.|الدكتور|الدكتورة)?\s*([\u0600-\u06FF\s]{4,28})", line)
+            if num_match:
+                matches = ["صيدلية " + num_match.group(1).strip()]
+
         for raw_name in matches:
-            clean_name = re.split(r"[-–:،(]|هاتف|رقم|مقابل|جانب|شارع|قرب|حي|بناء", raw_name)[0].strip()
+            clean_name = re.split(r"[-–:،(]|هاتف|رقم|مقابل|جانب|شارع|قرب|حي|بناء|جوال|ارضي", raw_name)[0].strip()
             norm = normalize_name(clean_name)
-            if len(norm) < 3 or norm in ["طرطوس", "بانياس", "صافيتا", "الدريكيش", "الشيخ بدر", "مناوبه"]:
+            if len(norm) < 3 or any(bad in norm for bad in ["طرطوس", "بانياس", "صافيتا", "الدريكيش", "الشيخ بدر", "مناوب", "نهاري", "ليلي", "نقاب", "فرع", "تاريخ"]):
                 continue
             if norm not in merged:
                 merged[norm] = {
@@ -173,30 +178,26 @@ def main():
             item["isDuty"] = False
             merged[norm] = item
 
-    # 1. سحب بيانات الخريطة المفتوحة
     for item in fetch_all_tartous_osm():
         norm = normalize_name(item["name"])
         if norm and norm not in merged:
             merged[norm] = item
 
-    # 2. سحب أرشيف قنوات تيليجرام لجمع مئات الصيدليات
     latest_duty_text = ""
     for ch in TELEGRAM_CHANNELS:
-        msgs = fetch_telegram_archive(ch, pages=8)
+        msgs = fetch_telegram_archive(ch, pages=35)
         if msgs:
             latest_duty_text += "\n" + "\n".join(msgs[-3:])
             for m in msgs:
-                if "صيدلية" in m and ("مناوب" in m or "طرطوس" in m or "بانياس" in m or "صافيتا" in m):
+                if "صيدل" in m or "مناوب" in m:
                     extract_pharmacies_from_text(m, merged, mark_duty=False)
 
-    # 3. قراءة أي صيدليات إضافية من ملف extra_pharmacies.txt إن وجد
     try:
         with open(EXTRA_FILE, "r", encoding="utf-8") as f:
             extract_pharmacies_from_text(f.read(), merged, mark_duty=False)
     except Exception:
         pass
 
-    # 4. تحديد المناوبة اليوم من أحدث المنشورات
     norm_latest = normalize_name(latest_duty_text)
     final_list = []
     for idx, (norm_name, pharma) in enumerate(merged.items(), start=1):
@@ -205,10 +206,8 @@ def main():
             pharma["isDuty"] = True
         final_list.append(pharma)
 
-    print(f"Total pharmacies collected: {len(final_list)}")
     with open(DATA_FILE, "w", encoding="utf-8") as f:
         json.dump(final_list, f, ensure_ascii=False, indent=2)
 
 if __name__ == "__main__":
     main()
-
