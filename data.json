@@ -9,7 +9,7 @@
     "whatsapp": "963933225511",
     "mapUrl": "https://google.com",
     "fbUrl": "",
-    "isDuty": true,
+    "isDuty": false,
     "shift": "day"
   },
   {
@@ -22,7 +22,7 @@
     "whatsapp": "963944314422",
     "mapUrl": "https://google.com",
     "fbUrl": "",
-    "isDuty": true,
+    "isDuty": false,
     "shift": "night"
   },
   {
@@ -204,7 +204,7 @@
     "whatsapp": "963933711223",
     "mapUrl": "https://google.com",
     "fbUrl": "",
-    "isDuty": true,
+    "isDuty": false,
     "shift": "day"
   },
   {
@@ -217,7 +217,7 @@
     "whatsapp": "963944712554",
     "mapUrl": "https://google.com",
     "fbUrl": "",
-    "isDuty": true,
+    "isDuty": false,
     "shift": "night"
   },
   {
@@ -269,7 +269,7 @@
     "whatsapp": "963955611887",
     "mapUrl": "https://google.com",
     "fbUrl": "",
-    "isDuty": true,
+    "isDuty": false,
     "shift": "day"
   },
   {
@@ -282,7 +282,7 @@
     "whatsapp": "963933612334",
     "mapUrl": "https://google.com",
     "fbUrl": "",
-    "isDuty": true,
+    "isDuty": false,
     "shift": "night"
   },
   {
@@ -334,7 +334,7 @@
     "whatsapp": "963933651332",
     "mapUrl": "https://google.com",
     "fbUrl": "",
-    "isDuty": true,
+    "isDuty": false,
     "shift": "day"
   },
   {
@@ -347,7 +347,7 @@
     "whatsapp": "963944652445",
     "mapUrl": "https://google.com",
     "fbUrl": "",
-    "isDuty": true,
+    "isDuty": false,
     "shift": "night"
   },
   {
@@ -373,7 +373,7 @@
     "whatsapp": "963933671445",
     "mapUrl": "https://google.com",
     "fbUrl": "",
-    "isDuty": true,
+    "isDuty": false,
     "shift": "day"
   },
   {
