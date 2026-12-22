@@ -597,5 +597,38 @@
     "isDuty": true,
     "shift": "day",
     "id": 49
+  },
+  {
+    "name": "صيدلية تموز ٢٠٢٦",
+    "pharmacist": "",
+    "region": "مدينة طرطوس",
+    "address": "محافظة طرطوس - مدينة طرطوس",
+    "phone": "",
+    "whatsapp": "",
+    "isDuty": true,
+    "shift": "day",
+    "id": 50
+  },
+  {
+    "name": "صيدلية لدعم الصفحة",
+    "pharmacist": "",
+    "region": "مدينة طرطوس",
+    "address": "محافظة طرطوس - مدينة طرطوس",
+    "phone": "",
+    "whatsapp": "",
+    "isDuty": true,
+    "shift": "day",
+    "id": 51
+  },
+  {
+    "name": "صيدلية ٱب ٢٠٢٦",
+    "pharmacist": "",
+    "region": "مدينة طرطوس",
+    "address": "محافظة طرطوس - مدينة طرطوس",
+    "phone": "",
+    "whatsapp": "",
+    "isDuty": true,
+    "shift": "day",
+    "id": 52
   }
 ]
