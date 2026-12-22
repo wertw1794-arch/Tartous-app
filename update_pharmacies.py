@@ -9,14 +9,16 @@ import pytesseract
 DATA_FILE = "data.json"
 EXTRA_FILE = "extra_pharmacies.txt"
 TELEGRAM_CHANNELS = ["hilalsabrah", "tartous_news", "tartousnow"]
-HEADERS = {"User-Agent": "TartousPharmaApp/8.0 (TechnoByte)"}
+HEADERS = {"User-Agent": "TartousPharmaApp/9.0 (TechnoByte)"}
 
-def decode_plus_code(short_code):
+def decode_plus_code(short_code, region=""):
     alphabet = "23456789CFGHJMPQRVWX"
     code = short_code.upper().replace("+", "").strip()
     if len(code) < 6 or any(c not in alphabet for c in code):
         return None, None
-    full = "86GR" + code
+    # بانياس تقع في المربع الشمالي 86HR وبقية محافظة طرطوس في 86GR
+    prefix = "86HR" if ("بانياس" in region or code.startswith(("5W", "5X", "6X", "63"))) else "86GR"
+    full = prefix + code
     lat, lon, res = -90.0, -180.0, 20.0
     for i in range(0, min(len(full), 10), 2):
         lat += alphabet.index(full[i]) * res
@@ -26,7 +28,11 @@ def decode_plus_code(short_code):
         idx = alphabet.index(full[10])
         lat += (idx // 4) * (res / 5.0)
         lon += (idx % 4) * (res / 4.0)
-    return round(lat, 6), round(lon, 6)
+    lat, lon = round(lat, 6), round(lon, 6)
+    # التحقق من أن النقطة داخل حدود محافظة طرطوس وليست في البحر
+    if 34.60 <= lat <= 35.28 and 35.86 <= lon <= 36.35:
+        return lat, lon
+    return None, None
 
 def load_existing_data():
     try:
@@ -64,16 +70,21 @@ def parse_extra_file(merged):
         phone = parts[3] if len(parts) > 3 else ""
         norm = normalize_name(name)
         if not norm: continue
-        lat, lon = decode_plus_code(plus_code)
         region = detect_region(address)
+        lat, lon = decode_plus_code(plus_code, region)
         whatsapp = phone if phone.startswith("09") else ""
         if norm not in merged:
             entry = {"name": name, "pharmacist": "", "region": region, "address": address or f"محافظة طرطوس - {region}", "phone": phone, "whatsapp": whatsapp, "isDuty": False, "shift": "day"}
             if lat and lon: entry["lat"], entry["lon"] = lat, lon
             merged[norm] = entry
         else:
-            if lat and lon and not merged[norm].get("lat"): merged[norm]["lat"], merged[norm]["lon"] = lat, lon
-            if phone and not merged[norm].get("phone"): merged[norm]["phone"], merged[norm]["whatsapp"] = phone, whatsapp
+            if lat and lon:
+                merged[norm]["lat"], merged[norm]["lon"] = lat, lon
+            else:
+                merged[norm].pop("lat", None)
+                merged[norm].pop("lon", None)
+            if phone and not merged[norm].get("phone"):
+                merged[norm]["phone"], merged[norm]["whatsapp"] = phone, whatsapp
 
 def ocr_image_from_url(img_url):
     try:
