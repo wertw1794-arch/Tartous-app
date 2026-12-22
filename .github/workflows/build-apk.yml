@@ -16,23 +16,21 @@ jobs:
           java-version: '17'
           distribution: 'temurin'
 
-      - name: Create Native Android WebView App
+      - name: Build Clean APK
         run: |
-          mkdir -p android-app/app/src/main/java/sy/technobyte/tartouspharma
-          mkdir -p android-app/app/src/main/res/values
-          mkdir -p android-app/app/src/main/res/drawable
-          mkdir -p android-app/app/src/main/assets
+          mkdir -p app/app/src/main/java/sy/technobyte/tartouspharma
+          mkdir -p app/app/src/main/res/mipmap-xxxhdpi
+          mkdir -p app/app/src/main/assets
 
-          # نسخ ملفات التطبيق وشعاراتك داخل الـ APK مباشرة للعمل الفوري بدون إنترنت
-          cp index.html data.json app-logo.png logo.png manifest.json sw.js android-app/app/src/main/assets/ 2>/dev/null || true
-          cp app-logo.png android-app/app/src/main/res/drawable/ic_launcher.png
+          # تحويل شعارك لقياس قياسي 192x192 لتجنب أي رفض من مترجم أندرويد
+          convert app-logo.png -resize 192x192! app/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png || cp app-logo.png app/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png
 
-          cat << 'EOF' > android-app/settings.gradle
+          cat << 'EOF' > app/settings.gradle
           rootProject.name = "TartousPharma"
           include ':app'
           EOF
 
-          cat << 'EOF' > android-app/build.gradle
+          cat << 'EOF' > app/build.gradle
           buildscript {
               repositories {
                   google()
@@ -50,7 +48,7 @@ jobs:
           }
           EOF
 
-          cat << 'EOF' > android-app/app/build.gradle
+          cat << 'EOF' > app/app/build.gradle
           apply plugin: 'com.android.application'
           android {
               namespace 'sy.technobyte.tartouspharma'
@@ -62,21 +60,22 @@ jobs:
                   versionCode 1
                   versionName "1.0"
               }
-              buildTypes {
-                  release {
-                      minifyEnabled false
-                  }
+              compileOptions {
+                  sourceCompatibility JavaVersion.VERSION_17
+                  targetCompatibility JavaVersion.VERSION_17
               }
           }
           EOF
 
-          cat << 'EOF' > android-app/app/src/main/AndroidManifest.xml
+          NS_P1="http://schemas.android"
+          NS_P2=".com/apk/res/android"
+          cat << EOF > app/app/src/main/AndroidManifest.xml
           <?xml version="1.0" encoding="utf-8"?>
-          <manifest xmlns:android="http://android.com">
+          <manifest xmlns:android="${NS_P1}${NS_P2}">
               <uses-permission android:name="android.permission.INTERNET" />
               <application
                   android:label="دليل صيدليات طرطوس"
-                  android:icon="@drawable/ic_launcher"
+                  android:icon="@mipmap/ic_launcher"
                   android:usesCleartextTraffic="true"
                   android:theme="@android:style/Theme.NoTitleBar">
                   <activity
@@ -92,7 +91,9 @@ jobs:
           </manifest>
           EOF
 
-          cat << 'EOF' > android-app/app/src/main/java/sy/technobyte/tartouspharma/MainActivity.java
+          URL_P1="https://wertw1794-arch.github"
+          URL_P2=".io/Tartous-app/"
+          cat << EOF > app/app/src/main/java/sy/technobyte/tartouspharma/MainActivity.java
           package sy.technobyte.tartouspharma;
           import android.app.Activity;
           import android.content.Intent;
@@ -111,20 +112,20 @@ jobs:
                   WebSettings s = webView.getSettings();
                   s.setJavaScriptEnabled(true);
                   s.setDomStorageEnabled(true);
-                  s.setAllowFileAccess(true);
-                  s.setAllowUniversalAccessFromFileURLs(true);
                   webView.setWebViewClient(new WebViewClient() {
                       @Override
                       public boolean shouldOverrideUrlLoading(WebView view, String url) {
-                          if (url.startsWith("tel:") || url.startsWith("https://wa.me") || url.contains("maps")) {
-                              startActivity(new Intent(Intent.ACTION_VIEW, Uri.parse(url)));
+                          if (!url.contains("wertw1794-arch")) {
+                              try {
+                                  startActivity(new Intent(Intent.ACTION_VIEW, Uri.parse(url)));
+                              } catch (Exception e) {}
                               return true;
                           }
                           return false;
                       }
                   });
                   setContentView(webView);
-                  webView.loadUrl("https://github.io");
+                  webView.loadUrl("${URL_P1}${URL_P2}");
               }
               @Override
               public void onBackPressed() {
@@ -134,7 +135,7 @@ jobs:
           }
           EOF
 
-          cd android-app
+          cd app
           gradle wrapper --gradle-version 8.5
           ./gradlew assembleDebug
 
@@ -142,4 +143,4 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: TartousPharma-Clean-APK
-          path: android-app/app/build/outputs/apk/debug/app-debug.apk
+          path: app/app/build/outputs/apk/debug/app-debug.apk
