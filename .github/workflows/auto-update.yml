@@ -2,7 +2,7 @@ name: Auto Update Tartous Pharmacies
 
 on:
   schedule:
-    - cron: '0 */6 * * *'
+    - cron: '0 */3 * * *'
   workflow_dispatch:
 
 permissions:
@@ -20,8 +20,13 @@ jobs:
         with:
           python-version: '3.11'
 
-      - name: Install dependencies
-        run: pip install requests beautifulsoup4
+      - name: Install Arabic OCR Engine
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y tesseract-ocr tesseract-ocr-ara
+
+      - name: Install Python dependencies
+        run: pip install requests beautifulsoup4 pytesseract pillow
 
       - name: Run update script
         run: python update_pharmacies.py
@@ -31,4 +36,4 @@ jobs:
           git config --global user.name "TechnoByte Bot"
           git config --global user.email "bot@technobyte.sy"
           git add data.json
-          git diff --quiet && git diff --staged --quiet || (git commit -m "تحديث تلقائي للصيدليات والمناوبات" && git push)
+          git diff --quiet && git diff --staged --quiet || (git commit -m "تحديث تلقائي للمناوبات اليومية" && git push)
