@@ -204,18 +204,6 @@
     "shift": "night"
   },
   {
-    "name": "صيدلية تموز ٢٠٢٦",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "محافظة طرطوس - مدينة طرطوس",
-    "phone": "",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": true,
-    "shift": "both"
-  },
-  {
     "name": "صيدلية جوانا بغدادي",
     "pharmacist": "",
     "region": "مدينة طرطوس",
@@ -310,18 +298,6 @@
     "lon": null,
     "isDuty": true,
     "shift": "day"
-  },
-  {
-    "name": "صيدلية لدعم الصفحة",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "محافظة طرطوس - مدينة طرطوس",
-    "phone": "",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": true,
-    "shift": "night"
   },
   {
     "name": "صيدلية ليلى وهبي",
@@ -850,18 +826,6 @@
     "lon": null,
     "isDuty": false,
     "shift": ""
-  },
-  {
-    "name": "صيدلية زراعية نقابة المهندسين",
-    "pharmacist": "",
-    "region": "الدريكيش",
-    "address": "الدريكيش",
-    "phone": "",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
   },
   {
     "name": "صيدلية زينب حسن",
@@ -4680,18 +4644,6 @@
     "shift": ""
   },
   {
-    "name": "بدون اسم",
-    "pharmacist": "",
-    "region": "صافيتا",
-    "address": "صافيتا",
-    "phone": "",
-    "whatsapp": "",
-    "lat": 34.7732679,
-    "lon": 36.3176822,
-    "isDuty": false,
-    "shift": ""
-  },
-  {
     "name": "صافيتا عين ال",
     "pharmacist": "",
     "region": "صافيتا",
@@ -6636,18 +6588,6 @@
     "shift": "day"
   },
   {
-    "name": "بدون اسم",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "مدينة طرطوس",
-    "phone": "",
-    "whatsapp": "",
-    "lat": 34.884624,
-    "lon": 35.8884165,
-    "isDuty": false,
-    "shift": ""
-  },
-  {
     "name": "تدمري فارما",
     "pharmacist": "",
     "region": "مدينة طرطوس",
@@ -6694,18 +6634,6 @@
     "lon": 35.9094542,
     "isDuty": false,
     "shift": "day"
-  },
-  {
-    "name": "صيدلية",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "مدينة طرطوس",
-    "phone": "",
-    "whatsapp": "",
-    "lat": 34.9507571,
-    "lon": 36.0136472,
-    "isDuty": false,
-    "shift": ""
   },
   {
     "name": "صيدلية آدم",
@@ -12802,41 +12730,5 @@
     "lon": 35.8989417,
     "isDuty": false,
     "shift": ""
-  },
-  {
-    "name": "مستودع أدوية بيت الطب",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "منطقة مدينة طرطوس",
-    "phone": "",
-    "whatsapp": "",
-    "lat": 34.8911173,
-    "lon": 35.8793757,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "مستودع المستقبل",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "منطقة مدينة طرطوس",
-    "phone": "",
-    "whatsapp": "",
-    "lat": 34.8885979,
-    "lon": 35.8960338,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "مستودع فارماسير طرطوس",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "القصور غرب الكراج القديم",
-    "phone": "",
-    "whatsapp": "",
-    "lat": 34.8905904,
-    "lon": 35.8878118,
-    "isDuty": false,
-    "shift": "day"
   }
 ]
