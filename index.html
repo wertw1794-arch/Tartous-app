@@ -24,6 +24,7 @@ header{background:linear-gradient(135deg,var(--blue),var(--blue2));color:#fff;pa
 .status-bar{background:#fff;padding:10px 14px;border-radius:12px;margin-bottom:12px;display:flex;justify-content:space-between;align-items:center;border-right:4px solid var(--gold)}
 .date-info{font-size:13px;font-weight:700;color:var(--blue)}
 .refresh-btn{background:#f1f5f9;border:1px solid #cbd5e1;padding:6px 10px;border-radius:8px;font-size:12px;font-weight:700;color:var(--blue);cursor:pointer}
+.refresh-btn:disabled{opacity:.6;cursor:not-allowed}
 .shift-toggle{display:flex;gap:8px;margin-bottom:10px}
 .shift-btn{flex:1;padding:9px;border:2px solid #cbd5e1;background:#fff;border-radius:10px;font-weight:700;cursor:pointer;font-size:13px}
 .shift-btn.active-day{border-color:#f59e0b;background:#fef3c7;color:#b45309}
@@ -131,7 +132,6 @@ footer p{font-size:12px}footer strong{color:var(--gold)}
 
 <script>
 const GH_BASE = "https://wertw1794-arch.github" + ".io/Tartous-app/";
-const DATA_URL = GH_BASE + "data.json?t=" + Date.now();
 let pharmaciesData = [], currentTab = 'duty', currentShift = 'day', selectedRegion = 'الكل', visibleLimit = 30;
 
 function initSettings() {
@@ -168,28 +168,39 @@ function setTodayDate() {
   setShift('day');
 }
 async function loadPharmacies(showAlert = false) {
+  const refreshBtn = document.querySelector('.refresh-btn');
+  if (showAlert && refreshBtn) { refreshBtn.textContent = '⏳ جاري التحديث...'; refreshBtn.disabled = true; }
+
   const cached = localStorage.getItem('tartous_gh_v1');
-  if (cached) { pharmaciesData = JSON.parse(cached); updateCount(); resetAndRender(); }
-  else {
+  if (cached) {
+    try { pharmaciesData = JSON.parse(cached); updateCount(); resetAndRender(); } catch(e) {}
+  } else {
     try {
       const localRes = await fetch("data.json");
       const localData = await localRes.json();
       if (Array.isArray(localData)) { pharmaciesData = localData; updateCount(); resetAndRender(); }
     } catch (e) {}
   }
-  const c = new AbortController(), t = setTimeout(() => c.abort(), 5000);
+
+  const c = new AbortController(), t = setTimeout(() => c.abort(), 15000);
   try {
-    const res = await fetch(DATA_URL, { signal: c.signal });
+    const freshUrl = GH_BASE + "data.json?nocache=" + Date.now();
+    const res = await fetch(freshUrl, { signal: c.signal, cache: "no-store" });
     clearTimeout(t);
+    if (!res.ok) throw new Error("HTTP " + res.status);
     const data = await res.json();
-    if (Array.isArray(data)) {
+    if (Array.isArray(data) && data.length > 0) {
       pharmaciesData = data;
       localStorage.setItem('tartous_gh_v1', JSON.stringify(data));
       updateCount();
       resetAndRender();
-      if (showAlert) alert("✅ تم تحديث القائمة بنجاح!");
+      if (showAlert) alert(`✅ تم التحديث بنجاح! (${data.length} صيدلية)`);
     }
-  } catch (e) { if (showAlert) alert("⚠️ يتم عرض النسخة المحفوظة حالياً."); }
+  } catch (e) {
+    if (showAlert) alert("⚠️ تعذر الاتصال بالخادم، تأكد من الإنترنت. يتم عرض النسخة المحفوظة حالياً.");
+  } finally {
+    if (refreshBtn) { refreshBtn.textContent = '🔄 تحديث'; refreshBtn.disabled = false; }
+  }
 }
 function updateCount() { document.getElementById('total-count').textContent = pharmaciesData.length; }
 function syncData() { loadPharmacies(true); }
@@ -237,7 +248,7 @@ function renderPharmacies() {
     const mapBase = 'https://www.google' + '.com/maps/search/?api=1&query=';
     const mapUrl = (p.lat && p.lon) ? `${mapBase}${p.lat},${p.lon}` : `${mapBase}${encodeURIComponent((p.name || '') + ' ' + (p.region || '') + ' طرطوس سوريا')}`;
     const subInfo = p.pharmacist ? `${p.pharmacist} • ${p.region || ''}` : `${p.region || 'طرطوس'}`;
-    html += `<div class="pharmacy-card ${p.isDuty ? 'on-duty' : ''}"><div class="card-header"><div><div class="pharmacy-name">${p.name}</div><small style="color:#64748b;font-weight:700">${subInfo}</small></div>${badge}</div><div class="pharmacy-details"><div>📍 ${p.address || 'محافظة طرطوس'}</div>${p.phone ? `<div>☎️ ${p.phone}</div>` : ''}</div><div class="card-actions">${callBtn}${waBtn}<a href="${mapUrl}" target="_blank" class="action-btn btn-map">🗺️ الموقع</a><button onclick="sharePharmacy('${(p.name||'').replace(/'/g,'')}','${(p.region||'').replace(/'/g,'')}','${(p.address||'').replace(/'/g,'')}','${(p.phone||'').replace(/'/g,'')}')" class="action-btn btn-share">📤 مشاركة</button></div></div>`;
+    html += `<div class="pharmacy-card ${p.isDuty ? 'on-duty' : ''}"><div class="card-header"><div><div class="pharmacy-name">${p.name}</div><small style="color:#64748b;font-weight:700">${subInfo}</small></div>${badge}</div><div class="pharmacy-details"><div>📍 ${p.address || 'محافظة طرطوس'}</div>${p.phone ? `☎️ ${p.phone}` : ''}</div><div class="card-actions">${callBtn}${waBtn}<a href="${mapUrl}" target="_blank" class="action-btn btn-map">🗺️ الموقع</a><button onclick="sharePharmacy('${(p.name||'').replace(/'/g,'')}','${(p.region||'').replace(/'/g,'')}','${(p.address||'').replace(/'/g,'')}','${(p.phone||'').replace(/'/g,'')}')" class="action-btn btn-share">📤 مشاركة</button></div></div>`;
   });
   if (filtered.length > visibleLimit) {
     html += `<button class="load-more-btn" onclick="loadMore()">عرض المزيد (${filtered.length - visibleLimit} صيدلية متبقية)</button>`;
