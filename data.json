@@ -18,8 +18,8 @@
     "address": "محافظة طرطوس - بانياس",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
+    "lat": 35.1937146,
+    "lon": 35.9598974,
     "isDuty": true,
     "shift": "day"
   },
@@ -42,8 +42,8 @@
     "address": "محافظة طرطوس - صافيتا",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
+    "lat": 34.8432586,
+    "lon": 36.1570226,
     "isDuty": true,
     "shift": "night"
   },
@@ -54,8 +54,8 @@
     "address": "منطقة مدينة طرطوس",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
+    "lat": 34.8778071,
+    "lon": 35.8940513,
     "isDuty": true,
     "shift": "night"
   },
@@ -90,8 +90,8 @@
     "address": "محافظة طرطوس - مدينة طرطوس",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
+    "lat": 34.8882688,
+    "lon": 35.8822946,
     "isDuty": true,
     "shift": "night"
   },
@@ -114,8 +114,8 @@
     "address": "محافظة طرطوس (محدث من المناوبات)",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
+    "lat": 34.8987017,
+    "lon": 35.8981553,
     "isDuty": true,
     "shift": "night"
   },
@@ -126,8 +126,8 @@
     "address": "حي الفردوس - جانب الفرن الآلي",
     "phone": "0432318877",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
+    "lat": 34.85333749999999,
+    "lon": 35.9078281,
     "isDuty": true,
     "shift": "night"
   },
@@ -150,20 +150,8 @@
     "address": "محافظة طرطوس - مدينة طرطوس",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": true,
-    "shift": "night"
-  },
-  {
-    "name": "صيدلية المركزية",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "محافظة طرطوس (محدث من المناوبات)",
-    "phone": "",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
+    "lat": 34.8857153,
+    "lon": 35.8840815,
     "isDuty": true,
     "shift": "night"
   },
@@ -198,8 +186,8 @@
     "address": "محافظة طرطوس - مدينة طرطوس",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
+    "lat": 34.8852125,
+    "lon": 35.881265625,
     "isDuty": true,
     "shift": "both"
   },
@@ -234,8 +222,8 @@
     "address": "محافظة طرطوس (محدث من المناوبات)",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
+    "lat": 34.8932375,
+    "lon": 35.886671875,
     "isDuty": true,
     "shift": "day"
   },
@@ -282,8 +270,8 @@
     "address": "محافظة طرطوس (محدث من المناوبات)",
     "phone": "043327818",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
+    "lat": 34.8851647,
+    "lon": 35.8816072,
     "isDuty": true,
     "shift": "night"
   },
@@ -294,8 +282,8 @@
     "address": "محافظة طرطوس (محدث من المناوبات)",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
+    "lat": 34.8776385,
+    "lon": 35.8915991,
     "isDuty": true,
     "shift": "night"
   },
@@ -306,8 +294,8 @@
     "address": "محافظة طرطوس (محدث من المناوبات)",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
+    "lat": 34.8859481,
+    "lon": 35.8918313,
     "isDuty": true,
     "shift": "day"
   },
@@ -354,8 +342,8 @@
     "address": "كنيسة السيدة طرطوس غرب المتحف شمال",
     "phone": "043322104",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
+    "lat": 34.8915787,
+    "lon": 35.8776345,
     "isDuty": true,
     "shift": "night"
   },
@@ -378,8 +366,8 @@
     "address": "محافظة طرطوس (محدث من المناوبات)",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
+    "lat": 34.9022561,
+    "lon": 35.8917992,
     "isDuty": true,
     "shift": "night"
   },
@@ -414,8 +402,8 @@
     "address": "محافظة طرطوس - مدينة طرطوس",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
+    "lat": 34.9076141,
+    "lon": 35.9173954,
     "isDuty": true,
     "shift": "night"
   },
@@ -468,30 +456,6 @@
     "shift": ""
   },
   {
-    "name": "الرضا",
-    "pharmacist": "",
-    "region": "الدريكيش",
-    "address": "V4WQ+24J, طريق درسة الثورة، الدريكيش،،",
-    "phone": "+963 43 568 224",
-    "whatsapp": "",
-    "lat": 34.8950802,
-    "lon": 36.1377598,
-    "isDuty": false,
-    "shift": ""
-  },
-  {
-    "name": "العزيز",
-    "pharmacist": "",
-    "region": "الدريكيش",
-    "address": "V4WF+GRR, حي دوار الشهداء، الدريكيش،،",
-    "phone": "0934150426",
-    "whatsapp": "963934150426",
-    "lat": 34.8963529,
-    "lon": 36.1245003,
-    "isDuty": false,
-    "shift": ""
-  },
-  {
     "name": "ساميا سليمان",
     "pharmacist": "",
     "region": "الدريكيش",
@@ -520,36 +484,12 @@
     "pharmacist": "",
     "region": "الدريكيش",
     "address": "محافظة طرطوس - الدريكيش",
-    "phone": "",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية أمارة",
-    "pharmacist": "",
-    "region": "الدريكيش",
-    "address": "V4VP+JC8",
-    "phone": "",
-    "whatsapp": "",
+    "phone": "0991501582",
+    "whatsapp": "963991501582",
     "lat": 34.8939496,
     "lon": 36.1359819,
     "isDuty": false,
-    "shift": ""
-  },
-  {
-    "name": "صيدلية أمارة",
-    "pharmacist": "",
-    "region": "الدريكيش",
-    "address": "نهاية السوق التحتاني",
-    "phone": "0991501582",
-    "whatsapp": "963991501582",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية أمل رستم",
@@ -570,8 +510,8 @@
     "address": "الفرن الشرقي",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
+    "lat": 34.894824,
+    "lon": 36.1455518,
     "isDuty": false,
     "shift": ""
   },
@@ -580,10 +520,10 @@
     "pharmacist": "",
     "region": "الدريكيش",
     "address": "قرب مؤسسة المياه",
-    "phone": "",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
+    "phone": "0994586908",
+    "whatsapp": "0994586908",
+    "lat": 34.8943963,
+    "lon": 36.136818,
     "isDuty": false,
     "shift": ""
   },
@@ -600,52 +540,16 @@
     "shift": "day"
   },
   {
-    "name": "صيدلية اسراء",
-    "pharmacist": "",
-    "region": "الدريكيش",
-    "address": "محافظة طرطوس - الدريكيش",
-    "phone": "0994586908",
-    "whatsapp": "0994586908",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية اسراء",
-    "pharmacist": "",
-    "region": "الدريكيش",
-    "address": "V4VP+QP4، السوق الفوقاني",
-    "phone": "0994586908",
-    "whatsapp": "963994586908",
-    "lat": 34.8943963,
-    "lon": 36.136818,
-    "isDuty": false,
-    "shift": ""
-  },
-  {
     "name": "صيدلية الباني",
     "pharmacist": "",
     "region": "الدريكيش",
     "address": "محافظة طرطوس - الدريكيش",
     "phone": "0932534255",
     "whatsapp": "0932534255",
-    "lat": null,
-    "lon": null,
+    "lat": 35.1872394,
+    "lon": 35.9512616,
     "isDuty": false,
     "shift": "day"
-  },
-  {
-    "name": "صيدلية البراءة",
-    "pharmacist": "",
-    "region": "الدريكيش",
-    "address": "V4VV+PC2 الحي الشرقي",
-    "phone": "0995856991",
-    "whatsapp": "963995856991",
-    "lat": 34.894258,
-    "lon": 36.1435131,
-    "isDuty": false,
-    "shift": ""
   },
   {
     "name": "صيدلية البراءة",
@@ -654,8 +558,8 @@
     "address": "الحي الشرقي - مقابل ثانوية محمد علي مصطفى",
     "phone": "0995856991",
     "whatsapp": "963995856991",
-    "lat": null,
-    "lon": null,
+    "lat": 34.894258,
+    "lon": 36.1435131,
     "isDuty": false,
     "shift": ""
   },
@@ -666,34 +570,10 @@
     "address": "الدريكيش طريق درسة الثورة",
     "phone": "043568100",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية الدريكيش",
-    "pharmacist": "",
-    "region": "الدريكيش",
-    "address": "V4VQ+X99، طريق درسة الثورة",
-    "phone": "+963 43 568 100",
-    "whatsapp": "",
     "lat": 34.8949198,
     "lon": 36.1384166,
     "isDuty": false,
-    "shift": ""
-  },
-  {
-    "name": "صيدلية الدريكيش",
-    "pharmacist": "",
-    "region": "الدريكيش",
-    "address": "جانب المصرف التجاري",
-    "phone": "043-6568100",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية الربيع",
@@ -711,11 +591,11 @@
     "name": "صيدلية الرضا",
     "pharmacist": "",
     "region": "الدريكيش",
-    "address": "قرب الجيش الشعبي",
-    "phone": "",
+    "address": "V4WQ+24J, طريق درسة الثورة، الدريكيش،،",
+    "phone": "+963 43 568 224",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
+    "lat": 34.8950802,
+    "lon": 36.1377598,
     "isDuty": false,
     "shift": ""
   },
@@ -723,7 +603,7 @@
     "name": "صيدلية الشريف - SHAREEF PHARMACY",
     "pharmacist": "",
     "region": "الدريكيش",
-    "address": "W63G+9WG",
+    "address": "محافظة طرطوس - بانياس",
     "phone": "0932118463",
     "whatsapp": "963932118463",
     "lat": 34.9044487,
@@ -732,28 +612,16 @@
     "shift": ""
   },
   {
-    "name": "صيدلية الشفاء",
+    "name": "صيدلية الشفاء - الدريكيش",
     "pharmacist": "",
     "region": "الدريكيش",
     "address": "قرب مدرسة أمين دبرها",
-    "phone": "",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": ""
-  },
-  {
-    "name": "صيدلية الشفاء - الدريكيش",
-    "pharmacist": "د. علاء إبراهيم",
-    "region": "الدريكيش",
-    "address": "الشارع العام - مقابل البريد",
     "phone": "0436513322",
     "whatsapp": "963933651332",
     "lat": null,
     "lon": null,
     "isDuty": false,
-    "shift": "day"
+    "shift": ""
   },
   {
     "name": "صيدلية الصبا",
@@ -771,11 +639,11 @@
     "name": "صيدلية العزيز",
     "pharmacist": "",
     "region": "الدريكيش",
-    "address": "دوار الجنينة",
-    "phone": "043-6571976",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
+    "address": "V4WF+GRR, حي دوار الشهداء، الدريكيش،،",
+    "phone": "0934150426",
+    "whatsapp": "963934150426",
+    "lat": 34.8963529,
+    "lon": 36.1245003,
     "isDuty": false,
     "shift": ""
   },
@@ -798,44 +666,20 @@
     "address": "محافظة طرطوس - الدريكيش",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية المحار",
-    "pharmacist": "",
-    "region": "الدريكيش",
-    "address": "V4VV+J2P",
-    "phone": "",
-    "whatsapp": "",
     "lat": 34.8942775,
     "lon": 36.14285,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية المدينة",
     "pharmacist": "",
     "region": "الدريكيش",
     "address": "V4WM+R55، الجمعية السكنية",
-    "phone": "",
+    "phone": "043-6567185",
     "whatsapp": "",
     "lat": 34.897255,
     "lon": 36.133174,
-    "isDuty": false,
-    "shift": ""
-  },
-  {
-    "name": "صيدلية المدينة",
-    "pharmacist": "",
-    "region": "الدريكيش",
-    "address": "مقابل المركز الثقافي",
-    "phone": "043-6567185",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
     "isDuty": false,
     "shift": ""
   },
@@ -846,22 +690,10 @@
     "address": "محافظة طرطوس - الدريكيش",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية الملاك",
-    "pharmacist": "",
-    "region": "الدريكيش",
-    "address": "V4WX+CH6",
-    "phone": "",
-    "whatsapp": "",
     "lat": 34.8961065,
     "lon": 36.148902,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية النبع",
@@ -888,18 +720,6 @@
     "shift": "day"
   },
   {
-    "name": "صيدلية اميمة خليل",
-    "pharmacist": "",
-    "region": "الدريكيش",
-    "address": "منطقة الدريكيش",
-    "phone": "",
-    "whatsapp": "",
-    "lat": 34.894824,
-    "lon": 36.1455518,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
     "name": "صيدلية باسل مصة",
     "pharmacist": "",
     "region": "الدريكيش",
@@ -918,34 +738,10 @@
     "address": "محافظة طرطوس - الدريكيش",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية جودت",
-    "pharmacist": "",
-    "region": "الدريكيش",
-    "address": "V4VR+97H",
-    "phone": "",
-    "whatsapp": "",
     "lat": 34.8933956,
     "lon": 36.1406546,
     "isDuty": false,
-    "shift": ""
-  },
-  {
-    "name": "صيدلية جودت",
-    "pharmacist": "",
-    "region": "الدريكيش",
-    "address": "شرق مفرق القصيبية بـ 150 متر",
-    "phone": "",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية جودي حمدان",
@@ -988,36 +784,12 @@
     "pharmacist": "",
     "region": "الدريكيش",
     "address": "محافظة طرطوس - الدريكيش",
-    "phone": "",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية دارين عبد الله",
-    "pharmacist": "",
-    "region": "الدريكيش",
-    "address": "V4VR+GPC، طريق درسة الثورة",
-    "phone": "",
-    "whatsapp": "",
+    "phone": "0934413581",
+    "whatsapp": "963934413581",
     "lat": 34.8937875,
     "lon": 36.1416855,
     "isDuty": false,
-    "shift": ""
-  },
-  {
-    "name": "صيدلية دارين عبد الله",
-    "pharmacist": "",
-    "region": "الدريكيش",
-    "address": "قرب العقارية",
-    "phone": "0934413581",
-    "whatsapp": "963934413581",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية ديمة عبد الرحمن",
@@ -1035,7 +807,7 @@
     "name": "صيدلية رؤى حسن",
     "pharmacist": "",
     "region": "الدريكيش",
-    "address": "V4W9+XQP",
+    "address": "قرب الزراعة",
     "phone": "+963 43 568 080",
     "whatsapp": "",
     "lat": 34.8971605,
@@ -1044,38 +816,14 @@
     "shift": ""
   },
   {
-    "name": "صيدلية رؤى حسن",
-    "pharmacist": "",
-    "region": "الدريكيش",
-    "address": "قرب الزراعة",
-    "phone": "043-6568080",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": ""
-  },
-  {
-    "name": "صيدلية رنا عثمان",
-    "pharmacist": "",
-    "region": "الدريكيش",
-    "address": "V4WP+QCJ",
-    "phone": "+963 43 563 945",
-    "whatsapp": "",
-    "lat": 34.8969534,
-    "lon": 36.1360141,
-    "isDuty": false,
-    "shift": ""
-  },
-  {
     "name": "صيدلية رنا عثمان",
     "pharmacist": "",
     "region": "الدريكيش",
     "address": "ساحة الشيخ منصور",
-    "phone": "",
+    "phone": "+963 43 563 945",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
+    "lat": 34.8969534,
+    "lon": 36.1360141,
     "isDuty": false,
     "shift": ""
   },
@@ -1170,34 +918,10 @@
     "address": "محافظة طرطوس - الدريكيش",
     "phone": "043570571",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية شذا",
-    "pharmacist": "",
-    "region": "الدريكيش",
-    "address": "الدريكيش",
-    "phone": "",
-    "whatsapp": "",
     "lat": 34.8976463,
     "lon": 36.1339264,
     "isDuty": false,
-    "shift": ""
-  },
-  {
-    "name": "صيدلية شذا",
-    "pharmacist": "",
-    "region": "الدريكيش",
-    "address": "قرب المركز الثقافي",
-    "phone": "",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية ضحى محفوض",
@@ -1240,36 +964,12 @@
     "pharmacist": "",
     "region": "الدريكيش",
     "address": "محافظة طرطوس - الدريكيش",
-    "phone": "",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية علي قاسم",
-    "pharmacist": "",
-    "region": "الدريكيش",
-    "address": "V4WQ+W5R، طريق عين الفوقا",
-    "phone": "",
-    "whatsapp": "",
+    "phone": "0994586804",
+    "whatsapp": "963994586804",
     "lat": 34.8973699,
     "lon": 36.1378985,
     "isDuty": false,
-    "shift": ""
-  },
-  {
-    "name": "صيدلية علي قاسم",
-    "pharmacist": "",
-    "region": "الدريكيش",
-    "address": "قرب عين الفوقا",
-    "phone": "0994586804",
-    "whatsapp": "963994586804",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية غدير",
@@ -1277,30 +977,6 @@
     "region": "الدريكيش",
     "address": "طريق عام طرطوس الدريكيش جانب مفرق دوير الشيخ سعد",
     "phone": "",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": ""
-  },
-  {
-    "name": "صيدلية فاتن",
-    "pharmacist": "",
-    "region": "الدريكيش",
-    "address": "الدريكيش",
-    "phone": "",
-    "whatsapp": "",
-    "lat": 34.8947,
-    "lon": 36.1351714,
-    "isDuty": false,
-    "shift": ""
-  },
-  {
-    "name": "صيدلية فاتن",
-    "pharmacist": "",
-    "region": "الدريكيش",
-    "address": "الطريق الموازي - قرب مشتل هاشم ديب",
-    "phone": "043-6562930",
     "whatsapp": "",
     "lat": null,
     "lon": null,
@@ -1323,11 +999,11 @@
     "name": "صيدلية فاتنة عبد الله",
     "pharmacist": "",
     "region": "الدريكيش",
-    "address": "قبل مفرق القصيبية",
+    "address": "الطريق الموازي - قرب مشتل هاشم ديب",
     "phone": "043-6562930",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
+    "lat": 34.8947,
+    "lon": 36.1351714,
     "isDuty": false,
     "shift": ""
   },
@@ -1350,22 +1026,10 @@
     "address": "محافظة طرطوس - الدريكيش",
     "phone": "043560020",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
+    "lat": 34.8976351,
+    "lon": 36.1154294,
     "isDuty": false,
     "shift": "day"
-  },
-  {
-    "name": "صيدلية قصي ديوب",
-    "pharmacist": "",
-    "region": "الدريكيش",
-    "address": "مقابل دخلة المشفى",
-    "phone": "043-6560020",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": ""
   },
   {
     "name": "صيدلية كارين",
@@ -1422,22 +1086,10 @@
     "address": "محافظة طرطوس - الدريكيش",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية لين",
-    "pharmacist": "",
-    "region": "الدريكيش",
-    "address": "V4VH+64G",
-    "phone": "",
-    "whatsapp": "",
     "lat": 34.893054,
     "lon": 36.12784329999999,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية لين محمود",
@@ -1482,8 +1134,8 @@
     "address": "محافظة طرطوس - الدريكيش",
     "phone": "0998588691",
     "whatsapp": "0998588691",
-    "lat": null,
-    "lon": null,
+    "lat": 35.1966371,
+    "lon": 35.9655667,
     "isDuty": false,
     "shift": "day"
   },
@@ -1494,22 +1146,10 @@
     "address": "محافظة طرطوس - الدريكيش",
     "phone": "043567810",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية ميس حسن",
-    "pharmacist": "",
-    "region": "الدريكيش",
-    "address": "V4X9+2GG",
-    "phone": "+963 43 567 810",
-    "whatsapp": "",
     "lat": 34.8975748,
     "lon": 36.1187304,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية نغم",
@@ -1518,34 +1158,10 @@
     "address": "محافظة طرطوس - الدريكيش",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية نغم",
-    "pharmacist": "",
-    "region": "الدريكيش",
-    "address": "V4WM+P6R",
-    "phone": "",
-    "whatsapp": "",
     "lat": 34.8967489,
     "lon": 36.1329798,
     "isDuty": false,
-    "shift": ""
-  },
-  {
-    "name": "صيدلية نغم",
-    "pharmacist": "",
-    "region": "الدريكيش",
-    "address": "الجمعية السكنية - أعلى طلعة أمين دبرها",
-    "phone": "",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية نور سعيد",
@@ -1560,40 +1176,16 @@
     "shift": ""
   },
   {
-    "name": "صيدلية نور سعيد",
-    "pharmacist": "",
-    "region": "الدريكيش",
-    "address": "السوق الفوقاني",
-    "phone": "0992011375",
-    "whatsapp": "963992011375",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": ""
-  },
-  {
     "name": "صيدلية هديل",
     "pharmacist": "",
     "region": "الدريكيش",
     "address": "محافظة طرطوس - الدريكيش",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية هديل",
-    "pharmacist": "",
-    "region": "الدريكيش",
-    "address": "V3VQ+HC7",
-    "phone": "",
-    "whatsapp": "",
     "lat": 34.8939123,
     "lon": 36.0885543,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية وضاح",
@@ -1611,7 +1203,7 @@
     "name": "صيدلية وعد",
     "pharmacist": "",
     "region": "الدريكيش",
-    "address": "V4WC+QR5",
+    "address": "محافظة طرطوس - بانياس",
     "phone": "0998051084",
     "whatsapp": "963998051084",
     "lat": 34.897042,
@@ -1642,18 +1234,6 @@
     "lon": 36.13641,
     "isDuty": false,
     "shift": "day"
-  },
-  {
-    "name": "قصي ديوب",
-    "pharmacist": "",
-    "region": "الدريكيش",
-    "address": "V4X8+353",
-    "phone": "+963 43 560 020",
-    "whatsapp": "",
-    "lat": 34.8976351,
-    "lon": 36.1154294,
-    "isDuty": false,
-    "shift": ""
   },
   {
     "name": "لجين",
@@ -1710,22 +1290,10 @@
     "address": "محافظة طرطوس - الشيخ بدر",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية اريج",
-    "pharmacist": "",
-    "region": "الشيخ بدر",
-    "address": "2XVF+X2F",
-    "phone": "",
-    "whatsapp": "",
     "lat": 35.0449471,
     "lon": 35.9725592,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية الإنسان الجديد",
@@ -1770,44 +1338,8 @@
     "address": "محافظة طرطوس - الشيخ بدر",
     "phone": "043731475",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية الشمعة",
-    "pharmacist": "",
-    "region": "الشيخ بدر",
-    "address": "X3RH+F42",
-    "phone": "+963 43 731 475",
-    "whatsapp": "",
     "lat": 34.9911458,
     "lon": 36.0777554,
-    "isDuty": false,
-    "shift": ""
-  },
-  {
-    "name": "صيدلية الشيخ بدر",
-    "pharmacist": "",
-    "region": "الشيخ بدر",
-    "address": "الشيخ بدر جانب المقام",
-    "phone": "",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": ""
-  },
-  {
-    "name": "صيدلية الشيخ بدر - الاء طلال اسماعيل",
-    "pharmacist": "",
-    "region": "الشيخ بدر",
-    "address": "الشيخ بدر",
-    "phone": "",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
     "isDuty": false,
     "shift": "day"
   },
@@ -1815,7 +1347,7 @@
     "name": "صيدلية الشيخ بدر - الصيدلانية الاء طلال اسماعيل",
     "pharmacist": "",
     "region": "الشيخ بدر",
-    "address": "X3RH+9GW",
+    "address": "الشيخ بدر جانب المقام",
     "phone": "",
     "whatsapp": "",
     "lat": 34.9909887,
@@ -1824,28 +1356,16 @@
     "shift": ""
   },
   {
-    "name": "صيدلية العلام",
+    "name": "صيدلية العلّام",
     "pharmacist": "",
     "region": "الشيخ بدر",
     "address": "محافظة طرطوس - الشيخ بدر",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية العلّام",
-    "pharmacist": "",
-    "region": "الشيخ بدر",
-    "address": "X3VJ+628",
-    "phone": "",
-    "whatsapp": "",
     "lat": 34.9930479,
     "lon": 36.0800631,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية الغفران",
@@ -1974,34 +1494,10 @@
     "address": "مركز الشيخ بدر",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية حيدرة",
-    "pharmacist": "",
-    "region": "الشيخ بدر",
-    "address": "مركز الشيخ بدر",
-    "phone": "",
-    "whatsapp": "",
     "lat": 34.9910283,
     "lon": 36.0794577,
     "isDuty": false,
-    "shift": ""
-  },
-  {
-    "name": "صيدلية حيدرة",
-    "pharmacist": "",
-    "region": "الشيخ بدر",
-    "address": "الشيخ بدر مقابل عصام الذهب",
-    "phone": "",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية راما",
@@ -2034,22 +1530,10 @@
     "address": "محافظة طرطوس - الشيخ بدر",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية رشا",
-    "pharmacist": "",
-    "region": "الشيخ بدر",
-    "address": "247F+W65",
-    "phone": "",
-    "whatsapp": "",
     "lat": 35.0147616,
     "lon": 36.1231104,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية رشا سليمان",
@@ -2062,18 +1546,6 @@
     "lon": null,
     "isDuty": false,
     "shift": "day"
-  },
-  {
-    "name": "صيدلية رشا سليمان",
-    "pharmacist": "",
-    "region": "الشيخ بدر",
-    "address": "الشيخ بدر طريق البريد",
-    "phone": "",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": ""
   },
   {
     "name": "صيدلية رغد",
@@ -2118,8 +1590,8 @@
     "address": "محافظة طرطوس - الشيخ بدر",
     "phone": "0967898812",
     "whatsapp": "0967898812",
-    "lat": null,
-    "lon": null,
+    "lat": 35.0464815,
+    "lon": 35.9324089,
     "isDuty": false,
     "shift": "day"
   },
@@ -2142,34 +1614,10 @@
     "address": "محافظة طرطوس - الشيخ بدر",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية سماح بوبو",
-    "pharmacist": "",
-    "region": "الشيخ بدر",
-    "address": "X3RG+GJX",
-    "phone": "",
-    "whatsapp": "",
     "lat": 34.991356,
     "lon": 36.0766249,
     "isDuty": false,
-    "shift": ""
-  },
-  {
-    "name": "صيدلية سماح بوبو",
-    "pharmacist": "",
-    "region": "الشيخ بدر",
-    "address": "الشيخ بدر جانب المؤسسة الغربية",
-    "phone": "",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية سوزان خريستين",
@@ -2391,7 +1839,7 @@
     "name": "Al-maram pharmacy",
     "pharmacist": "",
     "region": "بانياس",
-    "address": "5XV5+HPR",
+    "address": "محافظة طرطوس - بانياس",
     "phone": "0957936604",
     "whatsapp": "963957936604",
     "lat": 35.1939908,
@@ -2542,30 +1990,6 @@
     "lon": 36.0192545,
     "isDuty": false,
     "shift": "day"
-  },
-  {
-    "name": "الهدى",
-    "pharmacist": "",
-    "region": "بانياس",
-    "address": "6X25+HG5",
-    "phone": "",
-    "whatsapp": "",
-    "lat": 35.2013946,
-    "lon": 35.9588568,
-    "isDuty": false,
-    "shift": ""
-  },
-  {
-    "name": "الوسام",
-    "pharmacist": "",
-    "region": "بانياس",
-    "address": "5XQ3+Q92",
-    "phone": "",
-    "whatsapp": "",
-    "lat": 35.1893884,
-    "lon": 35.9533757,
-    "isDuty": false,
-    "shift": ""
   },
   {
     "name": "انجي ميهوب",
@@ -2724,18 +2148,6 @@
     "shift": "day"
   },
   {
-    "name": "زمزم طه",
-    "pharmacist": "",
-    "region": "بانياس",
-    "address": "5WJX+8FC",
-    "phone": "",
-    "whatsapp": "",
-    "lat": 35.1808169,
-    "lon": 35.9486612,
-    "isDuty": false,
-    "shift": ""
-  },
-  {
     "name": "زينب زاهر",
     "pharmacist": "",
     "region": "بانياس",
@@ -2848,36 +2260,12 @@
     "pharmacist": "",
     "region": "بانياس",
     "address": "محافظة طرطوس - بانياس",
-    "phone": "",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية ابتسام ربيع",
-    "pharmacist": "",
-    "region": "بانياس",
-    "address": "5XQ3+P4H",
-    "phone": "",
+    "phone": "043-7715577",
     "whatsapp": "",
     "lat": 35.1893125,
     "lon": 35.9528594,
     "isDuty": false,
-    "shift": ""
-  },
-  {
-    "name": "صيدلية ابتسام ربيع",
-    "pharmacist": "",
-    "region": "بانياس",
-    "address": "شارع جول جمال – غرب الكنيسة المارونية",
-    "phone": "043-7715577",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية ابن رشد",
@@ -2886,34 +2274,10 @@
     "address": "محافظة طرطوس - بانياس",
     "phone": "0957927866",
     "whatsapp": "0957927866",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية ابن رشد",
-    "pharmacist": "",
-    "region": "بانياس",
-    "address": "5WHV+84W مفرق القلعة",
-    "phone": "0957927866",
-    "whatsapp": "963957927866",
     "lat": 35.178365,
     "lon": 35.9428299,
     "isDuty": false,
-    "shift": ""
-  },
-  {
-    "name": "صيدلية ابن رشد",
-    "pharmacist": "",
-    "region": "بانياس",
-    "address": "مفرق القلعة – قبل فرن طالب",
-    "phone": "043-7726415",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية احلام بوعلي",
@@ -2976,38 +2340,14 @@
     "shift": "day"
   },
   {
-    "name": "صيدلية الأمل",
+    "name": "صيدلية الامل Alamal pharmacy",
     "pharmacist": "",
     "region": "بانياس",
     "address": "5XW5+4W5، حرم خط النفط",
-    "phone": "",
-    "whatsapp": "",
-    "lat": 35.1952513,
-    "lon": 35.9598442,
-    "isDuty": false,
-    "shift": ""
-  },
-  {
-    "name": "صيدلية الأمل",
-    "pharmacist": "",
-    "region": "بانياس",
-    "address": "الرادار",
     "phone": "0998569728",
     "whatsapp": "963998569728",
-    "lat": 34.8568625,
-    "lon": 35.907390625,
-    "isDuty": false,
-    "shift": ""
-  },
-  {
-    "name": "صيدلية الباني",
-    "pharmacist": "",
-    "region": "بانياس",
-    "address": "5XP2+VGR، شارع شكري القوتلي",
-    "phone": "0932534255",
-    "whatsapp": "963932534255",
-    "lat": 35.1872394,
-    "lon": 35.9512616,
+    "lat": 35.1952513,
+    "lon": 35.9598442,
     "isDuty": false,
     "shift": ""
   },
@@ -3028,46 +2368,10 @@
     "pharmacist": "",
     "region": "بانياس",
     "address": "محافظة طرطوس - بانياس",
-    "phone": "",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية البتول",
-    "pharmacist": "",
-    "region": "بانياس",
-    "address": "6X27+5H2",
-    "phone": "",
-    "whatsapp": "",
-    "lat": 35.2005908,
-    "lon": 35.9640271,
-    "isDuty": false,
-    "shift": ""
-  },
-  {
-    "name": "صيدلية البتول",
-    "pharmacist": "",
-    "region": "بانياس",
-    "address": "شمال المشفى الوطني مفرق مرملة محمد ديوب 500 متر باتجاه المروج",
     "phone": "0985466263",
     "whatsapp": "963985466263",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": ""
-  },
-  {
-    "name": "صيدلية البراءة",
-    "pharmacist": "",
-    "region": "بانياس",
-    "address": "محافظة طرطوس - بانياس",
-    "phone": "0995856991",
-    "whatsapp": "0995856991",
-    "lat": null,
-    "lon": null,
+    "lat": 35.2005908,
+    "lon": 35.9640271,
     "isDuty": false,
     "shift": "day"
   },
@@ -3111,7 +2415,7 @@
     "name": "صيدلية الحنان",
     "pharmacist": "",
     "region": "بانياس",
-    "address": "445R+3CG",
+    "address": "استراد - مفرق الميدان - بناية درغام",
     "phone": "",
     "whatsapp": "",
     "lat": 35.1077403,
@@ -3120,34 +2424,10 @@
     "shift": ""
   },
   {
-    "name": "صيدلية الحنان",
-    "pharmacist": "",
-    "region": "بانياس",
-    "address": "استراد - مفرق الميدان - بناية درغام",
-    "phone": "",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": ""
-  },
-  {
-    "name": "صيدلية الحياة",
-    "pharmacist": "",
-    "region": "بانياس",
-    "address": "جانب مشفى الحياة",
-    "phone": "",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": ""
-  },
-  {
     "name": "صيدلية الحياة ( غسان سليمان)",
     "pharmacist": "",
     "region": "بانياس",
-    "address": "5XQ3+G6P",
+    "address": "جانب مشفى الحياة",
     "phone": "+963 43 711 981",
     "whatsapp": "",
     "lat": 35.1888262,
@@ -3184,36 +2464,12 @@
     "pharmacist": "",
     "region": "بانياس",
     "address": "محافظة طرطوس - بانياس",
-    "phone": "",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية الرحمة",
-    "pharmacist": "",
-    "region": "بانياس",
-    "address": "5XQ3+X96",
-    "phone": "",
+    "phone": "043-7727123",
     "whatsapp": "",
     "lat": 35.1899073,
     "lon": 35.9534035,
     "isDuty": false,
-    "shift": ""
-  },
-  {
-    "name": "صيدلية الرحمة",
-    "pharmacist": "",
-    "region": "بانياس",
-    "address": "مقابل المشفى الوطني بجانب مركز سلمى اخوان للتبغ",
-    "phone": "043-7727123",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية الرزوق",
@@ -3222,22 +2478,10 @@
     "address": "محافظة طرطوس - بانياس",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية الرزوق",
-    "pharmacist": "",
-    "region": "بانياس",
-    "address": "5XW7+RP8",
-    "phone": "",
-    "whatsapp": "",
     "lat": 35.1970358,
     "lon": 35.9643225,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية الرضا",
@@ -3276,18 +2520,6 @@
     "shift": "day"
   },
   {
-    "name": "صيدلية الريم",
-    "pharmacist": "",
-    "region": "بانياس",
-    "address": "القصور دخلة حلاق القيصر",
-    "phone": "",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": ""
-  },
-  {
     "name": "صيدلية الريم تالين",
     "pharmacist": "",
     "region": "بانياس",
@@ -3306,56 +2538,20 @@
     "address": "محافظة طرطوس - بانياس",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية الزهراوي",
-    "pharmacist": "",
-    "region": "بانياس",
-    "address": "6XCW+6HX",
-    "phone": "",
-    "whatsapp": "",
     "lat": 35.2206137,
     "lon": 35.9964865,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية الشافي",
     "pharmacist": "",
     "region": "بانياس",
     "address": "محافظة طرطوس - بانياس",
-    "phone": "",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية الشافي",
-    "pharmacist": "",
-    "region": "بانياس",
-    "address": "5XW8+W7M",
     "phone": "",
     "whatsapp": "",
     "lat": 35.1973276,
     "lon": 35.9656796,
-    "isDuty": false,
-    "shift": ""
-  },
-  {
-    "name": "صيدلية الشريف",
-    "pharmacist": "",
-    "region": "بانياس",
-    "address": "محافظة طرطوس - بانياس",
-    "phone": "0932118463",
-    "whatsapp": "0932118463",
-    "lat": null,
-    "lon": null,
     "isDuty": false,
     "shift": "day"
   },
@@ -3378,56 +2574,8 @@
     "address": "محافظة طرطوس - بانياس",
     "phone": "0938213322",
     "whatsapp": "0938213322",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية العثمان",
-    "pharmacist": "",
-    "region": "بانياس",
-    "address": "6X37+RR",
-    "phone": "0938213322",
-    "whatsapp": "963938213322",
     "lat": 35.2047367,
     "lon": 35.9645428,
-    "isDuty": false,
-    "shift": ""
-  },
-  {
-    "name": "صيدلية العثمان",
-    "pharmacist": "",
-    "region": "بانياس",
-    "address": "المروج – طلعة كازية وحود جانب مستودع الشفاء",
-    "phone": "0938213322",
-    "whatsapp": "963938213322",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": ""
-  },
-  {
-    "name": "صيدلية العزيز",
-    "pharmacist": "",
-    "region": "بانياس",
-    "address": "محافظة طرطوس - بانياس",
-    "phone": "0934150426",
-    "whatsapp": "0934150426",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية العلاء",
-    "pharmacist": "",
-    "region": "بانياس",
-    "address": "محافظة طرطوس - بانياس",
-    "phone": "0935181323",
-    "whatsapp": "0935181323",
-    "lat": null,
-    "lon": null,
     "isDuty": false,
     "shift": "day"
   },
@@ -3450,22 +2598,10 @@
     "address": "محافظة طرطوس - بانياس",
     "phone": "043767012",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية الفارس",
-    "pharmacist": "",
-    "region": "بانياس",
-    "address": "Homs - Tartus - Latakia",
-    "phone": "",
-    "whatsapp": "",
     "lat": 35.1900397,
     "lon": 35.964283,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية الفارس ، بانياس ، سورية",
@@ -3492,18 +2628,6 @@
     "shift": ""
   },
   {
-    "name": "صيدلية القصور",
-    "pharmacist": "",
-    "region": "بانياس",
-    "address": "5XV5+FXJ",
-    "phone": "",
-    "whatsapp": "",
-    "lat": 35.1937146,
-    "lon": 35.9598974,
-    "isDuty": false,
-    "shift": ""
-  },
-  {
     "name": "صيدلية القلعة",
     "pharmacist": "د. نادين يوسف",
     "region": "بانياس",
@@ -3520,36 +2644,12 @@
     "pharmacist": "",
     "region": "بانياس",
     "address": "محافظة طرطوس - بانياس",
-    "phone": "",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية القيصر",
-    "pharmacist": "",
-    "region": "بانياس",
-    "address": "5XV4+CFX, 1",
-    "phone": "",
+    "phone": "043-7773999",
     "whatsapp": "",
     "lat": 35.1937992,
     "lon": 35.9563436,
     "isDuty": false,
-    "shift": ""
-  },
-  {
-    "name": "صيدلية القيصر",
-    "pharmacist": "",
-    "region": "بانياس",
-    "address": "الشارع العام طريق المصفاة بعد افران علاء الدين",
-    "phone": "043-7773999",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية الكورنيش - بانياس",
@@ -3582,22 +2682,10 @@
     "address": "محافظة طرطوس - بانياس",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية الماسه",
-    "pharmacist": "",
-    "region": "بانياس",
-    "address": "5XQC+FHC",
-    "phone": "",
-    "whatsapp": "",
     "lat": 35.1883795,
     "lon": 35.9710675,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية المجد",
@@ -3624,18 +2712,6 @@
     "shift": "day"
   },
   {
-    "name": "صيدلية المرام",
-    "pharmacist": "",
-    "region": "بانياس",
-    "address": "محافظة طرطوس - بانياس",
-    "phone": "0957936604",
-    "whatsapp": "0957936604",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
     "name": "صيدلية المرقب",
     "pharmacist": "د. بشار إسماعيل",
     "region": "بانياس",
@@ -3652,36 +2728,12 @@
     "pharmacist": "",
     "region": "بانياس",
     "address": "محافظة طرطوس - بانياس",
-    "phone": "",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية المروج",
-    "pharmacist": "",
-    "region": "بانياس",
-    "address": "6X29+CMP",
-    "phone": "",
+    "phone": "043-7767737",
     "whatsapp": "",
     "lat": 35.2010881,
     "lon": 35.9692145,
     "isDuty": false,
-    "shift": ""
-  },
-  {
-    "name": "صيدلية المروج",
-    "pharmacist": "",
-    "region": "بانياس",
-    "address": "حي المروج الرئيسي قبل مؤسسة الاسمنت مقابل ابو فاضل الصواج",
-    "phone": "043-7767737",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية الهدى",
@@ -3690,20 +2742,8 @@
     "address": "محافظة طرطوس - بانياس",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية الهديل",
-    "pharmacist": "",
-    "region": "بانياس",
-    "address": "4525+VQM",
-    "phone": "0994280226",
-    "whatsapp": "963994280226",
-    "lat": 35.1022668,
-    "lon": 36.1594357,
+    "lat": 35.2013946,
+    "lon": 35.9588568,
     "isDuty": false,
     "shift": ""
   },
@@ -3712,10 +2752,10 @@
     "pharmacist": "",
     "region": "بانياس",
     "address": "الشارع الرئيسي مقابل ثانوية القدموس الرسميّة",
-    "phone": "",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
+    "phone": "0994280226",
+    "whatsapp": "963994280226",
+    "lat": 35.1022668,
+    "lon": 36.1594357,
     "isDuty": false,
     "shift": ""
   },
@@ -3738,10 +2778,10 @@
     "address": "محافظة طرطوس - بانياس",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
+    "lat": 35.1893884,
+    "lon": 35.9533757,
     "isDuty": false,
-    "shift": "day"
+    "shift": ""
   },
   {
     "name": "صيدلية الوليد",
@@ -3822,22 +2862,10 @@
     "address": "محافظة طرطوس - بانياس",
     "phone": "0938306651",
     "whatsapp": "0938306651",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية امنية | omneya pharmacy",
-    "pharmacist": "",
-    "region": "بانياس",
-    "address": "5WJV+PMV",
-    "phone": "0938306651",
-    "whatsapp": "963938306651",
     "lat": 35.1818187,
     "lon": 35.9441537,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية انا روزا",
@@ -3916,36 +2944,12 @@
     "pharmacist": "",
     "region": "بانياس",
     "address": "بانياس شارع شكري القوتلي",
-    "phone": "",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية بانياس",
-    "pharmacist": "",
-    "region": "بانياس",
-    "address": "5XP2+H2Q، شارع شكري القوتلي",
-    "phone": "",
+    "phone": "043-7710812",
     "whatsapp": "",
     "lat": 35.1864339,
     "lon": 35.9501452,
     "isDuty": false,
-    "shift": ""
-  },
-  {
-    "name": "صيدلية بانياس",
-    "pharmacist": "",
-    "region": "بانياس",
-    "address": "ش القوتلي مقابل تكسي قداح مقابل مجوهرات سارة",
-    "phone": "043-7710812",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية بانياس المركزية",
@@ -3990,22 +2994,10 @@
     "address": "محافظة طرطوس - بانياس",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية جوليت مراد",
-    "pharmacist": "",
-    "region": "بانياس",
-    "address": "3VMV+RC6",
-    "phone": "",
-    "whatsapp": "",
     "lat": 35.0845411,
     "lon": 35.8935175,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية حسان عبد الرحمن",
@@ -4036,48 +3028,12 @@
     "pharmacist": "",
     "region": "بانياس",
     "address": "محافظة طرطوس - بانياس",
-    "phone": "",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية حلا",
-    "pharmacist": "",
-    "region": "بانياس",
-    "address": "3VFV+M3V",
-    "phone": "",
+    "phone": "043-7720074",
     "whatsapp": "",
     "lat": 35.0742282,
     "lon": 35.8926783,
     "isDuty": false,
-    "shift": ""
-  },
-  {
-    "name": "صيدلية حلا",
-    "pharmacist": "",
-    "region": "بانياس",
-    "address": "4536+6XC",
-    "phone": "",
-    "whatsapp": "",
-    "lat": 35.10294349999999,
-    "lon": 36.1624294,
-    "isDuty": false,
-    "shift": ""
-  },
-  {
-    "name": "صيدلية حلا",
-    "pharmacist": "",
-    "region": "بانياس",
-    "address": "نزلة دوار القصور جانب سوبر ماركت الحامض",
-    "phone": "043-7720074",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية حلا محمد",
@@ -4107,35 +3063,11 @@
     "name": "صيدلية د. رندة بدر",
     "pharmacist": "",
     "region": "بانياس",
-    "address": "بانياس",
-    "phone": "",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية د. رندة بدر",
-    "pharmacist": "",
-    "region": "بانياس",
     "address": "5XQ3+X96",
     "phone": "",
     "whatsapp": "",
     "lat": 35.1899073,
     "lon": 35.9534035,
-    "isDuty": false,
-    "shift": ""
-  },
-  {
-    "name": "صيدلية دار الدواء",
-    "pharmacist": "",
-    "region": "بانياس",
-    "address": "محافظة طرطوس - بانياس",
-    "phone": "0946463868",
-    "whatsapp": "0946463868",
-    "lat": null,
-    "lon": null,
     "isDuty": false,
     "shift": "day"
   },
@@ -4170,34 +3102,10 @@
     "address": "محافظة طرطوس - بانياس",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية ديانا",
-    "pharmacist": "",
-    "region": "بانياس",
-    "address": "445V+73F مقابل مغسله الأمانه",
-    "phone": "",
-    "whatsapp": "",
     "lat": 35.1080156,
     "lon": 36.1426384,
     "isDuty": false,
-    "shift": ""
-  },
-  {
-    "name": "صيدلية ديانا",
-    "pharmacist": "",
-    "region": "بانياس",
-    "address": "مفرق الميدان مقابل مغسلة الأمانة أول طريق الفرن",
-    "phone": "",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية ديما",
@@ -4254,22 +3162,10 @@
     "address": "محافظة طرطوس - بانياس",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية رؤى",
-    "pharmacist": "",
-    "region": "بانياس",
-    "address": "5XW6+P8C",
-    "phone": "",
-    "whatsapp": "",
     "lat": 35.1967889,
     "lon": 35.9609801,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية رؤى حبيب",
@@ -4278,44 +3174,20 @@
     "address": "محافظة طرطوس - بانياس",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية رؤى حبيب",
-    "pharmacist": "",
-    "region": "بانياس",
-    "address": "5WJR+3FP",
-    "phone": "",
-    "whatsapp": "",
     "lat": 35.1802079,
     "lon": 35.9412105,
     "isDuty": false,
-    "shift": ""
-  },
-  {
-    "name": "صيدلية رائد غنام",
-    "pharmacist": "",
-    "region": "بانياس",
-    "address": "4526+C4F",
-    "phone": "+963 43 657 333",
-    "whatsapp": "",
-    "lat": 35.1010638,
-    "lon": 36.16030689999999,
-    "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية رائد غنام",
     "pharmacist": "",
     "region": "بانياس",
     "address": "طريق الثانوية",
-    "phone": "",
+    "phone": "+963 43 657 333",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
+    "lat": 35.1010638,
+    "lon": 36.16030689999999,
     "isDuty": false,
     "shift": ""
   },
@@ -4344,22 +3216,10 @@
     "shift": ""
   },
   {
-    "name": "صيدلية راما بانياس",
-    "pharmacist": "",
-    "region": "بانياس",
-    "address": "بانياس",
-    "phone": "0995862241",
-    "whatsapp": "0995862241",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
     "name": "صيدلية راما دوز",
     "pharmacist": "",
     "region": "بانياس",
-    "address": "5WJW+VRH",
+    "address": "محافظة طرطوس - مدينة طرطوس",
     "phone": "0981645783",
     "whatsapp": "963981645783",
     "lat": 35.1823756,
@@ -4372,36 +3232,12 @@
     "pharmacist": "",
     "region": "بانياس",
     "address": "محافظة طرطوس - بانياس",
-    "phone": "",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية رامي وحود",
-    "pharmacist": "",
-    "region": "بانياس",
-    "address": "5WMW+54J، شارع شكري القوتلي",
-    "phone": "",
+    "phone": "043-7713552",
     "whatsapp": "",
     "lat": 35.1829565,
     "lon": 35.9452508,
     "isDuty": false,
-    "shift": ""
-  },
-  {
-    "name": "صيدلية رامي وحود",
-    "pharmacist": "",
-    "region": "بانياس",
-    "address": "الطريق العام مقابل مدرسة ابن خلدون",
-    "phone": "043-7713552",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية راني السباعي",
@@ -4410,22 +3246,10 @@
     "address": "محافظة طرطوس - بانياس",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية راني السباعي",
-    "pharmacist": "",
-    "region": "بانياس",
-    "address": "5WJV+XRX",
-    "phone": "",
-    "whatsapp": "",
     "lat": 35.1824939,
     "lon": 35.9446365,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية رانيا",
@@ -4434,22 +3258,10 @@
     "address": "محافظة طرطوس - بانياس",
     "phone": "0994266248",
     "whatsapp": "0994266248",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية رانيا",
-    "pharmacist": "",
-    "region": "بانياس",
-    "address": "5XX7+79F",
-    "phone": "0994266248",
-    "whatsapp": "963994266248",
     "lat": 35.1982302,
     "lon": 35.9633549,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية رباب ديب",
@@ -4458,22 +3270,10 @@
     "address": "محافظة طرطوس - بانياس",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية رباب ديب",
-    "pharmacist": "",
-    "region": "بانياس",
-    "address": "6X29+R58",
-    "phone": "",
-    "whatsapp": "",
     "lat": 35.2020311,
     "lon": 35.9679632,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية رشا برهوم",
@@ -4620,18 +3420,6 @@
     "shift": ""
   },
   {
-    "name": "صيدلية روز ابراهيم",
-    "pharmacist": "",
-    "region": "بانياس",
-    "address": "2WWJ+HXV",
-    "phone": "0967898812",
-    "whatsapp": "963967898812",
-    "lat": 35.0464815,
-    "lon": 35.9324089,
-    "isDuty": false,
-    "shift": ""
-  },
-  {
     "name": "صيدلية رولا يونس",
     "pharmacist": "",
     "region": "بانياس",
@@ -4650,34 +3438,10 @@
     "address": "محافظة طرطوس - بانياس",
     "phone": "043719013",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية رويدة احمد",
-    "pharmacist": "",
-    "region": "بانياس",
-    "address": "5XR5+Q32",
-    "phone": "+963 43 719 013",
-    "whatsapp": "",
     "lat": 35.1918755,
     "lon": 35.9576277,
     "isDuty": false,
-    "shift": ""
-  },
-  {
-    "name": "صيدلية رويده احمد",
-    "pharmacist": "",
-    "region": "بانياس",
-    "address": "حي القصور – جانب تكسي سامر",
-    "phone": "043-7712953",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية ريم منصور",
@@ -4720,58 +3484,22 @@
     "pharmacist": "",
     "region": "بانياس",
     "address": "محافظة طرطوس - بانياس",
-    "phone": "",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية زغيبة",
-    "pharmacist": "",
-    "region": "بانياس",
-    "address": "5XR6+C9F، شارع زكي الأرسوزي",
-    "phone": "",
+    "phone": "043-7774552",
     "whatsapp": "",
     "lat": 35.1910733,
     "lon": 35.9608485,
     "isDuty": false,
-    "shift": ""
-  },
-  {
-    "name": "صيدلية زغيبة",
-    "pharmacist": "",
-    "region": "بانياس",
-    "address": "طريق القدموس بجانب كافيه المنى",
-    "phone": "043-7774552",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية زمزم طه",
     "pharmacist": "",
     "region": "بانياس",
     "address": "محافظة طرطوس - بانياس",
-    "phone": "",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية زمزم طه",
-    "pharmacist": "",
-    "region": "بانياس",
-    "address": "شارع ابن خلدون مقابل روضة الرند",
     "phone": "0994978949",
     "whatsapp": "963994978949",
-    "lat": null,
-    "lon": null,
+    "lat": 35.1808169,
+    "lon": 35.9486612,
     "isDuty": false,
     "shift": ""
   },
@@ -4794,34 +3522,10 @@
     "address": "محافظة طرطوس - بانياس",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية زينب",
-    "pharmacist": "",
-    "region": "بانياس",
-    "address": "5XQ2+8M9جانب غفار، 043، شارع جول جمال",
-    "phone": "",
-    "whatsapp": "",
     "lat": 35.188329,
     "lon": 35.951735,
     "isDuty": false,
-    "shift": ""
-  },
-  {
-    "name": "صيدلية زينب",
-    "pharmacist": "",
-    "region": "بانياس",
-    "address": "4536+2V5",
-    "phone": "",
-    "whatsapp": "",
-    "lat": 35.1025084,
-    "lon": 36.1622423,
-    "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية زينب الدالي",
@@ -4876,36 +3580,12 @@
     "pharmacist": "",
     "region": "بانياس",
     "address": "محافظة طرطوس - بانياس",
-    "phone": "",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية سلام بكور",
-    "pharmacist": "",
-    "region": "بانياس",
-    "address": "5WHQ+6F5",
-    "phone": "",
+    "phone": "043-7774127",
     "whatsapp": "",
     "lat": 35.1779982,
     "lon": 35.9385386,
     "isDuty": false,
-    "shift": ""
-  },
-  {
-    "name": "صيدلية سلام بكور",
-    "pharmacist": "",
-    "region": "بانياس",
-    "address": "الطريق العام بعد جامع ابو بكر باتجاه المحطة الحرارية جانب غسان عبيد للادوات الصحية",
-    "phone": "043-7774127",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية سمار أحمد",
@@ -4974,18 +3654,6 @@
     "address": "طريق المشفى الوطني- مساكن الجمعية – مقابل كازية بانياس الجديدة",
     "phone": "043-7769126",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": ""
-  },
-  {
-    "name": "صيدلية صبا || Siba Hasan Pharmacy",
-    "pharmacist": "",
-    "region": "بانياس",
-    "address": "5XX4+VR9 مقابل محطة بانياس للمحروقات",
-    "phone": "043-7769126",
-    "whatsapp": "",
     "lat": 35.1996222,
     "lon": 35.9571273,
     "isDuty": false,
@@ -5010,22 +3678,10 @@
     "address": "محافظة طرطوس - بانياس",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية صبح",
-    "pharmacist": "",
-    "region": "بانياس",
-    "address": "5XX7+PXP",
-    "phone": "",
-    "whatsapp": "",
     "lat": 35.1993483,
     "lon": 35.9649682,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية ظروف",
@@ -5046,34 +3702,10 @@
     "address": "محافظة طرطوس - بانياس",
     "phone": "043412096",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية عائشة محمد",
-    "pharmacist": "",
-    "region": "بانياس",
-    "address": "5WJR+9R4، Unnamed Road",
-    "phone": "+963 43 412 096",
-    "whatsapp": "",
     "lat": 35.1808875,
     "lon": 35.9420772,
     "isDuty": false,
-    "shift": ""
-  },
-  {
-    "name": "صيدلية عائشة محمد",
-    "pharmacist": "",
-    "region": "بانياس",
-    "address": "حي الميدان – بعد مفرق القلعة",
-    "phone": "043-7712096",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية عامر قداح",
@@ -5086,18 +3718,6 @@
     "lon": 36.1598537,
     "isDuty": false,
     "shift": ""
-  },
-  {
-    "name": "صيدلية عبير",
-    "pharmacist": "",
-    "region": "بانياس",
-    "address": "محافظة طرطوس - بانياس",
-    "phone": "0988109965",
-    "whatsapp": "0988109965",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
   },
   {
     "name": "صيدلية عبير",
@@ -5116,48 +3736,12 @@
     "pharmacist": "",
     "region": "بانياس",
     "address": "محافظة طرطوس - بانياس",
-    "phone": "",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية عروة",
-    "pharmacist": "",
-    "region": "بانياس",
-    "address": "5XW6+MVX",
-    "phone": "",
+    "phone": "043-7768350",
     "whatsapp": "",
     "lat": 35.1968122,
     "lon": 35.962095,
     "isDuty": false,
-    "shift": ""
-  },
-  {
-    "name": "صيدلية عروة",
-    "pharmacist": "",
-    "region": "بانياس",
-    "address": "5XQ3+X96 جانب بن هيلتون، مقابل الباب الشمالي لمساكن مصفاة",
-    "phone": "",
-    "whatsapp": "",
-    "lat": 35.1899073,
-    "lon": 35.9534035,
-    "isDuty": false,
-    "shift": ""
-  },
-  {
-    "name": "صيدلية عروة",
-    "pharmacist": "",
-    "region": "بانياس",
-    "address": "مقابل المدخل الشمالي لمساكن المصفاة – جانب بن هيلتون",
-    "phone": "043-7768350",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية عروة المصفاة",
@@ -5238,22 +3822,10 @@
     "address": "محافظة طرطوس - بانياس",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية غريس",
-    "pharmacist": "",
-    "region": "بانياس",
-    "address": "3VWV+Q8X",
-    "phone": "",
-    "whatsapp": "",
     "lat": 35.0969755,
     "lon": 35.8933542,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية غفار",
@@ -5307,11 +3879,11 @@
     "name": "صيدلية فراس شحيدة",
     "pharmacist": "",
     "region": "بانياس",
-    "address": "بانياس",
+    "address": "6X25+V73",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
+    "lat": 35.2021382,
+    "lon": 35.9581819,
     "isDuty": false,
     "shift": "day"
   },
@@ -5334,46 +3906,22 @@
     "address": "محافظة طرطوس - بانياس",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية كنان سليمان",
-    "pharmacist": "",
-    "region": "بانياس",
-    "address": "5XQ3+X96",
-    "phone": "",
-    "whatsapp": "",
     "lat": 35.1899073,
     "lon": 35.9534035,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية كندة يونان المشحرة",
     "pharmacist": "",
     "region": "بانياس",
     "address": "محافظة طرطوس - بانياس",
-    "phone": "",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية كندة يونان المشحرة",
-    "pharmacist": "",
-    "region": "بانياس",
-    "address": "3VXQ+CQG",
     "phone": "",
     "whatsapp": "",
     "lat": 35.0985612,
     "lon": 35.8894684,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية لارا",
@@ -5382,22 +3930,10 @@
     "address": "محافظة طرطوس - بانياس",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية لارا",
-    "pharmacist": "",
-    "region": "بانياس",
-    "address": "4XCC+H23",
-    "phone": "",
-    "whatsapp": "",
     "lat": 35.1213974,
     "lon": 35.9700614,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية لجين",
@@ -5464,24 +4000,12 @@
     "pharmacist": "",
     "region": "بانياس",
     "address": "محافظة طرطوس - بانياس",
-    "phone": "",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية ماجد شدود",
-    "pharmacist": "",
-    "region": "بانياس",
-    "address": "شارع القوتلي – شرق الكنيسة المارونية جانب المخزن الصيني",
     "phone": "0984602708",
     "whatsapp": "963984602708",
     "lat": null,
     "lon": null,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية مايا",
@@ -5490,22 +4014,10 @@
     "address": "محافظة طرطوس - بانياس",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية مايا",
-    "pharmacist": "",
-    "region": "بانياس",
-    "address": "5XQ3+X96",
-    "phone": "",
-    "whatsapp": "",
     "lat": 35.1899073,
     "lon": 35.9534035,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية مايا بانياس",
@@ -5596,72 +4108,24 @@
     "pharmacist": "",
     "region": "بانياس",
     "address": "محافظة طرطوس - بانياس",
-    "phone": "",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية معن ميهوب",
-    "pharmacist": "",
-    "region": "بانياس",
-    "address": "5XQ2+76M",
-    "phone": "",
+    "phone": "043-7712638",
     "whatsapp": "",
     "lat": 35.1882282,
     "lon": 35.9504985,
     "isDuty": false,
-    "shift": ""
-  },
-  {
-    "name": "صيدلية معن ميهوب",
-    "pharmacist": "",
-    "region": "بانياس",
-    "address": "غرب مصرف التسليف – نزلة الكورنيش مقابل حدادة فارس داؤود",
-    "phone": "043-7712638",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية منى رفقة",
     "pharmacist": "",
     "region": "بانياس",
     "address": "محافظة طرطوس - بانياس",
-    "phone": "",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية منى رفقة",
-    "pharmacist": "",
-    "region": "بانياس",
-    "address": "5WMW+7C3, Unnamed Road, بانياس،،",
-    "phone": "",
+    "phone": "043-7717567",
     "whatsapp": "",
     "lat": 35.183145,
     "lon": 35.9460662,
     "isDuty": false,
-    "shift": ""
-  },
-  {
-    "name": "صيدلية منى رفقة",
-    "pharmacist": "",
-    "region": "بانياس",
-    "address": "ش ابن خلدون- مقابل مدرسة ابن خلدون",
-    "phone": "043-7717567",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية ميرا",
@@ -5682,30 +4146,6 @@
     "address": "حي القصور – بعد مبنى الأمن العسكري سابقا - مقابل اللاوند للعرائس",
     "phone": "043-7718122",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": ""
-  },
-  {
-    "name": "صيدلية ميرنا",
-    "pharmacist": "",
-    "region": "بانياس",
-    "address": "5XW8+Q5P",
-    "phone": "0998588691",
-    "whatsapp": "963998588691",
-    "lat": 35.1966371,
-    "lon": 35.9655667,
-    "isDuty": false,
-    "shift": ""
-  },
-  {
-    "name": "صيدلية ميرنا",
-    "pharmacist": "",
-    "region": "بانياس",
-    "address": "سور المساكن الشرقي – مقابل تكسي الشهداء",
-    "phone": "0998588691",
-    "whatsapp": "963998588691",
     "lat": null,
     "lon": null,
     "isDuty": false,
@@ -5742,22 +4182,10 @@
     "address": "محافظة طرطوس - بانياس",
     "phone": "043725150",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية ناديا عثمان",
-    "pharmacist": "",
-    "region": "بانياس",
-    "address": "5XR5+354",
-    "phone": "+963 43 725 150",
-    "whatsapp": "",
     "lat": 35.1901348,
     "lon": 35.9579598,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية ناصر",
@@ -5802,32 +4230,8 @@
     "address": "محافظة طرطوس - بانياس",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية نور السلام",
-    "pharmacist": "",
-    "region": "بانياس",
-    "address": "5XR5+4C7، Unnamed Road, بانياس،",
-    "phone": "",
-    "whatsapp": "",
     "lat": 35.1902976,
     "lon": 35.9585545,
-    "isDuty": false,
-    "shift": ""
-  },
-  {
-    "name": "صيدلية نور سعيد",
-    "pharmacist": "",
-    "region": "بانياس",
-    "address": "محافظة طرطوس - بانياس",
-    "phone": "0984285781",
-    "whatsapp": "0984285781",
-    "lat": null,
-    "lon": null,
     "isDuty": false,
     "shift": "day"
   },
@@ -5850,22 +4254,10 @@
     "address": "محافظة طرطوس - بانياس",
     "phone": "043710556",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية نور ميهوب",
-    "pharmacist": "",
-    "region": "بانياس",
-    "address": "5XP3+484",
-    "phone": "+963 43 710 556",
-    "whatsapp": "",
     "lat": 35.1852624,
     "lon": 35.9533322,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية نورة",
@@ -5874,22 +4266,10 @@
     "address": "محافظة طرطوس - بانياس",
     "phone": "0992093591",
     "whatsapp": "0992093591",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية نوره",
-    "pharmacist": "",
-    "region": "بانياس",
-    "address": "5XX6+G9C",
-    "phone": "0992093591",
-    "whatsapp": "963992093591",
     "lat": 35.1988067,
     "lon": 35.96090179999999,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية هاشم زينب",
@@ -5934,34 +4314,10 @@
     "address": "محافظة طرطوس - بانياس",
     "phone": "0962071170",
     "whatsapp": "0962071170",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "both"
-  },
-  {
-    "name": "صيدلية هيا",
-    "pharmacist": "",
-    "region": "بانياس",
-    "address": "5XX4+JXJ",
-    "phone": "0962071170",
-    "whatsapp": "963962071170",
     "lat": 35.1989624,
     "lon": 35.9573606,
     "isDuty": false,
-    "shift": ""
-  },
-  {
-    "name": "صيدلية هيا",
-    "pharmacist": "",
-    "region": "بانياس",
-    "address": "امتداد شارع الوكالات مقابل مدرسة ابي فراس الحمداني",
-    "phone": "",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": ""
+    "shift": "both"
   },
   {
     "name": "صيدلية هيا صالح",
@@ -5988,40 +4344,16 @@
     "shift": ""
   },
   {
-    "name": "صيدلية وعد",
-    "pharmacist": "",
-    "region": "بانياس",
-    "address": "محافظة طرطوس - بانياس",
-    "phone": "0998051084",
-    "whatsapp": "0998051084",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
     "name": "صيدلية ولادة",
     "pharmacist": "",
     "region": "بانياس",
     "address": "محافظة طرطوس - بانياس",
-    "phone": "",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية ولادة",
-    "pharmacist": "",
-    "region": "بانياس",
-    "address": "5WJR+3FP",
     "phone": "",
     "whatsapp": "",
     "lat": 35.1802079,
     "lon": 35.9412105,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية يزن",
@@ -6030,22 +4362,10 @@
     "address": "محافظة طرطوس - بانياس",
     "phone": "0934571998",
     "whatsapp": "0934571998",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية يزن",
-    "pharmacist": "",
-    "region": "بانياس",
-    "address": "4XFH+29M",
-    "phone": "0934571998",
-    "whatsapp": "963934571998",
     "lat": 35.1225986,
     "lon": 35.9784191,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية يمن",
@@ -6070,18 +4390,6 @@
     "lon": 36.032723,
     "isDuty": false,
     "shift": "day"
-  },
-  {
-    "name": "فراس شحيدة",
-    "pharmacist": "",
-    "region": "بانياس",
-    "address": "6X25+V73",
-    "phone": "",
-    "whatsapp": "",
-    "lat": 35.2021382,
-    "lon": 35.9581819,
-    "isDuty": false,
-    "shift": ""
   },
   {
     "name": "كنان خضور",
@@ -6183,7 +4491,7 @@
     "name": "Alaa Ibrahim Pharmacy",
     "pharmacist": "",
     "region": "صافيتا",
-    "address": "Q4FX+JH7",
+    "address": "محافظة طرطوس - صافيتا",
     "phone": "0955770221",
     "whatsapp": "963955770221",
     "lat": 34.7740353,
@@ -6363,8 +4671,8 @@
     "name": "الصيدلية العالمية",
     "pharmacist": "",
     "region": "صافيتا",
-    "address": "V7F3+HX4",
-    "phone": "",
+    "address": "مشتى الحلو الساحة العامة",
+    "phone": "043-6589005",
     "whatsapp": "",
     "lat": 34.8738779,
     "lon": 36.2549629,
@@ -6387,7 +4695,7 @@
     "name": "صافيتا عين ال",
     "pharmacist": "",
     "region": "صافيتا",
-    "address": "Q5F2+5F6",
+    "address": "محافظة طرطوس - صافيتا",
     "phone": "0931813332",
     "whatsapp": "963931813332",
     "lat": 34.772906,
@@ -6456,7 +4764,7 @@
     "shift": "day"
   },
   {
-    "name": "صيدلية البتول",
+    "name": "صيدلية البتول صافيتا",
     "pharmacist": "",
     "region": "صافيتا",
     "address": "مركز صافيتاSyria",
@@ -6466,18 +4774,6 @@
     "lon": 36.1093475,
     "isDuty": false,
     "shift": ""
-  },
-  {
-    "name": "صيدلية البتول صافيتا",
-    "pharmacist": "",
-    "region": "صافيتا",
-    "address": "مركز صافيتا",
-    "phone": "0980198138",
-    "whatsapp": "0980198138",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
   },
   {
     "name": "صيدلية البرج",
@@ -6500,18 +4796,6 @@
     "whatsapp": "",
     "lat": 34.8185997,
     "lon": 36.1250758,
-    "isDuty": false,
-    "shift": ""
-  },
-  {
-    "name": "صيدلية البيان",
-    "pharmacist": "",
-    "region": "صافيتا",
-    "address": "R492+Q4M",
-    "phone": "",
-    "whatsapp": "",
-    "lat": 34.8194686,
-    "lon": 36.1002955,
     "isDuty": false,
     "shift": ""
   },
@@ -6558,22 +4842,10 @@
     "address": "محافظة طرطوس - صافيتا",
     "phone": "0987374324",
     "whatsapp": "0987374324",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية الرضوان",
-    "pharmacist": "",
-    "region": "صافيتا",
-    "address": "V23V+2V7",
-    "phone": "0987374324",
-    "whatsapp": "963987374324",
     "lat": 34.8525389,
     "lon": 36.0446788,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية الروز",
@@ -6630,34 +4902,10 @@
     "address": "محافظة طرطوس - صافيتا",
     "phone": "043672014",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية الصومعة",
-    "pharmacist": "",
-    "region": "صافيتا",
-    "address": "V44J+2HQ",
-    "phone": "+963 43 672 014",
-    "whatsapp": "",
     "lat": 34.8550815,
     "lon": 36.1314762,
     "isDuty": false,
-    "shift": ""
-  },
-  {
-    "name": "صيدلية العالمية",
-    "pharmacist": "",
-    "region": "صافيتا",
-    "address": "مشتى الحلو الساحة العامة",
-    "phone": "043-6589005",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية العوجان الزراعية",
@@ -6666,22 +4914,10 @@
     "address": "محافظة طرطوس - صافيتا",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية العوجان الزراعية",
-    "pharmacist": "",
-    "region": "صافيتا",
-    "address": "R5VH+6V5",
-    "phone": "",
-    "whatsapp": "",
     "lat": 34.8430139,
     "lon": 36.1797314,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية الغانم",
@@ -6738,22 +4974,10 @@
     "address": "محافظة طرطوس - صافيتا",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية ايزيس",
-    "pharmacist": "",
-    "region": "صافيتا",
-    "address": "R4FM+M29, 43",
-    "phone": "",
-    "whatsapp": "",
     "lat": 34.8241692,
     "lon": 36.1326202,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية بشار محمد",
@@ -6810,22 +5034,10 @@
     "address": "محافظة طرطوس - صافيتا",
     "phone": "043537215",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية تهامة الياس",
-    "pharmacist": "",
-    "region": "صافيتا",
-    "address": "Q3MM+3M2",
-    "phone": "+963 43 537 215",
-    "whatsapp": "",
     "lat": 34.7826282,
     "lon": 36.0841364,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية تيما",
@@ -6834,22 +5046,10 @@
     "address": "محافظة طرطوس - صافيتا",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية تيما",
-    "pharmacist": "",
-    "region": "صافيتا",
-    "address": "R4C9+H8F",
-    "phone": "",
-    "whatsapp": "",
     "lat": 34.821377,
     "lon": 36.1184131,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية جذور الزراعية",
@@ -6888,40 +5088,16 @@
     "shift": ""
   },
   {
-    "name": "صيدلية جوزيف",
-    "pharmacist": "",
-    "region": "صافيتا",
-    "address": "مشتى الحلو نزلة الدلبة جانب البنك التجاري",
-    "phone": "",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": ""
-  },
-  {
     "name": "صيدلية جويل",
     "pharmacist": "",
     "region": "صافيتا",
     "address": "محافظة طرطوس - صافيتا",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية جويل",
-    "pharmacist": "",
-    "region": "صافيتا",
-    "address": "V52H+R28",
-    "phone": "",
-    "whatsapp": "",
     "lat": 34.8520446,
     "lon": 36.1775687,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية حسن",
@@ -6954,22 +5130,10 @@
     "address": "محافظة طرطوس - صافيتا",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية حلا الحواط",
-    "pharmacist": "",
-    "region": "صافيتا",
-    "address": "R48G+WGJ، نهاية نزلة السيرتيل",
-    "phone": "",
-    "whatsapp": "",
     "lat": 34.8173417,
     "lon": 36.1262734,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية حلا جورج الحواط",
@@ -6978,22 +5142,10 @@
     "address": "محافظة طرطوس - صافيتا",
     "phone": "0994038218",
     "whatsapp": "0994038218",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية حلا جورج الحواط",
-    "pharmacist": "",
-    "region": "صافيتا",
-    "address": "R499+FGW",
-    "phone": "0994038218",
-    "whatsapp": "963994038218",
     "lat": 34.8187494,
     "lon": 36.118816,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية حمزة محمد",
@@ -7002,22 +5154,10 @@
     "address": "محافظة طرطوس - صافيتا",
     "phone": "043539860",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية حمزة محمد",
-    "pharmacist": "",
-    "region": "صافيتا",
-    "address": "R4GQ+VRX",
-    "phone": "+963 43 539 860",
-    "whatsapp": "",
     "lat": 34.8272476,
     "lon": 36.1396196,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية دانا بيطار",
@@ -7062,34 +5202,10 @@
     "address": "محافظة طرطوس - صافيتا",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية رباب محمود",
-    "pharmacist": "",
-    "region": "صافيتا",
-    "address": "R39W+WM2, 43",
-    "phone": "",
-    "whatsapp": "",
     "lat": 34.8195805,
     "lon": 36.0968638,
     "isDuty": false,
-    "shift": ""
-  },
-  {
-    "name": "صيدلية رباب محمود",
-    "pharmacist": "",
-    "region": "صافيتا",
-    "address": "تحت مشفى المجتبى",
-    "phone": "",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية رجاء الدايري",
@@ -7122,22 +5238,10 @@
     "address": "محافظة طرطوس - صافيتا",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية رغد محمود",
-    "pharmacist": "",
-    "region": "صافيتا",
-    "address": "R3VP+767",
-    "phone": "",
-    "whatsapp": "",
     "lat": 34.8431422,
     "lon": 36.0844234,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية ركن الدواء",
@@ -7174,18 +5278,6 @@
     "lon": 36.1041551,
     "isDuty": false,
     "shift": "day"
-  },
-  {
-    "name": "صيدلية رنا شعبان",
-    "pharmacist": "",
-    "region": "صافيتا",
-    "address": "الحي الغربي مفرق الجامع",
-    "phone": "",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": ""
   },
   {
     "name": "صيدلية رند(الهلال)",
@@ -7236,40 +5328,16 @@
     "shift": "day"
   },
   {
-    "name": "صيدلية رنيم مقصود",
+    "name": "صيدلية رنيم مقصود - أبو علاء",
     "pharmacist": "",
     "region": "صافيتا",
     "address": "محافظة طرطوس - صافيتا",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية رنيم مقصود - أبو علاء",
-    "pharmacist": "",
-    "region": "صافيتا",
-    "address": "صافيتا",
-    "phone": "",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية رنيم مقصود - أبو علاء",
-    "pharmacist": "",
-    "region": "صافيتا",
-    "address": "Q45J+9Q2، صافيتا،",
-    "phone": "",
-    "whatsapp": "",
     "lat": 34.7583901,
     "lon": 36.1318992,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية رهف صافيتا",
@@ -7278,8 +5346,8 @@
     "address": "صافيتا",
     "phone": "0994428278",
     "whatsapp": "0994428278",
-    "lat": null,
-    "lon": null,
+    "lat": 34.838153,
+    "lon": 36.0253913,
     "isDuty": false,
     "shift": "day"
   },
@@ -7292,18 +5360,6 @@
     "whatsapp": "",
     "lat": null,
     "lon": null,
-    "isDuty": false,
-    "shift": ""
-  },
-  {
-    "name": "صيدلية رولا",
-    "pharmacist": "",
-    "region": "صافيتا",
-    "address": "R5V4+8RG",
-    "phone": "",
-    "whatsapp": "",
-    "lat": 34.8432586,
-    "lon": 36.1570226,
     "isDuty": false,
     "shift": ""
   },
@@ -7374,22 +5430,10 @@
     "address": "محافظة طرطوس - صافيتا",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية ريمة",
-    "pharmacist": "",
-    "region": "صافيتا",
-    "address": "R499+FGW",
-    "phone": "",
-    "whatsapp": "",
     "lat": 34.8189559,
     "lon": 36.1188931,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية زاهر",
@@ -7410,22 +5454,10 @@
     "address": "محافظة طرطوس - صافيتا",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية سانت",
-    "pharmacist": "",
-    "region": "صافيتا",
-    "address": "R4C9+7G7, Unnamed Road",
-    "phone": "",
-    "whatsapp": "",
     "lat": 34.8206548,
     "lon": 36.1188085,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية سحر كتوب",
@@ -7434,22 +5466,10 @@
     "address": "محافظة طرطوس - صافيتا",
     "phone": "043525350",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية سحر كتوب",
-    "pharmacist": "",
-    "region": "صافيتا",
-    "address": "R4CF+6J2",
-    "phone": "+963 43 525 350",
-    "whatsapp": "",
     "lat": 34.82051149999999,
     "lon": 36.1240286,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية سمر خوري",
@@ -7470,34 +5490,10 @@
     "address": "محافظة طرطوس - صافيتا",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية سهر سليمان",
-    "pharmacist": "",
-    "region": "صافيتا",
-    "address": "R4FP+G8X، Unnamed Road",
-    "phone": "",
-    "whatsapp": "",
     "lat": 34.8238663,
     "lon": 36.1358507,
     "isDuty": false,
-    "shift": ""
-  },
-  {
-    "name": "صيدلية سهر سليمان",
-    "pharmacist": "",
-    "region": "صافيتا",
-    "address": "قبل مفرق مرج دياب 250م يمينا",
-    "phone": "",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية سوزان احمد",
@@ -7530,22 +5526,10 @@
     "address": "محافظة طرطوس - صافيتا",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية سومر",
-    "pharmacist": "",
-    "region": "صافيتا",
-    "address": "R3XQ+C7",
-    "phone": "",
-    "whatsapp": "",
     "lat": 34.848654,
     "lon": 36.0880625,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية شذا طيار",
@@ -7575,25 +5559,13 @@
     "name": "صيدلية صافيتا المركزية",
     "pharmacist": "",
     "region": "صافيتا",
-    "address": "صافيتا",
-    "phone": "0993003952",
-    "whatsapp": "0993003952",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية صافيتا المركزية",
-    "pharmacist": "",
-    "region": "صافيتا",
     "address": "M4W7+GC",
     "phone": "0993003952",
-    "whatsapp": "963993003952",
+    "whatsapp": "0993003952",
     "lat": 34.6962853,
     "lon": 36.1135294,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية صوفي",
@@ -7650,44 +5622,8 @@
     "address": "محافظة طرطوس - صافيتا",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية علاء",
-    "pharmacist": "",
-    "region": "صافيتا",
-    "address": "R3G7+4GM",
-    "phone": "",
-    "whatsapp": "",
     "lat": 34.8253351,
     "lon": 36.0637911,
-    "isDuty": false,
-    "shift": ""
-  },
-  {
-    "name": "صيدلية علاء",
-    "pharmacist": "",
-    "region": "صافيتا",
-    "address": "P4MX+QX3",
-    "phone": "",
-    "whatsapp": "",
-    "lat": 34.7343779,
-    "lon": 36.1499313,
-    "isDuty": false,
-    "shift": ""
-  },
-  {
-    "name": "صيدلية علاء ابراهيم",
-    "pharmacist": "",
-    "region": "صافيتا",
-    "address": "محافظة طرطوس - صافيتا",
-    "phone": "0955770221",
-    "whatsapp": "0955770221",
-    "lat": null,
-    "lon": null,
     "isDuty": false,
     "shift": "day"
   },
@@ -7710,22 +5646,10 @@
     "address": "محافظة طرطوس - صافيتا",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية علي علوش",
-    "pharmacist": "",
-    "region": "صافيتا",
-    "address": "R5R3+VFG، صافيتا،",
-    "phone": "",
-    "whatsapp": "",
     "lat": 34.8421851,
     "lon": 36.1536922,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية علي نصر",
@@ -7734,32 +5658,8 @@
     "address": "محافظة طرطوس - صافيتا",
     "phone": "043532002",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية علي نصر",
-    "pharmacist": "",
-    "region": "صافيتا",
-    "address": "R4MV+JGM",
-    "phone": "+963 43 532 002",
-    "whatsapp": "",
     "lat": 34.8340925,
     "lon": 36.1438048,
-    "isDuty": false,
-    "shift": ""
-  },
-  {
-    "name": "صيدلية عين ال",
-    "pharmacist": "",
-    "region": "صافيتا",
-    "address": "محافظة طرطوس - صافيتا",
-    "phone": "0931813332",
-    "whatsapp": "0931813332",
-    "lat": null,
-    "lon": null,
     "isDuty": false,
     "shift": "day"
   },
@@ -7779,7 +5679,7 @@
     "name": "صيدلية غادة قطوف",
     "pharmacist": "",
     "region": "صافيتا",
-    "address": "V7G5+2J7",
+    "address": "مشتى الحلو شارع الكنيسة الرئيسي قرب مفرق الناحية",
     "phone": "+963 43 588 660",
     "whatsapp": "",
     "lat": 34.8750444,
@@ -7788,64 +5688,28 @@
     "shift": ""
   },
   {
-    "name": "صيدلية غادة قطوف",
-    "pharmacist": "",
-    "region": "صافيتا",
-    "address": "مشتى الحلو شارع الكنيسة الرئيسي قرب مفرق الناحية",
-    "phone": "043-6588661",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": ""
-  },
-  {
     "name": "صيدلية غيث",
     "pharmacist": "",
     "region": "صافيتا",
     "address": "محافظة طرطوس - صافيتا",
-    "phone": "",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية غيث",
-    "pharmacist": "",
-    "region": "صافيتا",
-    "address": "R3XQ+84M",
     "phone": "",
     "whatsapp": "",
     "lat": 34.8483146,
     "lon": 36.0877932,
     "isDuty": false,
-    "shift": ""
-  },
-  {
-    "name": "صيدلية غيث شعبان",
-    "pharmacist": "",
-    "region": "صافيتا",
-    "address": "محافظة طرطوس - صافيتا",
-    "phone": "",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
     "shift": "day"
   },
   {
     "name": "صيدلية غيث شعبان",
     "pharmacist": "",
     "region": "صافيتا",
-    "address": "R3VP+H9Q، صافيتا",
+    "address": "محافظة طرطوس - صافيتا",
     "phone": "",
     "whatsapp": "",
     "lat": 34.8441788,
     "lon": 36.0858554,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية فاطمة حسن",
@@ -7854,22 +5718,10 @@
     "address": "محافظة طرطوس - صافيتا",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية فاطمة حسن",
-    "pharmacist": "",
-    "region": "صافيتا",
-    "address": "R4CG+FJJ",
-    "phone": "",
-    "whatsapp": "",
     "lat": 34.8212247,
     "lon": 36.1265049,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية قمر محمد",
@@ -7890,22 +5742,10 @@
     "address": "محافظة طرطوس - صافيتا",
     "phone": "0943378360",
     "whatsapp": "0943378360",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية كارينا",
-    "pharmacist": "",
-    "region": "صافيتا",
-    "address": "صافيتا ـ مفرق مشتى الحلو",
-    "phone": "0943378360",
-    "whatsapp": "963943378360",
     "lat": 34.7709421,
     "lon": 36.1362507,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية كامل ابراهيم الزراعية",
@@ -7914,22 +5754,10 @@
     "address": "محافظة طرطوس - صافيتا",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية كامل ابراهيم الزراعية",
-    "pharmacist": "",
-    "region": "صافيتا",
-    "address": "R499+JM6 مفرق الزرقات، طريق طرطوس",
-    "phone": "",
-    "whatsapp": "",
     "lat": 34.8190367,
     "lon": 36.1191523,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية كنانة",
@@ -7968,18 +5796,6 @@
     "shift": ""
   },
   {
-    "name": "صيدلية لمى بدور",
-    "pharmacist": "",
-    "region": "صافيتا",
-    "address": "محافظة طرطوس - صافيتا",
-    "phone": "",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
     "name": "صيدلية ليال ابراهيم",
     "pharmacist": "",
     "region": "صافيتا",
@@ -8007,13 +5823,13 @@
     "name": "صيدلية لُمى بدور",
     "pharmacist": "",
     "region": "صافيتا",
-    "address": "R49G+CX9",
+    "address": "محافظة طرطوس - صافيتا",
     "phone": "",
     "whatsapp": "",
     "lat": 34.8185369,
     "lon": 36.1274789,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية مارلين قطوف",
@@ -8070,22 +5886,10 @@
     "address": "محافظة طرطوس - صافيتا",
     "phone": "0935631612",
     "whatsapp": "0935631612",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية ماهر",
-    "pharmacist": "",
-    "region": "صافيتا",
-    "address": "VW4P+2JG, خط صافيتا - مفرق",
-    "phone": "0935631612",
-    "whatsapp": "963935631612",
     "lat": 34.8550416,
     "lon": 35.9365641,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية ماهر مشهور",
@@ -8142,22 +5946,10 @@
     "address": "محافظة طرطوس - صافيتا",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية مدى عقل محمود",
-    "pharmacist": "",
-    "region": "صافيتا",
-    "address": "R3FF+C38",
-    "phone": "",
-    "whatsapp": "",
     "lat": 34.823436,
     "lon": 36.0727742,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية مرتا كوزاك",
@@ -8226,22 +6018,10 @@
     "address": "محافظة طرطوس - صافيتا",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية مها حمدان",
-    "pharmacist": "",
-    "region": "صافيتا",
-    "address": "R49F+WV9",
-    "phone": "",
-    "whatsapp": "",
     "lat": 34.8197879,
     "lon": 36.1247404,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية مها عدنان حمدان",
@@ -8286,22 +6066,10 @@
     "address": "محافظة طرطوس - صافيتا",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية ميس",
-    "pharmacist": "",
-    "region": "صافيتا",
-    "address": "R3WP+39R",
-    "phone": "",
-    "whatsapp": "",
     "lat": 34.8452209,
     "lon": 36.0859826,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية ميس الجمال",
@@ -8316,28 +6084,16 @@
     "shift": ""
   },
   {
-    "name": "صيدلية ميس هيثم الجمال",
-    "pharmacist": "",
-    "region": "صافيتا",
-    "address": "محافظة طرطوس - صافيتا",
-    "phone": "",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
     "name": "صيدلية ميس هيثم الجمّال",
     "pharmacist": "",
     "region": "صافيتا",
-    "address": "R4C8+MQ4",
+    "address": "محافظة طرطوس - صافيتا",
     "phone": "",
     "whatsapp": "",
     "lat": 34.8216471,
     "lon": 36.1169481,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية ميساء محمد",
@@ -8346,22 +6102,10 @@
     "address": "محافظة طرطوس - صافيتا",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية ميساء محمد",
-    "pharmacist": "",
-    "region": "صافيتا",
-    "address": "R499+JM6, main road",
-    "phone": "",
-    "whatsapp": "",
     "lat": 34.8190368,
     "lon": 36.1191523,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية نور درويش",
@@ -8418,22 +6162,10 @@
     "address": "محافظة طرطوس - صافيتا",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية هيلين",
-    "pharmacist": "",
-    "region": "صافيتا",
-    "address": "R4CH+V4F",
-    "phone": "",
-    "whatsapp": "",
     "lat": 34.8221781,
     "lon": 36.127787,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية وادي خالد",
@@ -8454,22 +6186,10 @@
     "address": "محافظة طرطوس - صافيتا",
     "phone": "0435541006",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية وداد",
-    "pharmacist": "",
-    "region": "صافيتا",
-    "address": "R4FH+3G3",
-    "phone": "043-5541006",
-    "whatsapp": "",
     "lat": 34.8226369,
     "lon": 36.1288073,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية وفاء",
@@ -8478,34 +6198,10 @@
     "address": "محافظة طرطوس - صافيتا",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية وفاء",
-    "pharmacist": "",
-    "region": "صافيتا",
-    "address": "R3VP+H9Q، صافيتا",
-    "phone": "",
-    "whatsapp": "",
     "lat": 34.8435745,
     "lon": 36.085911,
     "isDuty": false,
-    "shift": ""
-  },
-  {
-    "name": "صيدلية يارا",
-    "pharmacist": "",
-    "region": "صافيتا",
-    "address": "R49G+C2P",
-    "phone": "",
-    "whatsapp": "",
-    "lat": 34.8185997,
-    "lon": 36.1250758,
-    "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية يارا",
@@ -8514,8 +6210,8 @@
     "address": "مشتى الحلو ساحة المشتى",
     "phone": "043-6590959",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
+    "lat": 34.8185997,
+    "lon": 36.1250758,
     "isDuty": false,
     "shift": ""
   },
@@ -8538,22 +6234,10 @@
     "address": "محافظة طرطوس - صافيتا",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية ياسر ونوس",
-    "pharmacist": "",
-    "region": "صافيتا",
-    "address": "R3XQ+84M",
-    "phone": "",
-    "whatsapp": "",
     "lat": 34.8473101,
     "lon": 36.0872081,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية يونس اسبر",
@@ -8562,22 +6246,10 @@
     "address": "محافظة طرطوس - صافيتا",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية يونس اسبر",
-    "pharmacist": "",
-    "region": "صافيتا",
-    "address": "V32Q+G46",
-    "phone": "",
-    "whatsapp": "",
     "lat": 34.8510471,
     "lon": 36.0883052,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "مركز صافي الزراعي",
@@ -8586,22 +6258,10 @@
     "address": "صافيتا محمود شحادة",
     "phone": "0932891877",
     "whatsapp": "0932891877",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "مركز صافي الزراعي",
-    "pharmacist": "",
-    "region": "صافيتا",
-    "address": "R4CF+98P, محمود شحادة",
-    "phone": "0932891877",
-    "whatsapp": "963932891877",
     "lat": 34.8209631,
     "lon": 36.1233244,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "مروان البابا Marwan Albaba",
@@ -8727,7 +6387,7 @@
     "name": "JOY PHARMACY",
     "pharmacist": "",
     "region": "مدينة طرطوس",
-    "address": "VVWG+7C9, Almeena Street",
+    "address": "محافظة طرطوس - مدينة طرطوس",
     "phone": "0997518299",
     "whatsapp": "963997518299",
     "lat": 34.8956745,
@@ -8928,18 +6588,6 @@
     "shift": "day"
   },
   {
-    "name": "البتول",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "مدينة طرطوس",
-    "phone": "0934412979",
-    "whatsapp": "963934412979",
-    "lat": 34.8928114,
-    "lon": 35.899261,
-    "isDuty": false,
-    "shift": ""
-  },
-  {
     "name": "الصيدلاني فادي عباس",
     "pharmacist": "",
     "region": "مدينة طرطوس",
@@ -8958,22 +6606,10 @@
     "address": "شارع الثورة طرطوس",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "الصيدلية الزراعية",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "VVPM+G98 شارع الثورة، طرطوس،",
-    "phone": "",
-    "whatsapp": "",
     "lat": 34.8863017,
     "lon": 35.8834287,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "الصيدلية العمالية",
@@ -8982,34 +6618,10 @@
     "address": "منطقة مدينة طرطوس",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "الصيدلية العمالية",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "VVPJ+XV4, Unnamed Road",
-    "phone": "",
-    "whatsapp": "",
     "lat": 34.887322,
     "lon": 35.8820836,
     "isDuty": false,
-    "shift": ""
-  },
-  {
-    "name": "الصيدلية المركزية",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "مدينة طرطوس",
-    "phone": "",
-    "whatsapp": "",
-    "lat": 34.8778071,
-    "lon": 35.8940513,
-    "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "المركز الطبي لمعالجة الحيوانات الاليفة",
@@ -9036,54 +6648,6 @@
     "shift": ""
   },
   {
-    "name": "بدون اسم",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "مدينة طرطوس",
-    "phone": "",
-    "whatsapp": "",
-    "lat": 34.947491,
-    "lon": 36.0073563,
-    "isDuty": false,
-    "shift": ""
-  },
-  {
-    "name": "بدون اسم",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "مدينة طرطوس",
-    "phone": "",
-    "whatsapp": "",
-    "lat": 34.8954717,
-    "lon": 35.8814193,
-    "isDuty": false,
-    "shift": ""
-  },
-  {
-    "name": "بدون اسم",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "مدينة طرطوس",
-    "phone": "",
-    "whatsapp": "",
-    "lat": 34.7116161,
-    "lon": 35.9461058,
-    "isDuty": false,
-    "shift": ""
-  },
-  {
-    "name": "بيان غزيل",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "PX22+CJQ",
-    "phone": "",
-    "whatsapp": "",
-    "lat": 34.7010849,
-    "lon": 35.9516075,
-    "isDuty": false,
-    "shift": ""
-  },
-  {
     "name": "تدمري فارما",
     "pharmacist": "",
     "region": "مدينة طرطوس",
@@ -9094,18 +6658,6 @@
     "lon": 35.8846877,
     "isDuty": false,
     "shift": "day"
-  },
-  {
-    "name": "حياة فارما",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "VVWP+H5G",
-    "phone": "",
-    "whatsapp": "",
-    "lat": 34.8964104,
-    "lon": 35.8854534,
-    "isDuty": false,
-    "shift": ""
   },
   {
     "name": "رامي يوسف",
@@ -9162,22 +6714,10 @@
     "address": "محافظة طرطوس - مدينة طرطوس",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية آدم",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "شارع المينا - مقابل بنك البركة",
-    "phone": "",
-    "whatsapp": "",
     "lat": 34.8996875,
     "lon": 35.875546875,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية آياس",
@@ -9210,22 +6750,10 @@
     "address": "محافظة طرطوس - مدينة طرطوس",
     "phone": "0985072013",
     "whatsapp": "0985072013",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية أحلام معنا",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "مدينة طرطوس",
-    "phone": "0985072013",
-    "whatsapp": "963985072013",
     "lat": 34.8900711,
     "lon": 35.8876322,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية أحمد",
@@ -9270,22 +6798,10 @@
     "address": "محافظة طرطوس - مدينة طرطوس",
     "phone": "0944316704",
     "whatsapp": "0944316704",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية أريج يوسف",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "جنوب سيريتيل الجديدة 40 متر مقابل مدخل الغمقة",
-    "phone": "0944316704",
-    "whatsapp": "963944316704",
     "lat": 34.8909659,
     "lon": 35.8829547,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية أسماء",
@@ -9450,22 +6966,10 @@
     "address": "محافظة طرطوس - مدينة طرطوس",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية إلهام حسامو",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "مدينة طرطوس",
-    "phone": "",
-    "whatsapp": "",
     "lat": 34.8876724,
     "lon": 35.8822846,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية إلهام يوسف",
@@ -9498,22 +7002,10 @@
     "address": "محافظة طرطوس - مدينة طرطوس",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية ابتسام بطيخ",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "البنك العربي، شارع الثورة، طرطوس، سوريا،خلف",
-    "phone": "",
-    "whatsapp": "",
     "lat": 34.88475,
     "lon": 35.8846059,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية ابتسام عثمان",
@@ -9534,22 +7026,10 @@
     "address": "محافظة طرطوس - مدينة طرطوس",
     "phone": "043213733",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية ابتهاج علي",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "مدينة طرطوس",
-    "phone": "+963 43 213 733",
-    "whatsapp": "",
     "lat": 34.8990719,
     "lon": 35.88589899999999,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية ابناس",
@@ -9588,18 +7068,6 @@
     "shift": ""
   },
   {
-    "name": "صيدلية ارواد",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "طـريق مارالياس شمـال المــركز الثقافي",
-    "phone": "",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": ""
-  },
-  {
     "name": "صيدلية اسراء خليل",
     "pharmacist": "",
     "region": "مدينة طرطوس",
@@ -9627,23 +7095,11 @@
     "name": "صيدلية الأحلام",
     "pharmacist": "",
     "region": "مدينة طرطوس",
-    "address": "VV6X+HGX",
+    "address": "وادي الشاطر - الشارع الرئيسي جانب محل خضار احمد",
     "phone": "",
     "whatsapp": "",
     "lat": 34.8613786,
     "lon": 35.8985074,
-    "isDuty": false,
-    "shift": ""
-  },
-  {
-    "name": "صيدلية الأحلام",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "وادي الشاطر - الشارع الرئيسي جانب محل خضار احمد",
-    "phone": "",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
     "isDuty": false,
     "shift": ""
   },
@@ -9732,18 +7188,6 @@
     "shift": ""
   },
   {
-    "name": "صيدلية الامل Alamal pharmacy",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "VW44+PXR الرادار",
-    "phone": "0998569728",
-    "whatsapp": "963998569728",
-    "lat": 34.8568662,
-    "lon": 35.9073912,
-    "isDuty": false,
-    "shift": ""
-  },
-  {
     "name": "صيدلية الانشاءات",
     "pharmacist": "",
     "region": "مدينة طرطوس",
@@ -9774,8 +7218,8 @@
     "address": "مدينة طرطوس",
     "phone": "0934412979",
     "whatsapp": "963934412979",
-    "lat": 34.7128711,
-    "lon": 35.9459835,
+    "lat": 34.8928114,
+    "lon": 35.899261,
     "isDuty": false,
     "shift": ""
   },
@@ -9840,18 +7284,6 @@
     "shift": "day"
   },
   {
-    "name": "صيدلية التوفيق",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "مار الياس مقابل جامع المنيرة",
-    "phone": "",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": ""
-  },
-  {
     "name": "صيدلية الثريا",
     "pharmacist": "",
     "region": "مدينة طرطوس",
@@ -9860,18 +7292,6 @@
     "whatsapp": "",
     "lat": 34.8980501,
     "lon": 35.8800858,
-    "isDuty": false,
-    "shift": ""
-  },
-  {
-    "name": "صيدلية الثورة",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "Al-Thawra Ave",
-    "phone": "",
-    "whatsapp": "",
-    "lat": 34.8882688,
-    "lon": 35.8822946,
     "isDuty": false,
     "shift": ""
   },
@@ -9924,18 +7344,6 @@
     "shift": ""
   },
   {
-    "name": "صيدلية الحسن",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "فرع المرور مقابل الباب الرئيسي لفرع الامن الجنائي",
-    "phone": "",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": ""
-  },
-  {
     "name": "صيدلية الحسن الزراعية",
     "pharmacist": "",
     "region": "مدينة طرطوس",
@@ -9960,22 +7368,10 @@
     "shift": "day"
   },
   {
-    "name": "صيدلية الحكمة",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "طريق عام الشيخ سعد نهاية المنصف جانب عيادة الدكتورة ميساء سلامة",
-    "phone": "",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": ""
-  },
-  {
     "name": "صيدلية الحكمة - شاديا معماري",
     "pharmacist": "",
     "region": "مدينة طرطوس",
-    "address": "شارع هنانو",
+    "address": "طريق عام الشيخ سعد نهاية المنصف جانب عيادة الدكتورة ميساء سلامة",
     "phone": "",
     "whatsapp": "",
     "lat": 34.8871125,
@@ -10008,40 +7404,16 @@
     "shift": ""
   },
   {
-    "name": "صيدلية الحكيم",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "شمال حديقة الطلائع اخر بناء باتجاه البحر",
-    "phone": "",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": ""
-  },
-  {
     "name": "صيدلية الحمرات",
     "pharmacist": "",
     "region": "مدينة طرطوس",
     "address": "محافظة طرطوس - مدينة طرطوس",
     "phone": "043322295",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية الحمرات",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "مدينة طرطوس",
-    "phone": "+963 43 322 295",
-    "whatsapp": "",
     "lat": 34.8880493,
     "lon": 35.8839837,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية الحناوي",
@@ -10068,42 +7440,6 @@
     "shift": ""
   },
   {
-    "name": "صيدلية الخالد",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "VVXX+F7C الفقاسة مشروع البلدية بعد دوار الفندارة",
-    "phone": "",
-    "whatsapp": "",
-    "lat": 34.8987017,
-    "lon": 35.8981553,
-    "isDuty": false,
-    "shift": ""
-  },
-  {
-    "name": "صيدلية الخالد",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "مدينة طرطوس",
-    "phone": "",
-    "whatsapp": "",
-    "lat": 34.8957773,
-    "lon": 35.8819655,
-    "isDuty": false,
-    "shift": ""
-  },
-  {
-    "name": "صيدلية الخالد",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "شرق دوار الفندارة اول مشروع البلدية جانب مركز المهندس حسن سلوم  لفحص السيارات",
-    "phone": "",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": ""
-  },
-  {
     "name": "صيدلية الخضر",
     "pharmacist": "",
     "region": "مدينة طرطوس",
@@ -10122,22 +7458,10 @@
     "address": "محافظة طرطوس - مدينة طرطوس",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية الخطيب",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "وادي الميس",
-    "phone": "",
-    "whatsapp": "",
     "lat": 34.8959276,
     "lon": 35.8866517,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية الخلود",
@@ -10182,22 +7506,10 @@
     "address": "محافظة طرطوس - مدينة طرطوس",
     "phone": "0933862793",
     "whatsapp": "0933862793",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية الدكتور علي حسن",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "6 تشرين، طرطوس،",
-    "phone": "0933862793",
-    "whatsapp": "963933862793",
     "lat": 34.8814751,
     "lon": 35.8919585,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية الدليل",
@@ -10218,22 +7530,10 @@
     "address": "محافظة طرطوس - مدينة طرطوس",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية الدواء و الجمال",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "VVWW+W9J",
-    "phone": "",
-    "whatsapp": "",
     "lat": 34.89721,
     "lon": 35.8958017,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية الدواء والجمال",
@@ -10266,22 +7566,10 @@
     "address": "محافظة طرطوس - مدينة طرطوس",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية الرازي",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "مدينة طرطوس",
-    "phone": "",
-    "whatsapp": "",
     "lat": 34.8797782,
     "lon": 35.8844737,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية الربيع",
@@ -10302,22 +7590,10 @@
     "address": "محافظة طرطوس - مدينة طرطوس",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية الرفاه",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "VVWG+9QG صيدلية الرفاه",
-    "phone": "",
-    "whatsapp": "",
     "lat": 34.8960053,
     "lon": 35.8769595,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية الرمل",
@@ -10330,30 +7606,6 @@
     "lon": null,
     "isDuty": false,
     "shift": ""
-  },
-  {
-    "name": "صيدلية الرمل",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "الشارع العريض مقابل مغسلة الغدير شمال تسجيلات الملك 100متر",
-    "phone": "",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": ""
-  },
-  {
-    "name": "صيدلية الزراعية",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "محافظة طرطوس - مدينة طرطوس",
-    "phone": "",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
   },
   {
     "name": "صيدلية الزهراء",
@@ -10386,22 +7638,10 @@
     "address": "محافظة طرطوس - مدينة طرطوس",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية السقا",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "مقابل فندق الشاطئ الأزرق جانب حلويات هيثم عرنوق",
-    "phone": "",
-    "whatsapp": "",
     "lat": 34.8894764,
     "lon": 35.8780349,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية السكن",
@@ -10436,18 +7676,6 @@
     "whatsapp": "",
     "lat": 34.8807829,
     "lon": 35.8839605,
-    "isDuty": false,
-    "shift": ""
-  },
-  {
-    "name": "صيدلية السماح",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "الشارع العريض مقابل مدرسة فاطمة العلي",
-    "phone": "",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
     "isDuty": false,
     "shift": ""
   },
@@ -10506,22 +7734,10 @@
     "address": "محافظة طرطوس - مدينة طرطوس",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية الشيخ",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "مدينة طرطوس",
-    "phone": "",
-    "whatsapp": "",
     "lat": 34.877476,
     "lon": 35.8879,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية الشيخ سعد",
@@ -10614,22 +7830,10 @@
     "address": "محافظة طرطوس - مدينة طرطوس",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية العريض",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "VVJM+V38, شارع العريض",
-    "phone": "",
-    "whatsapp": "",
     "lat": 34.8821449,
     "lon": 35.882729,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية العزيزة",
@@ -10647,37 +7851,13 @@
     "name": "صيدلية العمار",
     "pharmacist": "",
     "region": "مدينة طرطوس",
-    "address": "VW73+HVC",
+    "address": "راس الشغري - خط السرفيس جانب مغسلة الوسيم مقابل سوبر ماركت الحبيب",
     "phone": "",
     "whatsapp": "",
     "lat": 34.8638369,
     "lon": 35.9046385,
     "isDuty": false,
     "shift": ""
-  },
-  {
-    "name": "صيدلية العمار",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "راس الشغري - خط السرفيس جانب مغسلة الوسيم مقابل سوبر ماركت الحبيب",
-    "phone": "",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": ""
-  },
-  {
-    "name": "صيدلية العمالية",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "محافظة طرطوس - مدينة طرطوس",
-    "phone": "",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
   },
   {
     "name": "صيدلية العنازة",
@@ -10722,52 +7902,16 @@
     "address": "حي الغدير - الشارع العام",
     "phone": "0432314422",
     "whatsapp": "963944314422",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "night"
-  },
-  {
-    "name": "صيدلية الغدير",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "حي الغدير جنوب مول الحمرات الشارع الرئيسي",
-    "phone": "",
-    "whatsapp": "",
     "lat": 34.8833232,
     "lon": 35.8894213,
     "isDuty": false,
-    "shift": ""
-  },
-  {
-    "name": "صيدلية الغدير",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "مدينة طرطوس",
-    "phone": "",
-    "whatsapp": "",
-    "lat": 34.9075958,
-    "lon": 35.9169197,
-    "isDuty": false,
-    "shift": ""
+    "shift": "night"
   },
   {
     "name": "صيدلية الفؤاد",
     "pharmacist": "",
     "region": "مدينة طرطوس",
     "address": "اخر الشارع العريض غرب دوار الغمقة وسوبر ماركت عز الدين",
-    "phone": "",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": ""
-  },
-  {
-    "name": "صيدلية الفؤاد",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "راس الشغري - مدخل حي راس الشغري بعد الحاجز القديم ب 50 متر",
     "phone": "",
     "whatsapp": "",
     "lat": 34.8687125,
@@ -10808,18 +7952,6 @@
     "whatsapp": "",
     "lat": 34.8367705,
     "lon": 36.0269131,
-    "isDuty": false,
-    "shift": ""
-  },
-  {
-    "name": "صيدلية الفردوس",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "مدينة طرطوس",
-    "phone": "",
-    "whatsapp": "",
-    "lat": 34.85333749999999,
-    "lon": 35.9078281,
     "isDuty": false,
     "shift": ""
   },
@@ -10884,18 +8016,6 @@
     "shift": "day"
   },
   {
-    "name": "صيدلية المحبة",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "Al-Thawra Ave",
-    "phone": "",
-    "whatsapp": "",
-    "lat": 34.8857153,
-    "lon": 35.8840815,
-    "isDuty": false,
-    "shift": ""
-  },
-  {
     "name": "صيدلية المرح",
     "pharmacist": "",
     "region": "مدينة طرطوس",
@@ -10923,23 +8043,11 @@
     "name": "صيدلية المصطفى",
     "pharmacist": "",
     "region": "مدينة طرطوس",
-    "address": "VVXH+VJ6",
+    "address": "الدوير الدخلة جنوب شرق قصر محي الدين طعمة الدخلة مقابل التنور",
     "phone": "0932765546",
     "whatsapp": "963932765546",
     "lat": 34.8996718,
     "lon": 35.8790238,
-    "isDuty": false,
-    "shift": ""
-  },
-  {
-    "name": "صيدلية المصطفى",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "الدوير الدخلة جنوب شرق قصر محي الدين طعمة الدخلة مقابل التنور",
-    "phone": "",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
     "isDuty": false,
     "shift": ""
   },
@@ -10954,18 +8062,6 @@
     "lon": 35.8875313,
     "isDuty": false,
     "shift": "day"
-  },
-  {
-    "name": "صيدلية المقداد",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "غرب دوار الغمقة الغربية باتجاه الشارع العريض",
-    "phone": "",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": ""
   },
   {
     "name": "صيدلية المنارة",
@@ -11007,23 +8103,11 @@
     "name": "صيدلية المنى",
     "pharmacist": "",
     "region": "مدينة طرطوس",
-    "address": "PW3X+4WG",
+    "address": "الدوير حارة الدرجة مقابل صالة وسيم",
     "phone": "",
     "whatsapp": "",
     "lat": 34.7027953,
     "lon": 35.9499099,
-    "isDuty": false,
-    "shift": ""
-  },
-  {
-    "name": "صيدلية المنى",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "الدوير حارة الدرجة مقابل صالة وسيم",
-    "phone": "",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
     "isDuty": false,
     "shift": ""
   },
@@ -11136,18 +8220,6 @@
     "shift": ""
   },
   {
-    "name": "صيدلية الوكالات",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "مدينة طرطوس",
-    "phone": "",
-    "whatsapp": "",
-    "lat": 34.8852125,
-    "lon": 35.881265625,
-    "isDuty": false,
-    "shift": ""
-  },
-  {
     "name": "صيدلية الياسمين",
     "pharmacist": "",
     "region": "مدينة طرطوس",
@@ -11178,22 +8250,10 @@
     "address": "محافظة طرطوس - مدينة طرطوس",
     "phone": "043319589",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية امالي",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "مدينة طرطوس",
-    "phone": "",
-    "whatsapp": "",
     "lat": 34.8965261,
     "lon": 35.8762119,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية امجاد حسن",
@@ -11316,52 +8376,16 @@
     "shift": ""
   },
   {
-    "name": "صيدلية ايمان مفيد سليمان",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "حي الملعب البلدي خلف جامع المنيرة",
-    "phone": "",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": ""
-  },
-  {
     "name": "صيدلية باسل حسن",
     "pharmacist": "",
     "region": "مدينة طرطوس",
     "address": "محافظة طرطوس - مدينة طرطوس",
     "phone": "043297919",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية باسل حسن",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "غرب الكراجات شرق نقليات الامل",
-    "phone": "",
-    "whatsapp": "",
     "lat": 34.8890125,
     "lon": 35.887953125,
     "isDuty": false,
-    "shift": ""
-  },
-  {
-    "name": "صيدلية باسل علي",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "الكورنيش البحري نهاية نهر الغمقة",
-    "phone": "",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية بتول",
@@ -11418,22 +8442,10 @@
     "address": "محافظة طرطوس - مدينة طرطوس",
     "phone": "043216529",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية بشار نجم",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "وادي الشاطر - حارة الجامع جانب مغسلة الضابط مقابل فروج الغدير",
-    "phone": "",
-    "whatsapp": "",
     "lat": 34.8977125,
     "lon": 35.878828125,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية بشرى حسن هولا",
@@ -11490,20 +8502,8 @@
     "address": "عرب الشاطئ",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": ""
-  },
-  {
-    "name": "صيدلية بيت الدواء",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "VVXQ+XWQ",
-    "phone": "0992367174",
-    "whatsapp": "963992367174",
-    "lat": 34.8999513,
-    "lon": 35.8898704,
+    "lat": 34.7010849,
+    "lon": 35.9516075,
     "isDuty": false,
     "shift": ""
   },
@@ -11512,10 +8512,10 @@
     "pharmacist": "",
     "region": "مدينة طرطوس",
     "address": "شمال التأمينات الاجتماعية شمال مدرسة حطين",
-    "phone": "",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
+    "phone": "0992367174",
+    "whatsapp": "963992367174",
+    "lat": 34.8999513,
+    "lon": 35.8898704,
     "isDuty": false,
     "shift": ""
   },
@@ -11526,22 +8526,10 @@
     "address": "محافظة طرطوس - مدينة طرطوس",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية بيسان",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "Al-Thawra Ave",
-    "phone": "",
-    "whatsapp": "",
     "lat": 34.8858065,
     "lon": 35.8837111,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية تالا",
@@ -11574,22 +8562,10 @@
     "address": "محافظة طرطوس - مدينة طرطوس",
     "phone": "043326322",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية تغريد معلا",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "مدينة طرطوس",
-    "phone": "",
-    "whatsapp": "",
     "lat": 34.8851428,
     "lon": 35.8901606,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية تهامة",
@@ -11634,22 +8610,10 @@
     "address": "محافظة طرطوس - مدينة طرطوس",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية جمال",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "مدينة طرطوس",
-    "phone": "",
-    "whatsapp": "",
     "lat": 34.8780587,
     "lon": 35.8861329,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية جميل يوسف",
@@ -11736,40 +8700,16 @@
     "shift": "day"
   },
   {
-    "name": "صيدلية جوانا بغدادي",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "حي القصور شرق مؤسسة الكهرباء مقابل ستي ستور",
-    "phone": "",
-    "whatsapp": "",
-    "lat": 34.8932375,
-    "lon": 35.886671875,
-    "isDuty": false,
-    "shift": ""
-  },
-  {
     "name": "صيدلية جولي",
     "pharmacist": "",
     "region": "مدينة طرطوس",
     "address": "محافظة طرطوس - مدينة طرطوس",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية جولي",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "بيت جحي - شرق معصرة الزيتون ب 50 متر",
-    "phone": "",
-    "whatsapp": "",
     "lat": 34.8784724,
     "lon": 35.8839137,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية جولين",
@@ -11796,52 +8736,16 @@
     "shift": ""
   },
   {
-    "name": "صيدلية جوي",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "محافظة طرطوس - مدينة طرطوس",
-    "phone": "0997518299",
-    "whatsapp": "0997518299",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية جوي",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "مدينة طرطوس",
-    "phone": "0997518299",
-    "whatsapp": "963997518299",
-    "lat": 34.8956145,
-    "lon": 35.8761438,
-    "isDuty": false,
-    "shift": ""
-  },
-  {
     "name": "صيدلية حجار",
     "pharmacist": "",
     "region": "مدينة طرطوس",
     "address": "محافظة طرطوس - مدينة طرطوس",
-    "phone": "",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية حجار",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "أمام تكسي ناصر",
     "phone": "",
     "whatsapp": "",
     "lat": 34.8959276,
     "lon": 35.8866517,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية حسام",
@@ -11850,22 +8754,10 @@
     "address": "محافظة طرطوس - مدينة طرطوس",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية حسام",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "Al-Thawra Ave",
-    "phone": "",
-    "whatsapp": "",
     "lat": 34.8802247,
     "lon": 35.887007,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية حسام الشيخ",
@@ -11886,22 +8778,10 @@
     "address": "محافظة طرطوس - مدينة طرطوس",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية حسان شتيان",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "مدينة طرطوس",
-    "phone": "",
-    "whatsapp": "",
     "lat": 34.893202,
     "lon": 35.8917697,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية حسان يوسف",
@@ -11958,22 +8838,10 @@
     "address": "محافظة طرطوس - مدينة طرطوس",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية حلا ناصيف",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "VVGP+357",
-    "phone": "",
-    "whatsapp": "",
     "lat": 34.8751335,
     "lon": 35.8853923,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية حليمة أحمد",
@@ -11988,40 +8856,16 @@
     "shift": ""
   },
   {
-    "name": "صيدلية حياة",
+    "name": "صيدلية حياة - Hayat Pharamcy",
     "pharmacist": "",
     "region": "مدينة طرطوس",
     "address": "شارع المينا",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية حياة",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "Almeena Street",
-    "phone": "",
-    "whatsapp": "",
     "lat": 34.8981875,
     "lon": 35.875734375,
     "isDuty": false,
-    "shift": ""
-  },
-  {
-    "name": "صيدلية حياة - Hayat Pharamcy",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "VVXG+77H, Almeena Street",
-    "phone": "",
-    "whatsapp": "",
-    "lat": 34.8981785,
-    "lon": 35.8757418,
-    "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية حياة فارما",
@@ -12030,8 +8874,8 @@
     "address": "خلف وغرب المصرف العقاري",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
+    "lat": 34.8964104,
+    "lon": 35.8854534,
     "isDuty": false,
     "shift": ""
   },
@@ -12066,22 +8910,10 @@
     "address": "محافظة طرطوس - مدينة طرطوس",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية خديجة أبو دياب",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "مدينة طرطوس",
-    "phone": "",
-    "whatsapp": "",
     "lat": 34.8926625,
     "lon": 35.895234375,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية خلود",
@@ -12150,40 +8982,16 @@
     "address": "محافظة طرطوس - مدينة طرطوس",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية دانا",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "مدينة طرطوس",
-    "phone": "",
-    "whatsapp": "",
     "lat": 34.8945125,
     "lon": 35.886671875,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية دانية",
     "pharmacist": "",
     "region": "مدينة طرطوس",
     "address": "المساكن القديمة للمهندسين- شرق دوار المرفأ",
-    "phone": "",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": ""
-  },
-  {
-    "name": "صيدلية دانيه",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "WV2J+QWC, Al-Thawra Ave",
     "phone": "",
     "whatsapp": "",
     "lat": 34.9019674,
@@ -12258,22 +9066,10 @@
     "address": "محافظة طرطوس - مدينة طرطوس",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية ديما اسكندر",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "حلويات الضيافة، طرطوس، سوريا شارع الثورة شرق",
-    "phone": "",
-    "whatsapp": "",
     "lat": 34.8826833,
     "lon": 35.8866073,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية ديما حمدان",
@@ -12294,22 +9090,10 @@
     "address": "محافظة طرطوس - مدينة طرطوس",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية ديما زغيبي",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "مدينة طرطوس",
-    "phone": "",
-    "whatsapp": "",
     "lat": 34.8891875,
     "lon": 35.884359375,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية ديما علي حمدان",
@@ -12360,18 +9144,6 @@
     "shift": "day"
   },
   {
-    "name": "صيدلية ديوب فارما",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "البرانية غرب محطة فلسطين جنوب البنك الاسلامي",
-    "phone": "",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": ""
-  },
-  {
     "name": "صيدلية رؤى",
     "pharmacist": "",
     "region": "مدينة طرطوس",
@@ -12414,22 +9186,10 @@
     "address": "محافظة طرطوس - مدينة طرطوس",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية راما",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "مدينة طرطوس",
-    "phone": "",
-    "whatsapp": "",
     "lat": 34.889256,
     "lon": 35.8877241,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية راما احمد",
@@ -12444,52 +9204,16 @@
     "shift": ""
   },
   {
-    "name": "صيدلية راما دوز",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "محافظة طرطوس - مدينة طرطوس",
-    "phone": "0981645783",
-    "whatsapp": "0981645783",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية رامي حماد",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "محافظة طرطوس - مدينة طرطوس",
-    "phone": "",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية رامي حماد",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "شرق دوار الشرطة العسكرية",
-    "phone": "",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": ""
-  },
-  {
     "name": "صيدلية رامي حمّاد",
     "pharmacist": "",
     "region": "مدينة طرطوس",
-    "address": "VVPM+GQ4",
+    "address": "محافظة طرطوس - مدينة طرطوس",
     "phone": "",
     "whatsapp": "",
     "lat": 34.886273,
     "lon": 35.8844679,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية رامي حواش",
@@ -12510,22 +9234,10 @@
     "address": "محافظة طرطوس - مدينة طرطوس",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية رامي هواش",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "مدينة طرطوس",
-    "phone": "",
-    "whatsapp": "",
     "lat": 34.888465,
     "lon": 35.8873446,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية ربا خالد لفاح",
@@ -12558,22 +9270,10 @@
     "address": "محافظة طرطوس - مدينة طرطوس",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية ربا منصور",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "جتوب شرق المجمع التجاري, حي الغدير ، طرطوس،, طرطوس",
-    "phone": "",
-    "whatsapp": "",
     "lat": 34.8839375,
     "lon": 35.890296875,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية ربى هولا",
@@ -12600,52 +9300,16 @@
     "shift": ""
   },
   {
-    "name": "صيدلية رحاب علي محمد",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "شارع الوكالات شمال مدرسة ابو فراس الحمداني",
-    "phone": "",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": ""
-  },
-  {
     "name": "صيدلية رزان",
     "pharmacist": "",
     "region": "مدينة طرطوس",
     "address": "محافظة طرطوس - مدينة طرطوس",
     "phone": "043323309",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية رزان",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "Al-Thawra Ave",
-    "phone": "",
-    "whatsapp": "",
     "lat": 34.8959625,
     "lon": 35.883859375,
     "isDuty": false,
-    "shift": ""
-  },
-  {
-    "name": "صيدلية رشا",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "مدينة طرطوس",
-    "phone": "",
-    "whatsapp": "",
-    "lat": 34.8768218,
-    "lon": 35.8897664,
-    "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية رشا",
@@ -12654,8 +9318,8 @@
     "address": "شرق دوار الفقاسة 50 م الشارع الرئيسي",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
+    "lat": 34.8768218,
+    "lon": 35.8897664,
     "isDuty": false,
     "shift": ""
   },
@@ -12774,22 +9438,10 @@
     "address": "محافظة طرطوس - مدينة طرطوس",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية رنا جافي",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "مدينة طرطوس",
-    "phone": "",
-    "whatsapp": "",
     "lat": 34.8932972,
     "lon": 35.8927711,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية رنا علي",
@@ -12822,22 +9474,10 @@
     "address": "محافظة طرطوس - مدينة طرطوس",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية رند",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "شارع الثورة جنوب فندق كيلوباترا ب 120 متر",
-    "phone": "",
-    "whatsapp": "",
     "lat": 34.8810259,
     "lon": 35.8864693,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية رنيم فارما",
@@ -12876,64 +9516,16 @@
     "shift": "day"
   },
   {
-    "name": "صيدلية رهام",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "الدوير آخر خط السرفيس أول دخلة على اليمين جانب سوبر ماركت أبو نعيم",
-    "phone": "",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": ""
-  },
-  {
-    "name": "صيدلية رهـف",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "R2QG+6C",
-    "phone": "0994428278",
-    "whatsapp": "963994428278",
-    "lat": 34.838153,
-    "lon": 36.0253913,
-    "isDuty": false,
-    "shift": ""
-  },
-  {
     "name": "صيدلية رهف",
     "pharmacist": "",
     "region": "مدينة طرطوس",
     "address": "محافظة طرطوس - مدينة طرطوس",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية رهف",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "VVPM+3JG, Al-Thawra Ave",
-    "phone": "",
-    "whatsapp": "",
     "lat": 34.8851964,
     "lon": 35.8840917,
     "isDuty": false,
-    "shift": ""
-  },
-  {
-    "name": "صيدلية رهف",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "المشروع السادس مقابل سوق الباعة",
-    "phone": "0994428278",
-    "whatsapp": "963994428278",
-    "lat": 34.8380625,
-    "lon": 36.0260625,
-    "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية رهف سلوم",
@@ -12968,18 +9560,6 @@
     "whatsapp": "",
     "lat": 34.7373779,
     "lon": 36.0038374,
-    "isDuty": false,
-    "shift": ""
-  },
-  {
-    "name": "صيدلية روان",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "Q248+54G",
-    "phone": "",
-    "whatsapp": "",
-    "lat": 34.7554489,
-    "lon": 36.015322,
     "isDuty": false,
     "shift": ""
   },
@@ -13050,34 +9630,10 @@
     "address": "محافظة طرطوس - مدينة طرطوس",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية روفيلا يوسف سلمان",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "مدينة طرطوس",
-    "phone": "",
-    "whatsapp": "",
     "lat": 34.87814,
     "lon": 35.892562,
     "isDuty": false,
-    "shift": ""
-  },
-  {
-    "name": "صيدلية رولا",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "مدينة طرطوس",
-    "phone": "",
-    "whatsapp": "",
-    "lat": 34.9044436,
-    "lon": 35.9274291,
-    "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية رولا",
@@ -13086,20 +9642,8 @@
     "address": "غرب جامع المنيرة مقابل سوبرماركت سركس",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": ""
-  },
-  {
-    "name": "صيدلية رولا فهد",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "مدينة طرطوس",
-    "phone": "+963 43 327 818",
-    "whatsapp": "",
-    "lat": 34.8851647,
-    "lon": 35.8816072,
+    "lat": 34.9044436,
+    "lon": 35.9274291,
     "isDuty": false,
     "shift": ""
   },
@@ -13155,23 +9699,11 @@
     "name": "صيدلية ريم",
     "pharmacist": "",
     "region": "مدينة طرطوس",
-    "address": "VWJ2+87V",
+    "address": "طريق عام الشيخ سعد طلعة الفرن حي الصهريج الغربي تقاطع جديتي",
     "phone": "",
     "whatsapp": "",
     "lat": 34.8806231,
     "lon": 35.9007793,
-    "isDuty": false,
-    "shift": ""
-  },
-  {
-    "name": "صيدلية ريم",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "طريق عام الشيخ سعد طلعة الفرن حي الصهريج الغربي تقاطع جديتي",
-    "phone": "",
-    "whatsapp": "",
-    "lat": 34.8971625,
-    "lon": 35.895078125,
     "isDuty": false,
     "shift": ""
   },
@@ -13218,22 +9750,10 @@
     "address": "محافظة طرطوس - مدينة طرطوس",
     "phone": "043371411",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية ريم عبود",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "مدينة طرطوس",
-    "phone": "+963 43 371 411",
-    "whatsapp": "",
     "lat": 34.8786851,
     "lon": 35.8858456,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية ريم كشاوي",
@@ -13244,18 +9764,6 @@
     "whatsapp": "963933814493",
     "lat": 34.7016869,
     "lon": 35.9506297,
-    "isDuty": false,
-    "shift": ""
-  },
-  {
-    "name": "صيدلية ريم كشاوي",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "عرب الشاطئ",
-    "phone": "",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
     "isDuty": false,
     "shift": ""
   },
@@ -13344,30 +9852,6 @@
     "shift": "day"
   },
   {
-    "name": "صيدلية زينة",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "الدوير اوتوستراد الدوير مقابل مدرسة الأندلس",
-    "phone": "",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": ""
-  },
-  {
-    "name": "صيدلية زينة",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "جديتي - جانب سوبرماركت الغيدق ومحل فحم الكامل",
-    "phone": "",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": ""
-  },
-  {
     "name": "صيدلية زينة تيشوري",
     "pharmacist": "",
     "region": "مدينة طرطوس",
@@ -13434,46 +9918,10 @@
     "address": "محافظة طرطوس - مدينة طرطوس",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية سامي أحمد",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "Al-Thawra Ave",
-    "phone": "",
-    "whatsapp": "",
     "lat": 34.8838875,
     "lon": 35.884828125,
     "isDuty": false,
-    "shift": ""
-  },
-  {
-    "name": "صيدلية ساميا عبود",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "VVHR+3J5 الغمقة الشرقية",
-    "phone": "",
-    "whatsapp": "",
-    "lat": 34.8776385,
-    "lon": 35.8915991,
-    "isDuty": false,
-    "shift": ""
-  },
-  {
-    "name": "صيدلية ساميا عبود",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "شرق دوار الغمقة اول مفرق على اليمين",
-    "phone": "",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية ساندرا",
@@ -13482,22 +9930,10 @@
     "address": "محافظة طرطوس - مدينة طرطوس",
     "phone": "043319115",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية ساندرا",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "مدينة طرطوس",
-    "phone": "",
-    "whatsapp": "",
     "lat": 34.8927375,
     "lon": 35.878890625,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية سراء خضور",
@@ -13650,22 +10086,10 @@
     "address": "محافظة طرطوس - مدينة طرطوس",
     "phone": "0936711879",
     "whatsapp": "0936711879",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية سناء ديوب",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "مار الياس الطريق العام شرق المحكمة",
-    "phone": "0936711879",
-    "whatsapp": "963936711879",
     "lat": 34.8968063,
     "lon": 35.890722,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية سهام",
@@ -13734,34 +10158,10 @@
     "address": "محافظة طرطوس - مدينة طرطوس",
     "phone": "0933897871",
     "whatsapp": "0933897871",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية سونا",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "الانشاءات خلف مول المير",
-    "phone": "0933897871",
-    "whatsapp": "963933897871",
     "lat": 34.8997654,
     "lon": 35.8930146,
     "isDuty": false,
-    "shift": ""
-  },
-  {
-    "name": "صيدلية سي فارما",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "جانب زنبركجي, طرطوس المشبكة, شارع الدهب",
-    "phone": "",
-    "whatsapp": "",
-    "lat": 34.8859481,
-    "lon": 35.8918313,
-    "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية سيرين تلة",
@@ -13770,22 +10170,10 @@
     "address": "محافظة طرطوس - مدينة طرطوس",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية سيرين تلة",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "مدينة طرطوس",
-    "phone": "",
-    "whatsapp": "",
     "lat": 34.8900469,
     "lon": 35.8886557,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية شذا",
@@ -13800,7 +10188,7 @@
     "shift": ""
   },
   {
-    "name": "صيدلية شهلا",
+    "name": "صيدلية شهلا Shahla Pharmacy",
     "pharmacist": "",
     "region": "مدينة طرطوس",
     "address": "مدينة طرطوس",
@@ -13808,18 +10196,6 @@
     "whatsapp": "",
     "lat": 34.8943375,
     "lon": 35.899015625,
-    "isDuty": false,
-    "shift": ""
-  },
-  {
-    "name": "صيدلية شهلا Shahla Pharmacy",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "VVVX+PJJ",
-    "phone": "043-228232",
-    "whatsapp": "",
-    "lat": 34.8943359,
-    "lon": 35.8990053,
     "isDuty": false,
     "shift": ""
   },
@@ -13854,34 +10230,10 @@
     "address": "محافظة طرطوس - مدينة طرطوس",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "both"
-  },
-  {
-    "name": "صيدلية صبا",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "VVJP+QRM, Al-Thawra Ave",
-    "phone": "",
-    "whatsapp": "",
     "lat": 34.8820292,
     "lon": 35.8870701,
     "isDuty": false,
-    "shift": ""
-  },
-  {
-    "name": "صيدلية صبا",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "طريق عام الشيخ سعد غرب ملحمة حيدرة ب 100 متر",
-    "phone": "",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": ""
+    "shift": "both"
   },
   {
     "name": "صيدلية صبا وقاف",
@@ -13926,22 +10278,10 @@
     "address": "طرطوس",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية عامر حيدر",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "مدينة طرطوس",
-    "phone": "",
-    "whatsapp": "",
     "lat": 34.8961361,
     "lon": 35.8786117,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية عبد القادر ترجمان",
@@ -13986,22 +10326,10 @@
     "address": "محافظة طرطوس - مدينة طرطوس",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية عبير الخير",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "2، طرطوس،",
-    "phone": "",
-    "whatsapp": "",
     "lat": 34.8776715,
     "lon": 35.8885843,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية عبير دغمة",
@@ -14112,18 +10440,6 @@
     "shift": "day"
   },
   {
-    "name": "صيدلية عفراء",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "الخراب جانب غرفة التجارة خلف كافيه تفاحتين مقابل مطعم النابلسي",
-    "phone": "",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": ""
-  },
-  {
     "name": "صيدلية عفراء فارما",
     "pharmacist": "",
     "region": "مدينة طرطوس",
@@ -14144,18 +10460,6 @@
     "whatsapp": "",
     "lat": 34.8959276,
     "lon": 35.8866517,
-    "isDuty": false,
-    "shift": ""
-  },
-  {
-    "name": "صيدلية علا حيدر احمد",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "R246+VV5",
-    "phone": "",
-    "whatsapp": "",
-    "lat": 34.8071486,
-    "lon": 36.0122274,
     "isDuty": false,
     "shift": ""
   },
@@ -14190,34 +10494,10 @@
     "address": "محافظة طرطوس - مدينة طرطوس",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية علا نزيه صالح",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "VVWP+9MC",
-    "phone": "",
-    "whatsapp": "",
     "lat": 34.8959276,
     "lon": 35.8866517,
     "isDuty": false,
-    "shift": ""
-  },
-  {
-    "name": "صيدلية علا نزيه صالح",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "شرق حديقة الطلائع - غرب فلافل الكنج اول دخلة",
-    "phone": "",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية علي",
@@ -14262,22 +10542,10 @@
     "address": "محافظة طرطوس - مدينة طرطوس",
     "phone": "0940664446",
     "whatsapp": "0940664446",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية علي حسين حسن",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "مدينة طرطوس",
-    "phone": "0940664446",
-    "whatsapp": "963940664446",
     "lat": 34.8986806,
     "lon": 35.895277,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية علي حيدر",
@@ -14334,22 +10602,10 @@
     "address": "محافظة طرطوس - مدينة طرطوس",
     "phone": "0932585158",
     "whatsapp": "0932585158",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية عمار درميني",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "VVMM+887, تلسنون",
-    "phone": "0932585158",
-    "whatsapp": "963932585158",
     "lat": 34.8833,
     "lon": 35.8833,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية عمران",
@@ -14358,22 +10614,10 @@
     "address": "محافظة طرطوس - مدينة طرطوس",
     "phone": "0932969352",
     "whatsapp": "0932969352",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية عمران",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "مدينة طرطوس",
-    "phone": "0932969352",
-    "whatsapp": "963932969352",
     "lat": 34.8916514,
     "lon": 35.8925045,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية عمريت",
@@ -14442,22 +10686,10 @@
     "address": "محافظة طرطوس - مدينة طرطوس",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية غادة أحمد",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "مدينة طرطوس",
-    "phone": "",
-    "whatsapp": "",
     "lat": 34.8771174,
     "lon": 35.8897625,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية غدير عيود",
@@ -14490,22 +10722,10 @@
     "address": "محافظة طرطوس - مدينة طرطوس",
     "phone": "043322676",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية غنوة",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "مدينة طرطوس",
-    "phone": "",
-    "whatsapp": "",
     "lat": 34.8900233,
     "lon": 35.8838579,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية غنوة شعبان",
@@ -14514,22 +10734,10 @@
     "address": "محافظة طرطوس - مدينة طرطوس",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية غنوة شعبان",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "شارع الثورة بجانب فندق كيلو باترا",
-    "phone": "",
-    "whatsapp": "",
     "lat": 34.8822285,
     "lon": 35.8858658,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية غنى",
@@ -14574,22 +10782,10 @@
     "address": "محافظة طرطوس - مدينة طرطوس",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية فارس",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "مدينة طرطوس",
-    "phone": "",
-    "whatsapp": "",
     "lat": 34.8936016,
     "lon": 35.8914757,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية فارماكير",
@@ -14622,22 +10818,10 @@
     "address": "محافظة طرطوس - مدينة طرطوس",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية فايزر",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "مدينة طرطوس",
-    "phone": "",
-    "whatsapp": "",
     "lat": 34.8883606,
     "lon": 35.8826425,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية فدوى رسلان",
@@ -14646,22 +10830,10 @@
     "address": "محافظة طرطوس - مدينة طرطوس",
     "phone": "043211790",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية فدوى رسلان",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "مدينة طرطوس",
-    "phone": "+963 43 211 790",
-    "whatsapp": "",
     "lat": 34.9006353,
     "lon": 35.8972464,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية فرح بشير",
@@ -14694,34 +10866,10 @@
     "address": "محافظة طرطوس - مدينة طرطوس",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية فرح عدلا",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "مدينة طرطوس",
-    "phone": "",
-    "whatsapp": "",
     "lat": 34.8959276,
     "lon": 35.8866517,
     "isDuty": false,
-    "shift": ""
-  },
-  {
-    "name": "صيدلية فرح علي",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "غرب السعدي شارع الطلائع قرب فلال الملك",
-    "phone": "",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية فرح قدور",
@@ -14730,22 +10878,10 @@
     "address": "محافظة طرطوس - مدينة طرطوس",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية فرح قدور",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "مدينة طرطوس",
-    "phone": "",
-    "whatsapp": "",
     "lat": 34.8846774,
     "lon": 35.8820199,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية فردوس حسن",
@@ -14766,22 +10902,10 @@
     "address": "محافظة طرطوس - مدينة طرطوس",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية فريد منصور",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "مدينة طرطوس",
-    "phone": "",
-    "whatsapp": "",
     "lat": 34.8899344,
     "lon": 35.8783622,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية فيتامين",
@@ -14886,34 +11010,10 @@
     "address": "محافظة طرطوس - مدينة طرطوس",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية كارلا",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "VVPQ+4GJ",
-    "phone": "",
-    "whatsapp": "",
     "lat": 34.8853407,
     "lon": 35.888763,
     "isDuty": false,
-    "shift": ""
-  },
-  {
-    "name": "صيدلية كارلا",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "بيت جحي - مقابل الفرن الآلي",
-    "phone": "",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية كارول بسام حنا",
@@ -14958,22 +11058,10 @@
     "address": "محافظة طرطوس - مدينة طرطوس",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية كنانة",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "مدينة طرطوس",
-    "phone": "",
-    "whatsapp": "",
     "lat": 34.8817307,
     "lon": 35.8908055,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية لانا قرفول",
@@ -14982,22 +11070,10 @@
     "address": "محافظة طرطوس - مدينة طرطوس",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية لانا قرفول",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "مدينة طرطوس",
-    "phone": "",
-    "whatsapp": "",
     "lat": 34.8809249,
     "lon": 35.8872987,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية لانا مهنا",
@@ -15018,22 +11094,10 @@
     "address": "محافظة طرطوس - مدينة طرطوس",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية لبانة",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "حي القصور مقابل نقابة المهندسين",
-    "phone": "",
-    "whatsapp": "",
     "lat": 34.8926137,
     "lon": 35.8863815,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية لبانه تفاحة",
@@ -15090,22 +11154,10 @@
     "address": "محافظة طرطوس - مدينة طرطوس",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية لمى",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "طريق عام الشيخ سعد بعد الثانوية جانب البذورية الملكية",
-    "phone": "",
-    "whatsapp": "",
     "lat": 34.8844781,
     "lon": 35.8972079,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية لميا",
@@ -15126,22 +11178,10 @@
     "address": "محافظة طرطوس - مدينة طرطوس",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية لميس علي",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "Al-Thawra Ave",
-    "phone": "",
-    "whatsapp": "",
     "lat": 34.8805989,
     "lon": 35.8849469,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية لوزان",
@@ -15174,22 +11214,10 @@
     "address": "محافظة طرطوس - مدينة طرطوس",
     "phone": "043327827",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية لونا عدبا",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "مدينة طرطوس",
-    "phone": "+963 43 327 827",
-    "whatsapp": "",
     "lat": 34.8887566,
     "lon": 35.8849899,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية ليال",
@@ -15228,18 +11256,6 @@
     "shift": ""
   },
   {
-    "name": "صيدلية ليلي",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "كنيسة السيدة، طرطوس غرب المتحف شمال",
-    "phone": "+963 43 322 104",
-    "whatsapp": "",
-    "lat": 34.8915787,
-    "lon": 35.8776345,
-    "isDuty": false,
-    "shift": ""
-  },
-  {
     "name": "صيدلية ليلي خليفة",
     "pharmacist": "",
     "region": "مدينة طرطوس",
@@ -15256,18 +11272,6 @@
     "pharmacist": "",
     "region": "مدينة طرطوس",
     "address": "مقابل حديقة الملجا جانب العقارية القديمة",
-    "phone": "",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": ""
-  },
-  {
-    "name": "صيدلية لين",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "الدوير شرق المنصف ب 50 متر مقابل فروج الجبل",
     "phone": "",
     "whatsapp": "",
     "lat": null,
@@ -15318,22 +11322,10 @@
     "address": "محافظة طرطوس - مدينة طرطوس",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية لينا فارما",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "مدينة طرطوس",
-    "phone": "",
-    "whatsapp": "",
     "lat": 34.8964559,
     "lon": 35.8837098,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية لينا نهاد علي",
@@ -15498,34 +11490,10 @@
     "address": "محافظة طرطوس - مدينة طرطوس",
     "phone": "0932622120",
     "whatsapp": "0932622120",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية محسن بلال",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "VVVQ+8PF",
-    "phone": "0932622120",
-    "whatsapp": "963932622120",
     "lat": 34.8934745,
     "lon": 35.8893416,
     "isDuty": false,
-    "shift": ""
-  },
-  {
-    "name": "صيدلية محسن بلال",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "الفاخورة مقابل مشفى جورية شمال السوق المقبي",
-    "phone": "",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية محمد",
@@ -15624,40 +11592,16 @@
     "shift": ""
   },
   {
-    "name": "صيدلية مرام",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "شمال سوق الباعة شارع ملحمة النبيل و فروج المحبة",
-    "phone": "",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": ""
-  },
-  {
     "name": "صيدلية مرام حسن",
     "pharmacist": "",
     "region": "مدينة طرطوس",
     "address": "محافظة طرطوس - مدينة طرطوس",
-    "phone": "",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية مرام حسن",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "مدينة طرطوس",
     "phone": "",
     "whatsapp": "",
     "lat": 34.8915781,
     "lon": 35.8805171,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية مرام شريف",
@@ -15666,34 +11610,10 @@
     "address": "محافظة طرطوس - مدينة طرطوس",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية مرام شريف",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "Al-Thawra Ave",
-    "phone": "",
-    "whatsapp": "",
     "lat": 34.8914625,
     "lon": 35.880546875,
     "isDuty": false,
-    "shift": ""
-  },
-  {
-    "name": "صيدلية مرح",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "VVVX+R36، Unnamed Road",
-    "phone": "",
-    "whatsapp": "",
-    "lat": 34.8945333,
-    "lon": 35.8976503,
-    "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية مرح",
@@ -15702,8 +11622,8 @@
     "address": "المشروع السادس شارع دبي مقابل دبي مارت",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
+    "lat": 34.8945333,
+    "lon": 35.8976503,
     "isDuty": false,
     "shift": ""
   },
@@ -15726,58 +11646,22 @@
     "address": "محافظة طرطوس - مدينة طرطوس",
     "phone": "0998257295",
     "whatsapp": "0998257295",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية مروة",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "الرادار - شمال معمل التمز - بيت ملحم غرب فادي للزجاج ب 100 متر",
-    "phone": "0998257295",
-    "whatsapp": "963998257295",
     "lat": 34.8876443,
     "lon": 35.8812137,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية مريم",
     "pharmacist": "",
     "region": "مدينة طرطوس",
     "address": "محافظة طرطوس - مدينة طرطوس",
-    "phone": "",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية مريم",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "الدوير مجمع الزمريني السكني مقابل زنوبيا للسيراميك",
     "phone": "",
     "whatsapp": "",
     "lat": 34.8918223,
     "lon": 35.8950735,
     "isDuty": false,
-    "shift": ""
-  },
-  {
-    "name": "صيدلية مريم",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "بيت جحي - غرب مقام الشيخ منصور مقابل منزل المختار",
-    "phone": "",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية مريم الهيفي",
@@ -15786,22 +11670,10 @@
     "address": "محافظة طرطوس - مدينة طرطوس",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية مريم الهيفي",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "مدينة طرطوس",
-    "phone": "",
-    "whatsapp": "",
     "lat": 34.8907714,
     "lon": 35.8801196,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية مريم جماله",
@@ -15846,58 +11718,22 @@
     "address": "محافظة طرطوس - مدينة طرطوس",
     "phone": "043213573",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية منار شاش",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "شارع ميسلون- غرب البرج الأخضر",
-    "phone": "",
-    "whatsapp": "",
     "lat": 34.8883875,
     "lon": 35.896109375,
     "isDuty": false,
-    "shift": ""
-  },
-  {
-    "name": "صيدلية منى",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "محافظة طرطوس - مدينة طرطوس",
-    "phone": "",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
     "shift": "day"
-  },
-  {
-    "name": "صيدلية منى",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "Mar elias",
-    "phone": "",
-    "whatsapp": "",
-    "lat": 34.8983125,
-    "lon": 35.886828125,
-    "isDuty": false,
-    "shift": ""
   },
   {
     "name": "صيدلية منى ( Mouna pharmacy)",
     "pharmacist": "",
     "region": "مدينة طرطوس",
-    "address": "VVXP+8PG Mar elias",
+    "address": "محافظة طرطوس - مدينة طرطوس",
     "phone": "",
     "whatsapp": "",
-    "lat": 34.8983031,
-    "lon": 35.8868341,
+    "lat": 34.8983125,
+    "lon": 35.886828125,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية منى الأحمد",
@@ -15942,22 +11778,10 @@
     "address": "محافظة طرطوس - مدينة طرطوس",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية منى علي منصور",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "VVHV+579 الغمقة",
-    "phone": "",
-    "whatsapp": "",
     "lat": 34.8777037,
     "lon": 35.8931011,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية مها ميكائيل",
@@ -16020,38 +11844,14 @@
     "shift": "day"
   },
   {
-    "name": "صيدلية مي الخطيب",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "الغمقة الغــربية شمـــال المخبز الفنى",
-    "phone": "",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": ""
-  },
-  {
-    "name": "صيدلية مي عدنان العمشة",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "VVWR+25F",
-    "phone": "",
-    "whatsapp": "",
-    "lat": 34.8950665,
-    "lon": 35.8904129,
-    "isDuty": false,
-    "shift": ""
-  },
-  {
     "name": "صيدلية مي عدنان العمشة",
     "pharmacist": "",
     "region": "مدينة طرطوس",
     "address": "غرب فرع المرور وشرق مدبرية النقل",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
+    "lat": 34.8950665,
+    "lon": 35.8904129,
     "isDuty": false,
     "shift": ""
   },
@@ -16083,7 +11883,7 @@
     "name": "صيدلية ميرا",
     "pharmacist": "",
     "region": "مدينة طرطوس",
-    "address": "WV2J+F52, Al-Thawra Ave",
+    "address": "البرانية جنوب البنك الدولي الإسلامي جانب سوبرماركت الماهر",
     "phone": "",
     "whatsapp": "",
     "lat": 34.9009291,
@@ -16092,50 +11892,14 @@
     "shift": ""
   },
   {
-    "name": "صيدلية ميرا",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "البرانية جنوب البنك الدولي الإسلامي جانب سوبرماركت الماهر",
-    "phone": "",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": ""
-  },
-  {
-    "name": "صيدلية ميس",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "VVXP+CHH",
-    "phone": "043-2231290",
-    "whatsapp": "",
-    "lat": 34.8985652,
-    "lon": 35.8864738,
-    "isDuty": false,
-    "shift": ""
-  },
-  {
     "name": "صيدلية ميس",
     "pharmacist": "",
     "region": "مدينة طرطوس",
     "address": "الدوير شرق المدرسة الإعدادية القديمة",
-    "phone": "",
+    "phone": "043-2231290",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": ""
-  },
-  {
-    "name": "صيدلية ميس",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "راس الشغري- جنوب مدرسة الابتدائي جانب مكتبة الأمير",
-    "phone": "",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
+    "lat": 34.8985652,
+    "lon": 35.8864738,
     "isDuty": false,
     "shift": ""
   },
@@ -16164,18 +11928,6 @@
     "shift": "day"
   },
   {
-    "name": "صيدلية ميس بدران",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "الضاحية الغربية قبل دوار مدخل طرطوس الجنوبي",
-    "phone": "",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": ""
-  },
-  {
     "name": "صيدلية ميس حبيب",
     "pharmacist": "",
     "region": "مدينة طرطوس",
@@ -16194,22 +11946,10 @@
     "address": "محافظة طرطوس - مدينة طرطوس",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية ميساء ريشة",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "مدينة طرطوس",
-    "phone": "",
-    "whatsapp": "",
     "lat": 34.8864512,
     "lon": 35.8829086,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية نافع حسن",
@@ -16278,58 +12018,22 @@
     "address": "محافظة طرطوس - مدينة طرطوس",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية نجوى عيسى",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "مدينة طرطوس",
-    "phone": "",
-    "whatsapp": "",
     "lat": 34.890279,
     "lon": 35.8802362,
     "isDuty": false,
-    "shift": ""
-  },
-  {
-    "name": "صيدلية نرمين يونس",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "محافظة طرطوس - مدينة طرطوس",
-    "phone": "0935401395",
-    "whatsapp": "0935401395",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
     "shift": "day"
-  },
-  {
-    "name": "صيدلية نرمين يونس",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "مدينة طرطوس",
-    "phone": "0935401395",
-    "whatsapp": "963935401395",
-    "lat": 34.8973875,
-    "lon": 35.891296875,
-    "isDuty": false,
-    "shift": ""
   },
   {
     "name": "صيدلية نرمين يونس Nermin pharmacy",
     "pharmacist": "",
     "region": "مدينة طرطوس",
-    "address": "VVWR+XG3",
+    "address": "محافظة طرطوس - مدينة طرطوس",
     "phone": "0935401395",
-    "whatsapp": "963935401395",
-    "lat": 34.8976084,
-    "lon": 35.8913193,
+    "whatsapp": "0935401395",
+    "lat": 34.8973875,
+    "lon": 35.891296875,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية نسمة",
@@ -16344,38 +12048,14 @@
     "shift": "day"
   },
   {
-    "name": "صيدلية نسمة",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "الغمقة الغربية خلف سوبرماركت عز الدين اول دخلة عاليمين",
-    "phone": "",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": ""
-  },
-  {
-    "name": "صيدلية نشوى",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "VVJX+CVJ جمعية الصحة دخلة مغسل الكندي بعد اول تقاطع",
-    "phone": "0958260629",
-    "whatsapp": "963958260629",
-    "lat": 34.8810761,
-    "lon": 35.8996511,
-    "isDuty": false,
-    "shift": ""
-  },
-  {
     "name": "صيدلية نشوى",
     "pharmacist": "",
     "region": "مدينة طرطوس",
     "address": "جمعية الصحة القديمة دخلة مغسل الكندي جنوب مدرسة المتفوقين",
-    "phone": "",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
+    "phone": "0958260629",
+    "whatsapp": "963958260629",
+    "lat": 34.8810761,
+    "lon": 35.8996511,
     "isDuty": false,
     "shift": ""
   },
@@ -16392,40 +12072,16 @@
     "shift": ""
   },
   {
-    "name": "صيدلية نعيمة",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "البرانية - برج الشعار",
-    "phone": "0934541912",
-    "whatsapp": "963934541912",
-    "lat": 34.8985625,
-    "lon": 35.8799375,
-    "isDuty": false,
-    "shift": ""
-  },
-  {
     "name": "صيدلية نغم محفوض",
     "pharmacist": "",
     "region": "مدينة طرطوس",
     "address": "محافظة طرطوس - مدينة طرطوس",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية نغم محفوض",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "شارع الحلاقين مشبكة عليا",
-    "phone": "",
-    "whatsapp": "",
     "lat": 34.8901104,
     "lon": 35.8822048,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية نغم معنا",
@@ -16458,22 +12114,10 @@
     "address": "محافظة طرطوس - مدينة طرطوس",
     "phone": "0936461712",
     "whatsapp": "0936461712",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية نهلة",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "مدينة طرطوس",
-    "phone": "0936461712",
-    "whatsapp": "963936461712",
     "lat": 34.8885375,
     "lon": 35.880015625,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية نهى حسين",
@@ -16482,22 +12126,10 @@
     "address": "محافظة طرطوس - مدينة طرطوس",
     "phone": "043223327",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية نهى حسين",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "طرطوس، حديقة 6 تشرين",
-    "phone": "+963 43 223 327",
-    "whatsapp": "",
     "lat": 34.893773,
     "lon": 35.894081,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية نوار خضور",
@@ -16524,18 +12156,6 @@
     "shift": ""
   },
   {
-    "name": "صيدلية نوال",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "الانشاءات غرب الهلال الاحمر برجية الفحل الثانية",
-    "phone": "",
-    "whatsapp": "",
-    "lat": 34.9022561,
-    "lon": 35.8917992,
-    "isDuty": false,
-    "shift": ""
-  },
-  {
     "name": "صيدلية نور",
     "pharmacist": "",
     "region": "مدينة طرطوس",
@@ -16548,50 +12168,14 @@
     "shift": "both"
   },
   {
-    "name": "صيدلية نور",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "طريق عام الشيخ سعد مقابل مطعم زوربا جانب مركز البراء",
-    "phone": "",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": ""
-  },
-  {
-    "name": "صيدلية نور",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "خلف بنك بيمو وشمال الصيدلية العمالية",
-    "phone": "",
-    "whatsapp": "",
-    "lat": 34.8985625,
-    "lon": 35.876578125,
-    "isDuty": false,
-    "shift": ""
-  },
-  {
-    "name": "صيدلية نور الهدى",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "VVWR+R83",
-    "phone": "",
-    "whatsapp": "",
-    "lat": 34.8970176,
-    "lon": 35.8907928,
-    "isDuty": false,
-    "shift": ""
-  },
-  {
     "name": "صيدلية نور الهدى",
     "pharmacist": "",
     "region": "مدينة طرطوس",
     "address": "أول مفرق المتينيات مقابل بناء الضابط جانب عيادة الدكتور حسين الحايك",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
+    "lat": 34.8970176,
+    "lon": 35.8907928,
     "isDuty": false,
     "shift": ""
   },
@@ -16638,22 +12222,10 @@
     "address": "محافظة طرطوس - مدينة طرطوس",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية نور محمد",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "مدينة طرطوس",
-    "phone": "",
-    "whatsapp": "",
     "lat": 34.8844713,
     "lon": 35.8824634,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية نور ميهوب",
@@ -16758,22 +12330,10 @@
     "address": "محافظة طرطوس - مدينة طرطوس",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية نيكول",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "مدينة طرطوس",
-    "phone": "",
-    "whatsapp": "",
     "lat": 34.8882125,
     "lon": 35.883859375,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية هاني حمود",
@@ -16806,34 +12366,10 @@
     "address": "محافظة طرطوس - مدينة طرطوس",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية هبة",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "شارع الثورة",
-    "phone": "",
-    "whatsapp": "",
     "lat": 34.8862521,
     "lon": 35.88375,
     "isDuty": false,
-    "shift": ""
-  },
-  {
-    "name": "صيدلية هبة",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "مدينة طرطوس",
-    "phone": "",
-    "whatsapp": "",
-    "lat": 34.8649033,
-    "lon": 35.904289,
-    "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية هبة النور باكير",
@@ -16932,18 +12468,6 @@
     "shift": ""
   },
   {
-    "name": "صيدلية هديل علي",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "الدوير القلع الأبيض شرق قصر محي الدين ب 100 متر",
-    "phone": "",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": ""
-  },
-  {
     "name": "صيدلية هلا الحاج صالح",
     "pharmacist": "",
     "region": "مدينة طرطوس",
@@ -16962,22 +12486,10 @@
     "address": "شارع الثورة - جانب جامع السلام",
     "phone": "0432225511",
     "whatsapp": "963933225511",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية هلال صبرة",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "مدينة طرطوس",
-    "phone": "",
-    "whatsapp": "",
     "lat": 34.9001826,
     "lon": 35.8757915,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية همام",
@@ -16986,22 +12498,10 @@
     "address": "محافظة طرطوس - مدينة طرطوس",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية همام",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "مدينة طرطوس",
-    "phone": "",
-    "whatsapp": "",
     "lat": 34.8830772,
     "lon": 35.8826351,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية هنا سلمان",
@@ -17064,52 +12564,16 @@
     "shift": ""
   },
   {
-    "name": "صيدلية هيا حماد",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "الصالحية جنوب حديقة المنشية جانب مكتبة السوريتي",
-    "phone": "",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": ""
-  },
-  {
     "name": "صيدلية هيا فارما",
     "pharmacist": "",
     "region": "مدينة طرطوس",
     "address": "محافظة طرطوس - مدينة طرطوس",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية هيا فارما",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "VVVP+RX8, 6 October",
-    "phone": "",
-    "whatsapp": "",
     "lat": 34.8945364,
     "lon": 35.8874653,
     "isDuty": false,
-    "shift": ""
-  },
-  {
-    "name": "صيدلية هيا فارما",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "حي الفاخورة مقابل سيرياتل القديم",
-    "phone": "",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية وائل اسماعيل",
@@ -17118,22 +12582,10 @@
     "address": "محافظة طرطوس - مدينة طرطوس",
     "phone": "043353588",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية وائل اسماعيل",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "دوار امن الدولة مقابل فروج ابو علي",
-    "phone": "",
-    "whatsapp": "",
     "lat": 34.8830625,
     "lon": 35.886015625,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية وجيه",
@@ -17152,18 +12604,6 @@
     "pharmacist": "",
     "region": "مدينة طرطوس",
     "address": "بعد كازية عين الحداد",
-    "phone": "",
-    "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": ""
-  },
-  {
-    "name": "صيدلية ورود طريفي",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "شارع الوكالات شمال مؤسسة المياه",
     "phone": "",
     "whatsapp": "",
     "lat": null,
@@ -17202,22 +12642,10 @@
     "address": "محافظة طرطوس - مدينة طرطوس",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية وهاد",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "مدينة طرطوس",
-    "phone": "",
-    "whatsapp": "",
     "lat": 34.8940697,
     "lon": 35.8880846,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية وهاد ميكائيل",
@@ -17228,18 +12656,6 @@
     "whatsapp": "",
     "lat": null,
     "lon": null,
-    "isDuty": false,
-    "shift": ""
-  },
-  {
-    "name": "صيدلية يارا",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "مدينة طرطوس",
-    "phone": "",
-    "whatsapp": "",
-    "lat": 34.9076141,
-    "lon": 35.9173954,
     "isDuty": false,
     "shift": ""
   },
@@ -17262,22 +12678,10 @@
     "address": "محافظة طرطوس - مدينة طرطوس",
     "phone": "",
     "whatsapp": "",
-    "lat": null,
-    "lon": null,
-    "isDuty": false,
-    "shift": "day"
-  },
-  {
-    "name": "صيدلية يارا حمدان",
-    "pharmacist": "",
-    "region": "مدينة طرطوس",
-    "address": "مدينة طرطوس",
-    "phone": "",
-    "whatsapp": "",
     "lat": 34.8977314,
     "lon": 35.898683,
     "isDuty": false,
-    "shift": ""
+    "shift": "day"
   },
   {
     "name": "صيدلية يارا خضور",
