@@ -1,0 +1,3782 @@
+[
+    {
+        "name": "صيدلية بانياس",
+        "city": "Baniyas",
+        "address": "5XP2+H2Q، شارع شكري القوتلي",
+        "phone": "غير متوفر",
+        "lat": 35.1864339,
+        "lng": 35.9501452,
+        "map_url": "https://www.google.com/maps?q=35.1864339,35.9501452"
+    },
+    {
+        "name": "صيدلية ميرنا",
+        "city": "Baniyas",
+        "address": "5XW8+Q5P",
+        "phone": "+963 998 588 691",
+        "lat": 35.1966371,
+        "lng": 35.9655667,
+        "map_url": "https://www.google.com/maps?q=35.1966371,35.9655667"
+    },
+    {
+        "name": "صيدلية امنية | omneya pharmacy",
+        "city": "Baniyas",
+        "address": "5WJV+PMV",
+        "phone": "+963 938 306 651",
+        "lat": 35.1818187,
+        "lng": 35.9441537,
+        "map_url": "https://www.google.com/maps?q=35.1818187,35.9441537"
+    },
+    {
+        "name": "صيدلية راني السباعي",
+        "city": "Baniyas",
+        "address": "5WJV+XRX",
+        "phone": "غير متوفر",
+        "lat": 35.1824939,
+        "lng": 35.9446365,
+        "map_url": "https://www.google.com/maps?q=35.1824939,35.9446365"
+    },
+    {
+        "name": "Zubaida Issa Pharmacy",
+        "city": "Baniyas",
+        "address": "5XQ7+XVP",
+        "phone": "+963 43 711 749",
+        "lat": 35.1899727,
+        "lng": 35.9646897,
+        "map_url": "https://www.google.com/maps?q=35.1899727,35.9646897"
+    },
+    {
+        "name": "صيدلية مايا",
+        "city": "Baniyas",
+        "address": "5XQ3+X96",
+        "phone": "غير متوفر",
+        "lat": 35.1899073,
+        "lng": 35.9534035,
+        "map_url": "https://www.google.com/maps?q=35.1899073,35.9534035"
+    },
+    {
+        "name": "صيدلية عروة",
+        "city": "Baniyas",
+        "address": "5XW6+MVX",
+        "phone": "غير متوفر",
+        "lat": 35.1968122,
+        "lng": 35.962095,
+        "map_url": "https://www.google.com/maps?q=35.1968122,35.962095"
+    },
+    {
+        "name": "صيدلية لينا هاني عابدين",
+        "city": "Baniyas",
+        "address": "5WMX+QVM",
+        "phone": "غير متوفر",
+        "lat": 35.184255,
+        "lng": 35.9499643,
+        "map_url": "https://www.google.com/maps?q=35.184255,35.9499643"
+    },
+    {
+        "name": "صيدلية راما دوز",
+        "city": "Baniyas",
+        "address": "5WJW+VRH",
+        "phone": "+963 981 645 783",
+        "lat": 35.1823756,
+        "lng": 35.9478351,
+        "map_url": "https://www.google.com/maps?q=35.1823756,35.9478351"
+    },
+    {
+        "name": "صيدلية منى رفقة",
+        "city": "Baniyas",
+        "address": "5WMW+7C3, Unnamed Road, بانياس،،",
+        "phone": "غير متوفر",
+        "lat": 35.183145,
+        "lng": 35.9460662,
+        "map_url": "https://www.google.com/maps?q=35.183145,35.9460662"
+    },
+    {
+        "name": "صيدلية البيان",
+        "city": "Baniyas",
+        "address": "5XQC+FHC",
+        "phone": "غير متوفر",
+        "lat": 35.188686,
+        "lng": 35.971394,
+        "map_url": "https://www.google.com/maps?q=35.188686,35.971394"
+    },
+    {
+        "name": "صيدلية سلام بكور",
+        "city": "Baniyas",
+        "address": "5WHQ+6F5",
+        "phone": "غير متوفر",
+        "lat": 35.1779982,
+        "lng": 35.9385386,
+        "map_url": "https://www.google.com/maps?q=35.1779982,35.9385386"
+    },
+    {
+        "name": "صيدلية هيا",
+        "city": "Baniyas",
+        "address": "5XX4+JXJ",
+        "phone": "+963 962 071 170",
+        "lat": 35.1989624,
+        "lng": 35.9573606,
+        "map_url": "https://www.google.com/maps?q=35.1989624,35.9573606"
+    },
+    {
+        "name": "الوسام",
+        "city": "Baniyas",
+        "address": "5XQ3+Q92",
+        "phone": "غير متوفر",
+        "lat": 35.1893884,
+        "lng": 35.9533757,
+        "map_url": "https://www.google.com/maps?q=35.1893884,35.9533757"
+    },
+    {
+        "name": "صيدلة نور ميهوب",
+        "city": "Baniyas",
+        "address": "5XP3+484",
+        "phone": "+963 43 710 556",
+        "lat": 35.1852624,
+        "lng": 35.9533322,
+        "map_url": "https://www.google.com/maps?q=35.1852624,35.9533322"
+    },
+    {
+        "name": "Maya pharmcy",
+        "city": "Baniyas",
+        "address": "5XW5+3MP",
+        "phone": "غير متوفر",
+        "lat": 35.1952214,
+        "lng": 35.9592008,
+        "map_url": "https://www.google.com/maps?q=35.1952214,35.9592008"
+    },
+    {
+        "name": "صيدليه حلا",
+        "city": "Baniyas",
+        "address": "3VFV+M3V",
+        "phone": "غير متوفر",
+        "lat": 35.0742282,
+        "lng": 35.8926783,
+        "map_url": "https://www.google.com/maps?q=35.0742282,35.8926783"
+    },
+    {
+        "name": "Linda Younes Pharmacy",
+        "city": "Baniyas",
+        "address": "5XR6+M39",
+        "phone": "غير متوفر",
+        "lat": 35.1916572,
+        "lng": 35.9602325,
+        "map_url": "https://www.google.com/maps?q=35.1916572,35.9602325"
+    },
+    {
+        "name": "صيدلية الفارس ، بانياس ، سورية",
+        "city": "Baniyas",
+        "address": "5XR7+2MC",
+        "phone": "+963 43 767 012",
+        "lat": 35.1900654,
+        "lng": 35.9641359,
+        "map_url": "https://www.google.com/maps?q=35.1900654,35.9641359"
+    },
+    {
+        "name": "صيدلية رانيا",
+        "city": "Baniyas",
+        "address": "5XX7+79F",
+        "phone": "+963 994 266 248",
+        "lat": 35.1982302,
+        "lng": 35.9633549,
+        "map_url": "https://www.google.com/maps?q=35.1982302,35.9633549"
+    },
+    {
+        "name": "صيدلية د. رندة بدر",
+        "city": "Baniyas",
+        "address": "5XQ3+X96",
+        "phone": "غير متوفر",
+        "lat": 35.1899073,
+        "lng": 35.9534035,
+        "map_url": "https://www.google.com/maps?q=35.1899073,35.9534035"
+    },
+    {
+        "name": "صيدلية صبح",
+        "city": "Baniyas",
+        "address": "5XX7+PXP",
+        "phone": "غير متوفر",
+        "lat": 35.1993483,
+        "lng": 35.9649682,
+        "map_url": "https://www.google.com/maps?q=35.1993483,35.9649682"
+    },
+    {
+        "name": "صيدلية الرزوق",
+        "city": "Baniyas",
+        "address": "5XW7+RP8",
+        "phone": "غير متوفر",
+        "lat": 35.1970358,
+        "lng": 35.9643225,
+        "map_url": "https://www.google.com/maps?q=35.1970358,35.9643225"
+    },
+    {
+        "name": "صيدلية القيصر",
+        "city": "Baniyas",
+        "address": "5XV4+CFX, 1",
+        "phone": "غير متوفر",
+        "lat": 35.1937992,
+        "lng": 35.9563436,
+        "map_url": "https://www.google.com/maps?q=35.1937992,35.9563436"
+    },
+    {
+        "name": "صيدلية الزهراوي",
+        "city": "Baniyas",
+        "address": "6XCW+6HX",
+        "phone": "غير متوفر",
+        "lat": 35.2206137,
+        "lng": 35.9964865,
+        "map_url": "https://www.google.com/maps?q=35.2206137,35.9964865"
+    },
+    {
+        "name": "Pharmacy",
+        "city": "Baniyas",
+        "address": "5XR6+35M، 35",
+        "phone": "غير متوفر",
+        "lat": 35.190005,
+        "lng": 35.960382,
+        "map_url": "https://www.google.com/maps?q=35.190005,35.960382"
+    },
+    {
+        "name": "صيدلية القصور",
+        "city": "Baniyas",
+        "address": "5XV5+FXJ",
+        "phone": "غير متوفر",
+        "lat": 35.1937146,
+        "lng": 35.9598974,
+        "map_url": "https://www.google.com/maps?q=35.1937146,35.9598974"
+    },
+    {
+        "name": "صيدلية ناديا عثمان",
+        "city": "Baniyas",
+        "address": "5XR5+354",
+        "phone": "+963 43 725 150",
+        "lat": 35.1901348,
+        "lng": 35.9579598,
+        "map_url": "https://www.google.com/maps?q=35.1901348,35.9579598"
+    },
+    {
+        "name": "الهدى",
+        "city": "Baniyas",
+        "address": "6X25+HG5",
+        "phone": "غير متوفر",
+        "lat": 35.2013946,
+        "lng": 35.9588568,
+        "map_url": "https://www.google.com/maps?q=35.2013946,35.9588568"
+    },
+    {
+        "name": "زمزم طه",
+        "city": "Baniyas",
+        "address": "5WJX+8FC",
+        "phone": "غير متوفر",
+        "lat": 35.1808169,
+        "lng": 35.9486612,
+        "map_url": "https://www.google.com/maps?q=35.1808169,35.9486612"
+    },
+    {
+        "name": "صيدلية عائشة محمد",
+        "city": "Baniyas",
+        "address": "5WJR+9R4، Unnamed Road",
+        "phone": "+963 43 412 096",
+        "lat": 35.1808875,
+        "lng": 35.9420772,
+        "map_url": "https://www.google.com/maps?q=35.1808875,35.9420772"
+    },
+    {
+        "name": "صيدليه جوليت مراد",
+        "city": "Baniyas",
+        "address": "3VMV+RC6",
+        "phone": "غير متوفر",
+        "lat": 35.0845411,
+        "lng": 35.8935175,
+        "map_url": "https://www.google.com/maps?q=35.0845411,35.8935175"
+    },
+    {
+        "name": "صيدلية رويدة احمد",
+        "city": "Baniyas",
+        "address": "5XR5+Q32",
+        "phone": "+963 43 719 013",
+        "lat": 35.1918755,
+        "lng": 35.9576277,
+        "map_url": "https://www.google.com/maps?q=35.1918755,35.9576277"
+    },
+    {
+        "name": "صيدلية ابتسام ربيع",
+        "city": "Baniyas",
+        "address": "5XQ3+P4H",
+        "phone": "غير متوفر",
+        "lat": 35.1893125,
+        "lng": 35.9528594,
+        "map_url": "https://www.google.com/maps?q=35.1893125,35.9528594"
+    },
+    {
+        "name": "صيدلية المروج",
+        "city": "Baniyas",
+        "address": "6X29+CMP",
+        "phone": "غير متوفر",
+        "lat": 35.2010881,
+        "lng": 35.9692145,
+        "map_url": "https://www.google.com/maps?q=35.2010881,35.9692145"
+    },
+    {
+        "name": "Heba pharmacy",
+        "city": "Baniyas",
+        "address": "5XX6+3RH",
+        "phone": "غير متوفر",
+        "lat": 35.1976902,
+        "lng": 35.9621137,
+        "map_url": "https://www.google.com/maps?q=35.1976902,35.9621137"
+    },
+    {
+        "name": "صيدليه رنيم",
+        "city": "Baniyas",
+        "address": "5XW4+GQX",
+        "phone": "غير متوفر",
+        "lat": 35.1963186,
+        "lng": 35.9569979,
+        "map_url": "https://www.google.com/maps?q=35.1963186,35.9569979"
+    },
+    {
+        "name": "صيدلية معن ميهوب",
+        "city": "Baniyas",
+        "address": "5XQ2+76M",
+        "phone": "غير متوفر",
+        "lat": 35.1882282,
+        "lng": 35.9504985,
+        "map_url": "https://www.google.com/maps?q=35.1882282,35.9504985"
+    },
+    {
+        "name": "صيدلية يزن",
+        "city": "Baniyas",
+        "address": "4XFH+29M",
+        "phone": "+963 934 571 998",
+        "lat": 35.1225986,
+        "lng": 35.9784191,
+        "map_url": "https://www.google.com/maps?q=35.1225986,35.9784191"
+    },
+    {
+        "name": "صيدلية زغيبة",
+        "city": "Baniyas",
+        "address": "5XR6+C9F، شارع زكي الأرسوزي",
+        "phone": "غير متوفر",
+        "lat": 35.1910733,
+        "lng": 35.9608485,
+        "map_url": "https://www.google.com/maps?q=35.1910733,35.9608485"
+    },
+    {
+        "name": "صيدليّة الباني",
+        "city": "Baniyas",
+        "address": "5XP2+VGR، شارع شكري القوتلي",
+        "phone": "+963 932 534 255",
+        "lat": 35.1872394,
+        "lng": 35.9512616,
+        "map_url": "https://www.google.com/maps?q=35.1872394,35.9512616"
+    },
+    {
+        "name": "صيدلية لارا",
+        "city": "بانياس",
+        "address": "4XCC+H23",
+        "phone": "غير متوفر",
+        "lat": 35.1213974,
+        "lng": 35.9700614,
+        "map_url": "https://www.google.com/maps?q=35.1213974,35.9700614"
+    },
+    {
+        "name": "فراس شحيدة",
+        "city": "Baniyas",
+        "address": "6X25+V73",
+        "phone": "غير متوفر",
+        "lat": 35.2021382,
+        "lng": 35.9581819,
+        "map_url": "https://www.google.com/maps?q=35.2021382,35.9581819"
+    },
+    {
+        "name": "صيدلية رؤى",
+        "city": "Baniyas",
+        "address": "5XW6+P8C",
+        "phone": "غير متوفر",
+        "lat": 35.1967889,
+        "lng": 35.9609801,
+        "map_url": "https://www.google.com/maps?q=35.1967889,35.9609801"
+    },
+    {
+        "name": "صيدلية صالح Saleh Pharmacy",
+        "city": "Baniyas",
+        "address": "5WJW+5XQ، حي الفاروق",
+        "phone": "غير متوفر",
+        "lat": 35.1804824,
+        "lng": 35.9462507,
+        "map_url": "https://www.google.com/maps?q=35.1804824,35.9462507"
+    },
+    {
+        "name": "صيدلية نوره",
+        "city": "Baniyas",
+        "address": "5XX6+G9C",
+        "phone": "+963 992 093 591",
+        "lat": 35.1988067,
+        "lng": 35.96090179999999,
+        "map_url": "https://www.google.com/maps?q=35.1988067,35.96090179999999"
+    },
+    {
+        "name": "صيدلية روز ابراهيم",
+        "city": "Baniyas",
+        "address": "2WWJ+HXV",
+        "phone": "+963 967 898 812",
+        "lat": 35.0464815,
+        "lng": 35.9324089,
+        "map_url": "https://www.google.com/maps?q=35.0464815,35.9324089"
+    },
+    {
+        "name": "صيدلية الماسه",
+        "city": "Baniyas",
+        "address": "5XQC+FHC",
+        "phone": "غير متوفر",
+        "lat": 35.1883795,
+        "lng": 35.9710675,
+        "map_url": "https://www.google.com/maps?q=35.1883795,35.9710675"
+    },
+    {
+        "name": "صيدلية الحياة ( غسان سليمان)",
+        "city": "Baniyas",
+        "address": "5XQ3+G6P",
+        "phone": "+963 43 711 981",
+        "lat": 35.1888262,
+        "lng": 35.953074,
+        "map_url": "https://www.google.com/maps?q=35.1888262,35.953074"
+    },
+    {
+        "name": "صيدلية غريس",
+        "city": "Baniyas",
+        "address": "3VWV+Q8X",
+        "phone": "غير متوفر",
+        "lat": 35.0969755,
+        "lng": 35.8933542,
+        "map_url": "https://www.google.com/maps?q=35.0969755,35.8933542"
+    },
+    {
+        "name": "صيدلية صبا || Siba Hasan Pharmacy",
+        "city": "Baniyas",
+        "address": "5XX4+VR9 مقابل محطة بانياس للمحروقات",
+        "phone": "+43 7769 126",
+        "lat": 35.1996222,
+        "lng": 35.9571273,
+        "map_url": "https://www.google.com/maps?q=35.1996222,35.9571273"
+    },
+    {
+        "name": "صيدلية كنان سليمان",
+        "city": "Baniyas",
+        "address": "5XQ3+X96",
+        "phone": "غير متوفر",
+        "lat": 35.1899073,
+        "lng": 35.9534035,
+        "map_url": "https://www.google.com/maps?q=35.1899073,35.9534035"
+    },
+    {
+        "name": "صيدلية العثمان",
+        "city": "Baniyas",
+        "address": "6X37+RR",
+        "phone": "+963 938 213 322",
+        "lat": 35.2047367,
+        "lng": 35.9645428,
+        "map_url": "https://www.google.com/maps?q=35.2047367,35.9645428"
+    },
+    {
+        "name": "صيدلية الرحمة",
+        "city": "Baniyas",
+        "address": "5XQ3+X96",
+        "phone": "غير متوفر",
+        "lat": 35.1899073,
+        "lng": 35.9534035,
+        "map_url": "https://www.google.com/maps?q=35.1899073,35.9534035"
+    },
+    {
+        "name": "صيدلية الشافي",
+        "city": "Baniyas",
+        "address": "5XW8+W7M",
+        "phone": "غير متوفر",
+        "lat": 35.1973276,
+        "lng": 35.9656796,
+        "map_url": "https://www.google.com/maps?q=35.1973276,35.9656796"
+    },
+    {
+        "name": "صيدلية كندة يونان المشحرة",
+        "city": "Baniyas",
+        "address": "3VXQ+CQG",
+        "phone": "غير متوفر",
+        "lat": 35.0985612,
+        "lng": 35.8894684,
+        "map_url": "https://www.google.com/maps?q=35.0985612,35.8894684"
+    },
+    {
+        "name": "Al-maram pharmacy",
+        "city": "Baniyas",
+        "address": "5XV5+HPR",
+        "phone": "+963 957 936 604",
+        "lat": 35.1939908,
+        "lng": 35.9592756,
+        "map_url": "https://www.google.com/maps?q=35.1939908,35.9592756"
+    },
+    {
+        "name": "صيدلية ولادة",
+        "city": "Baniyas",
+        "address": "5WJR+3FP",
+        "phone": "غير متوفر",
+        "lat": 35.1802079,
+        "lng": 35.9412105,
+        "map_url": "https://www.google.com/maps?q=35.1802079,35.9412105"
+    },
+    {
+        "name": "صيدلية رباب ديب",
+        "city": "Baniyas",
+        "address": "6X29+R58",
+        "phone": "غير متوفر",
+        "lat": 35.2020311,
+        "lng": 35.9679632,
+        "map_url": "https://www.google.com/maps?q=35.2020311,35.9679632"
+    },
+    {
+        "name": "صيدلية ابن رشد",
+        "city": "Baniyas",
+        "address": "5WHV+84W مفرق القلعة",
+        "phone": "+963 957 927 866",
+        "lat": 35.178365,
+        "lng": 35.9428299,
+        "map_url": "https://www.google.com/maps?q=35.178365,35.9428299"
+    },
+    {
+        "name": "صيدلية عبير",
+        "city": "Baniyas",
+        "address": "5XW6+CHW",
+        "phone": "غير متوفر",
+        "lat": 35.1961008,
+        "lng": 35.9614602,
+        "map_url": "https://www.google.com/maps?q=35.1961008,35.9614602"
+    },
+    {
+        "name": "صيدلية عروة",
+        "city": "Baniyas",
+        "address": "5XQ3+X96 جانب بن هيلتون، مقابل الباب الشمالي لمساكن مصفاة",
+        "phone": "غير متوفر",
+        "lat": 35.1899073,
+        "lng": 35.9534035,
+        "map_url": "https://www.google.com/maps?q=35.1899073,35.9534035"
+    },
+    {
+        "name": "صيدلية زينب",
+        "city": "Baniyas",
+        "address": "5XQ2+8M9جانب غفار، 043، شارع جول جمال",
+        "phone": "غير متوفر",
+        "lat": 35.188329,
+        "lng": 35.951735,
+        "map_url": "https://www.google.com/maps?q=35.188329,35.951735"
+    },
+    {
+        "name": "Al fateh pharmacy",
+        "city": "Baniyas",
+        "address": "5XV8+248",
+        "phone": "غير متوفر",
+        "lat": 35.1927187,
+        "lng": 35.9655185,
+        "map_url": "https://www.google.com/maps?q=35.1927187,35.9655185"
+    },
+    {
+        "name": "صيدلية نور السلام",
+        "city": "Baniyas",
+        "address": "5XR5+4C7، Unnamed Road, بانياس،",
+        "phone": "غير متوفر",
+        "lat": 35.1902976,
+        "lng": 35.9585545,
+        "map_url": "https://www.google.com/maps?q=35.1902976,35.9585545"
+    },
+    {
+        "name": "صيدلية رؤى حبيب",
+        "city": "Baniyas",
+        "address": "5WJR+3FP",
+        "phone": "غير متوفر",
+        "lat": 35.1802079,
+        "lng": 35.9412105,
+        "map_url": "https://www.google.com/maps?q=35.1802079,35.9412105"
+    },
+    {
+        "name": "صيدلية رامي وحود",
+        "city": "Baniyas",
+        "address": "5WMW+54J، شارع شكري القوتلي",
+        "phone": "غير متوفر",
+        "lat": 35.1829565,
+        "lng": 35.9452508,
+        "map_url": "https://www.google.com/maps?q=35.1829565,35.9452508"
+    },
+    {
+        "name": "صيدلية الأمل",
+        "city": "Baniyas",
+        "address": "5XW5+4W5، حرم خط النفط",
+        "phone": "غير متوفر",
+        "lat": 35.1952513,
+        "lng": 35.9598442,
+        "map_url": "https://www.google.com/maps?q=35.1952513,35.9598442"
+    },
+    {
+        "name": "صيدلية البتول",
+        "city": "Baniyas",
+        "address": "6X27+5H2",
+        "phone": "غير متوفر",
+        "lat": 35.2005908,
+        "lng": 35.9640271,
+        "map_url": "https://www.google.com/maps?q=35.2005908,35.9640271"
+    },
+    {
+        "name": "صيدلية راما rama pharmacy",
+        "city": "Baniyas",
+        "address": "5WPX+QG6",
+        "phone": "+963 995 862 241",
+        "lat": 35.1869014,
+        "lng": 35.9487741,
+        "map_url": "https://www.google.com/maps?q=35.1869014,35.9487741"
+    },
+    {
+        "name": "صيدلية الدريكيش",
+        "city": "Duraykish",
+        "address": "V4VQ+X99، طريق درسة الثورة",
+        "phone": "+963 43 568 100",
+        "lat": 34.8949198,
+        "lng": 36.1384166,
+        "map_url": "https://www.google.com/maps?q=34.8949198,36.1384166"
+    },
+    {
+        "name": "صيدلية رؤى حسن",
+        "city": "Duraykish",
+        "address": "V4W9+XQP",
+        "phone": "+963 43 568 080",
+        "lat": 34.8971605,
+        "lng": 36.1200954,
+        "map_url": "https://www.google.com/maps?q=34.8971605,36.1200954"
+    },
+    {
+        "name": "صيدلية المحار",
+        "city": "Duraykish",
+        "address": "V4VV+J2P",
+        "phone": "غير متوفر",
+        "lat": 34.8942775,
+        "lng": 36.14285,
+        "map_url": "https://www.google.com/maps?q=34.8942775,36.14285"
+    },
+    {
+        "name": "صيدلية عبير",
+        "city": "Duraykish",
+        "address": "32 شارع البازار",
+        "phone": "+963 988 109 965",
+        "lat": 34.8926184,
+        "lng": 36.1265753,
+        "map_url": "https://www.google.com/maps?q=34.8926184,36.1265753"
+    },
+    {
+        "name": "صيدلية وعد",
+        "city": "Duraykish",
+        "address": "V4WC+QR5",
+        "phone": "+963 998 051 084",
+        "lat": 34.897042,
+        "lng": 36.121466,
+        "map_url": "https://www.google.com/maps?q=34.897042,36.121466"
+    },
+    {
+        "name": "صيدلية دارين عبد الله",
+        "city": "Duraykish",
+        "address": "V4VR+GPC، طريق درسة الثورة",
+        "phone": "غير متوفر",
+        "lat": 34.8937875,
+        "lng": 36.1416855,
+        "map_url": "https://www.google.com/maps?q=34.8937875,36.1416855"
+    },
+    {
+        "name": "صيدلية جودت",
+        "city": "Duraykish",
+        "address": "V4VR+97H",
+        "phone": "غير متوفر",
+        "lat": 34.8933956,
+        "lng": 36.1406546,
+        "map_url": "https://www.google.com/maps?q=34.8933956,36.1406546"
+    },
+    {
+        "name": "العزيز",
+        "city": "Duraykish",
+        "address": "V4WF+GRR, حي دوار الشهداء، الدريكيش،،",
+        "phone": "+963 934 150 426",
+        "lat": 34.8963529,
+        "lng": 36.1245003,
+        "map_url": "https://www.google.com/maps?q=34.8963529,36.1245003"
+    },
+    {
+        "name": "صيدلية البراءة",
+        "city": "Duraykish",
+        "address": "V4VV+PC2 الحي الشرقي",
+        "phone": "+963 995 856 991",
+        "lat": 34.894258,
+        "lng": 36.1435131,
+        "map_url": "https://www.google.com/maps?q=34.894258,36.1435131"
+    },
+    {
+        "name": "Dima Abdel Rahman Pharmacy",
+        "city": "Duraykish",
+        "address": "V4VJ+V4H",
+        "phone": "+963 43 565 519",
+        "lat": 34.8946829,
+        "lng": 36.1303559,
+        "map_url": "https://www.google.com/maps?q=34.8946829,36.1303559"
+    },
+    {
+        "name": "صيدلية اسراء",
+        "city": "Duraykish",
+        "address": "V4VP+QP4، السوق الفوقاني",
+        "phone": "+963 994 586 908",
+        "lat": 34.8943963,
+        "lng": 36.136818,
+        "map_url": "https://www.google.com/maps?q=34.8943963,36.136818"
+    },
+    {
+        "name": "Shaza Pharmacy",
+        "city": "Duraykish",
+        "address": "V4XM+2HV",
+        "phone": "+963 43 570 571",
+        "lat": 34.8976107,
+        "lng": 36.1339214,
+        "map_url": "https://www.google.com/maps?q=34.8976107,36.1339214"
+    },
+    {
+        "name": "صيدلية نغم",
+        "city": "Duraykish",
+        "address": "V4WM+P6R",
+        "phone": "غير متوفر",
+        "lat": 34.8967489,
+        "lng": 36.1329798,
+        "map_url": "https://www.google.com/maps?q=34.8967489,36.1329798"
+    },
+    {
+        "name": "صيدلية المدينة",
+        "city": "Duraykish",
+        "address": "V4WM+R55، الجمعية السكنية",
+        "phone": "غير متوفر",
+        "lat": 34.897255,
+        "lng": 36.133174,
+        "map_url": "https://www.google.com/maps?q=34.897255,36.133174"
+    },
+    {
+        "name": "صيدلية نور سعيد",
+        "city": "Duraykish",
+        "address": "V4WP+2M2، السوق الفوقاني",
+        "phone": "+963 984 285 781",
+        "lat": 34.8950165,
+        "lng": 36.1366304,
+        "map_url": "https://www.google.com/maps?q=34.8950165,36.1366304"
+    },
+    {
+        "name": "صيدلية جودي حمدان",
+        "city": "Duraykish",
+        "address": "V4RG+3Q2، طريق صافيتا الجديد",
+        "phone": "غير متوفر",
+        "lat": 34.8899462,
+        "lng": 36.1269639,
+        "map_url": "https://www.google.com/maps?q=34.8899462,36.1269639"
+    },
+    {
+        "name": "صيدلية الشريف - SHAREEF PHARMACY",
+        "city": "Duraykish",
+        "address": "W63G+9WG",
+        "phone": "+963 932 118 463",
+        "lat": 34.9044487,
+        "lng": 36.2283457,
+        "map_url": "https://www.google.com/maps?q=34.9044487,36.2283457"
+    },
+    {
+        "name": "هديل يونس",
+        "city": "Duraykish",
+        "address": "V4VQ+JCX, حي، الثورة، الدريكيش،،",
+        "phone": "+963 43 571 339",
+        "lat": 34.8941227,
+        "lng": 36.138599,
+        "map_url": "https://www.google.com/maps?q=34.8941227,36.138599"
+    },
+    {
+        "name": "صيدلية مريم",
+        "city": "Duraykish",
+        "address": "W425+3C2",
+        "phone": "غير متوفر",
+        "lat": 34.9001411,
+        "lng": 36.1085231,
+        "map_url": "https://www.google.com/maps?q=34.9001411,36.1085231"
+    },
+    {
+        "name": "صيدلية علي قاسم",
+        "city": "Duraykish",
+        "address": "V4WQ+W5R، طريق عين الفوقا",
+        "phone": "غير متوفر",
+        "lat": 34.8973699,
+        "lng": 36.1378985,
+        "map_url": "https://www.google.com/maps?q=34.8973699,36.1378985"
+    },
+    {
+        "name": "صيدلية لين",
+        "city": "Duraykish",
+        "address": "V4VH+64G",
+        "phone": "غير متوفر",
+        "lat": 34.893054,
+        "lng": 36.12784329999999,
+        "map_url": "https://www.google.com/maps?q=34.893054,36.12784329999999"
+    },
+    {
+        "name": "قصي ديوب",
+        "city": "Duraykish",
+        "address": "V4X8+353",
+        "phone": "+963 43 560 020",
+        "lat": 34.8976351,
+        "lng": 36.1154294,
+        "map_url": "https://www.google.com/maps?q=34.8976351,36.1154294"
+    },
+    {
+        "name": "صيدلية رنا عثمان",
+        "city": "Duraykish",
+        "address": "V4WP+QCJ",
+        "phone": "+963 43 563 945",
+        "lat": 34.8969534,
+        "lng": 36.1360141,
+        "map_url": "https://www.google.com/maps?q=34.8969534,36.1360141"
+    },
+    {
+        "name": "الرضا",
+        "city": "Duraykish",
+        "address": "V4WQ+24J, طريق درسة الثورة، الدريكيش،،",
+        "phone": "+963 43 568 224",
+        "lat": 34.8950802,
+        "lng": 36.1377598,
+        "map_url": "https://www.google.com/maps?q=34.8950802,36.1377598"
+    },
+    {
+        "name": "صيدلية ميس حسن",
+        "city": "Duraykish",
+        "address": "V4X9+2GG",
+        "phone": "+963 43 567 810",
+        "lat": 34.8975748,
+        "lng": 36.1187304,
+        "map_url": "https://www.google.com/maps?q=34.8975748,36.1187304"
+    },
+    {
+        "name": "ساميا سليمان",
+        "city": "Duraykish",
+        "address": "V4VH+Q6G",
+        "phone": "+963 43 562 333",
+        "lat": 34.8944448,
+        "lng": 36.1280794,
+        "map_url": "https://www.google.com/maps?q=34.8944448,36.1280794"
+    },
+    {
+        "name": "صيدلية الملاك",
+        "city": "Duraykish",
+        "address": "V4WX+CH6",
+        "phone": "غير متوفر",
+        "lat": 34.8961065,
+        "lng": 36.148902,
+        "map_url": "https://www.google.com/maps?q=34.8961065,36.148902"
+    },
+    {
+        "name": "Hassan Abdulrahman Pharmacy",
+        "city": "Duraykish",
+        "address": "V4WG+FV6، طريق ضهر المقلع",
+        "phone": "+963 43 561 865",
+        "lat": 34.8961603,
+        "lng": 36.1271304,
+        "map_url": "https://www.google.com/maps?q=34.8961603,36.1271304"
+    },
+    {
+        "name": "صيدلية أمارة",
+        "city": "Duraykish",
+        "address": "V4VP+JC8",
+        "phone": "غير متوفر",
+        "lat": 34.8939496,
+        "lng": 36.1359819,
+        "map_url": "https://www.google.com/maps?q=34.8939496,36.1359819"
+    },
+    {
+        "name": "صيدليه هديل",
+        "city": "Duraykish",
+        "address": "V3VQ+HC7",
+        "phone": "غير متوفر",
+        "lat": 34.8939123,
+        "lng": 36.0885543,
+        "map_url": "https://www.google.com/maps?q=34.8939123,36.0885543"
+    },
+    {
+        "name": "صيدلية دار الدواء",
+        "city": "Duraykish",
+        "address": "30 شارع البازار",
+        "phone": "+963 946 463 868",
+        "lat": 34.8934481,
+        "lng": 36.1263654,
+        "map_url": "https://www.google.com/maps?q=34.8934481,36.1263654"
+    },
+    {
+        "name": "لجين",
+        "city": "Duraykish",
+        "address": "42 شارع الشيخ صالح العلي",
+        "phone": "غير متوفر",
+        "lat": 34.8953219,
+        "lng": 36.1273381,
+        "map_url": "https://www.google.com/maps?q=34.8953219,36.1273381"
+    },
+    {
+        "name": "صيدلية العلاء",
+        "city": "Duraykish",
+        "address": "V4XP+738، طريق الشيخ منصور - خالد ابن الوليد",
+        "phone": "+963 935 181 323",
+        "lat": 34.89815129999999,
+        "lng": 36.1353439,
+        "map_url": "https://www.google.com/maps?q=34.89815129999999,36.1353439"
+    },
+    {
+        "name": "الصيدلية المركزية",
+        "city": "Tartus‎",
+        "address": "VVHV+4JF",
+        "phone": "غير متوفر",
+        "lat": 34.8778071,
+        "lng": 35.8940513,
+        "map_url": "https://www.google.com/maps?q=34.8778071,35.8940513"
+    },
+    {
+        "name": "صيدلية يارا حمدان",
+        "city": "Tartus‎",
+        "address": "VVXX+3FV",
+        "phone": "غير متوفر",
+        "lat": 34.8977314,
+        "lng": 35.898683,
+        "map_url": "https://www.google.com/maps?q=34.8977314,35.898683"
+    },
+    {
+        "name": "صيدلية الدواء و الجمال",
+        "city": "Tartus‎",
+        "address": "VVWW+W9J",
+        "phone": "غير متوفر",
+        "lat": 34.89721,
+        "lng": 35.8958017,
+        "map_url": "https://www.google.com/maps?q=34.89721,35.8958017"
+    },
+    {
+        "name": "صيدلية فايزر",
+        "city": "Tartus‎",
+        "address": "VVQM+93W",
+        "phone": "غير متوفر",
+        "lat": 34.8883606,
+        "lng": 35.8826425,
+        "map_url": "https://www.google.com/maps?q=34.8883606,35.8826425"
+    },
+    {
+        "name": "صيدلية الخطيب",
+        "city": "Tartus‎",
+        "address": "VVWP+9MC وادي الميس",
+        "phone": "غير متوفر",
+        "lat": 34.8959276,
+        "lng": 35.8866517,
+        "map_url": "https://www.google.com/maps?q=34.8959276,35.8866517"
+    },
+    {
+        "name": "صيدلية لمى",
+        "city": "Tartus‎",
+        "address": "VVMW+QVW",
+        "phone": "غير متوفر",
+        "lat": 34.8844781,
+        "lng": 35.8972079,
+        "map_url": "https://www.google.com/maps?q=34.8844781,35.8972079"
+    },
+    {
+        "name": "صيدلية لينا فارما",
+        "city": "Tartus‎",
+        "address": "VVWM+HFP",
+        "phone": "غير متوفر",
+        "lat": 34.8964559,
+        "lng": 35.8837098,
+        "map_url": "https://www.google.com/maps?q=34.8964559,35.8837098"
+    },
+    {
+        "name": "صيدلية حياة - Hayat Pharamcy",
+        "city": "Tartus‎",
+        "address": "VVXG+77H, Almeena Street",
+        "phone": "غير متوفر",
+        "lat": 34.8981785,
+        "lng": 35.8757418,
+        "map_url": "https://www.google.com/maps?q=34.8981785,35.8757418"
+    },
+    {
+        "name": "صيدلية سميا حسن",
+        "city": "Tartus‎",
+        "address": "WV2G+6CR, Almeena Street",
+        "phone": "غير متوفر",
+        "lat": 34.900734,
+        "lng": 35.8760699,
+        "map_url": "https://www.google.com/maps?q=34.900734,35.8760699"
+    },
+    {
+        "name": "صيدلية السلامة",
+        "city": "Tartus‎",
+        "address": "VVPM+26J",
+        "phone": "غير متوفر",
+        "lat": 34.8850929,
+        "lng": 35.8830136,
+        "map_url": "https://www.google.com/maps?q=34.8850929,35.8830136"
+    },
+    {
+        "name": "صيدلية مريم",
+        "city": "Tartus‎",
+        "address": "VVRW+P28, Unnamed Road",
+        "phone": "غير متوفر",
+        "lat": 34.8918223,
+        "lng": 35.8950735,
+        "map_url": "https://www.google.com/maps?q=34.8918223,35.8950735"
+    },
+    {
+        "name": "صيدلية حجار",
+        "city": "Tartus‎",
+        "address": "VVWP+9MC أمام تكسي ناصر",
+        "phone": "غير متوفر",
+        "lat": 34.8959276,
+        "lng": 35.8866517,
+        "map_url": "https://www.google.com/maps?q=34.8959276,35.8866517"
+    },
+    {
+        "name": "صيدليه لميس علي",
+        "city": "Tartus‎",
+        "address": "VVJM+6XX, Al-Thawra Ave",
+        "phone": "غير متوفر",
+        "lat": 34.8805989,
+        "lng": 35.8849469,
+        "map_url": "https://www.google.com/maps?q=34.8805989,35.8849469"
+    },
+    {
+        "name": "صيدلية إلهام حسامو",
+        "city": "Tartus‎",
+        "address": "VVQJ+3W5",
+        "phone": "غير متوفر",
+        "lat": 34.8876724,
+        "lng": 35.8822846,
+        "map_url": "https://www.google.com/maps?q=34.8876724,35.8822846"
+    },
+    {
+        "name": "صيدلية سي فارما",
+        "city": "Tartus‎",
+        "address": "جانب زنبركجي, طرطوس المشبكة, شارع الدهب",
+        "phone": "غير متوفر",
+        "lat": 34.8859481,
+        "lng": 35.8918313,
+        "map_url": "https://www.google.com/maps?q=34.8859481,35.8918313"
+    },
+    {
+        "name": "صيدلية يارا تفاحة",
+        "city": "Tartus‎",
+        "address": "VVHP+X83",
+        "phone": "+963 997 014 906",
+        "lat": 34.8798761,
+        "lng": 35.8858068,
+        "map_url": "https://www.google.com/maps?q=34.8798761,35.8858068"
+    },
+    {
+        "name": "صيدلية هبة النور باكير",
+        "city": "Tartus‎",
+        "address": "WV2J+HFX",
+        "phone": "غير متوفر",
+        "lat": 34.9014944,
+        "lng": 35.8812417,
+        "map_url": "https://www.google.com/maps?q=34.9014944,35.8812417"
+    },
+    {
+        "name": "صيدلية محسن بلال",
+        "city": "Tartus‎",
+        "address": "VVVQ+8PF",
+        "phone": "+963 932 622 120",
+        "lat": 34.8934745,
+        "lng": 35.8893416,
+        "map_url": "https://www.google.com/maps?q=34.8934745,35.8893416"
+    },
+    {
+        "name": "صيدلية الخالد",
+        "city": "Tartus‎",
+        "address": "VVXX+F7C الفقاسة مشروع البلدية بعد دوار الفندارة",
+        "phone": "غير متوفر",
+        "lat": 34.8987017,
+        "lng": 35.8981553,
+        "map_url": "https://www.google.com/maps?q=34.8987017,35.8981553"
+    },
+    {
+        "name": "صيدلية روعة بدور",
+        "city": "Tartus‎",
+        "address": "VW73+WMP",
+        "phone": "غير متوفر",
+        "lat": 34.8648361,
+        "lng": 35.904189,
+        "map_url": "https://www.google.com/maps?q=34.8648361,35.904189"
+    },
+    {
+        "name": "صيدلية رنا جافي",
+        "city": "Tartus‎",
+        "address": "VVVV+846",
+        "phone": "غير متوفر",
+        "lat": 34.8932972,
+        "lng": 35.8927711,
+        "map_url": "https://www.google.com/maps?q=34.8932972,35.8927711"
+    },
+    {
+        "name": "صيدلية القصور",
+        "city": "Tartus‎",
+        "address": "WW33+492 القصور شمال مديرية الكهرباء",
+        "phone": "+963 984 367 546",
+        "lat": 34.9027673,
+        "lng": 35.9033793,
+        "map_url": "https://www.google.com/maps?q=34.9027673,35.9033793"
+    },
+    {
+        "name": "Yemen pharmacy",
+        "city": "Tartus‎",
+        "address": "VVWM+V6X",
+        "phone": "غير متوفر",
+        "lat": 34.8972341,
+        "lng": 35.8831227,
+        "map_url": "https://www.google.com/maps?q=34.8972341,35.8831227"
+    },
+    {
+        "name": "صيدلية لانا قرفول",
+        "city": "Tartus‎",
+        "address": "VVJP+9W7, Al-Thawra Ave",
+        "phone": "غير متوفر",
+        "lat": 34.8809249,
+        "lng": 35.8872987,
+        "map_url": "https://www.google.com/maps?q=34.8809249,35.8872987"
+    },
+    {
+        "name": "صيدلية سونا",
+        "city": "Tartus‎",
+        "address": "VVXV+W62",
+        "phone": "+963 933 897 871",
+        "lat": 34.8997654,
+        "lng": 35.8930146,
+        "map_url": "https://www.google.com/maps?q=34.8997654,35.8930146"
+    },
+    {
+        "name": "صيدلية نوال",
+        "city": "Tartus‎",
+        "address": "WV2R+JXV",
+        "phone": "غير متوفر",
+        "lat": 34.9022561,
+        "lng": 35.8917992,
+        "map_url": "https://www.google.com/maps?q=34.9022561,35.8917992"
+    },
+    {
+        "name": "صيدليه دانيه",
+        "city": "Tartus‎",
+        "address": "WV2J+QWC, Al-Thawra Ave",
+        "phone": "غير متوفر",
+        "lat": 34.9019674,
+        "lng": 35.8820924,
+        "map_url": "https://www.google.com/maps?q=34.9019674,35.8820924"
+    },
+    {
+        "name": "صيدلية الرفاه",
+        "city": "Tartus‎",
+        "address": "VVWG+9QG صيدلية الرفاه",
+        "phone": "غير متوفر",
+        "lat": 34.8960053,
+        "lng": 35.8769595,
+        "map_url": "https://www.google.com/maps?q=34.8960053,35.8769595"
+    },
+    {
+        "name": "صيدلية اسراء خليل",
+        "city": "Tartus‎",
+        "address": "VVXH+645",
+        "phone": "غير متوفر",
+        "lat": 34.8976687,
+        "lng": 35.8781977,
+        "map_url": "https://www.google.com/maps?q=34.8976687,35.8781977"
+    },
+    {
+        "name": "صيدلية فارس",
+        "city": "Tartus‎",
+        "address": "VVVR+CHX",
+        "phone": "غير متوفر",
+        "lat": 34.8936016,
+        "lng": 35.8914757,
+        "map_url": "https://www.google.com/maps?q=34.8936016,35.8914757"
+    },
+    {
+        "name": "صيدلية كارلا",
+        "city": "Tartus‎",
+        "address": "VVPQ+4GJ",
+        "phone": "غير متوفر",
+        "lat": 34.8853407,
+        "lng": 35.888763,
+        "map_url": "https://www.google.com/maps?q=34.8853407,35.888763"
+    },
+    {
+        "name": "صيدلية عامر حيدر",
+        "city": "Tartus‎",
+        "address": "VVWH+FC5",
+        "phone": "غير متوفر",
+        "lat": 34.8961361,
+        "lng": 35.8786117,
+        "map_url": "https://www.google.com/maps?q=34.8961361,35.8786117"
+    },
+    {
+        "name": "حياة فارما",
+        "city": "Tartus‎",
+        "address": "VVWP+H5G",
+        "phone": "غير متوفر",
+        "lat": 34.8964104,
+        "lng": 35.8854534,
+        "map_url": "https://www.google.com/maps?q=34.8964104,35.8854534"
+    },
+    {
+        "name": "صيدلية صبا",
+        "city": "Tartus‎",
+        "address": "VVJP+QRM, Al-Thawra Ave",
+        "phone": "غير متوفر",
+        "lat": 34.8820292,
+        "lng": 35.8870701,
+        "map_url": "https://www.google.com/maps?q=34.8820292,35.8870701"
+    },
+    {
+        "name": "صيدلية ميرا",
+        "city": "Tartus‎",
+        "address": "WV2J+F52, Al-Thawra Ave",
+        "phone": "غير متوفر",
+        "lat": 34.9009291,
+        "lng": 35.8800009,
+        "map_url": "https://www.google.com/maps?q=34.9009291,35.8800009"
+    },
+    {
+        "name": "صيدلية هيا فارما",
+        "city": "Tartus‎",
+        "address": "VVVP+RX8, 6 October",
+        "phone": "غير متوفر",
+        "lat": 34.8945364,
+        "lng": 35.8874653,
+        "map_url": "https://www.google.com/maps?q=34.8945364,35.8874653"
+    },
+    {
+        "name": "صيدلية روفيلا يوسف سلمان",
+        "city": "Tartus‎",
+        "address": "VVHR+7XG",
+        "phone": "غير متوفر",
+        "lat": 34.87814,
+        "lng": 35.892562,
+        "map_url": "https://www.google.com/maps?q=34.87814,35.892562"
+    },
+    {
+        "name": "صيدلية جولي",
+        "city": "Tartus‎",
+        "address": "VVHM+9HM",
+        "phone": "غير متوفر",
+        "lat": 34.8784724,
+        "lng": 35.8839137,
+        "map_url": "https://www.google.com/maps?q=34.8784724,35.8839137"
+    },
+    {
+        "name": "صيدلية عبير مصطفى",
+        "city": "Tartus‎",
+        "address": "VVXX+H6F",
+        "phone": "غير متوفر",
+        "lat": 34.8989289,
+        "lng": 35.8980575,
+        "map_url": "https://www.google.com/maps?q=34.8989289,35.8980575"
+    },
+    {
+        "name": "صيدلية العريض",
+        "city": "Tartus‎",
+        "address": "VVJM+V38, شارع العريض",
+        "phone": "غير متوفر",
+        "lat": 34.8821449,
+        "lng": 35.882729,
+        "map_url": "https://www.google.com/maps?q=34.8821449,35.882729"
+    },
+    {
+        "name": "صيدلية السكن",
+        "city": "Tartus‎",
+        "address": "WV5V+8WP",
+        "phone": "+963 935 260 929",
+        "lat": 34.9083394,
+        "lng": 35.894815,
+        "map_url": "https://www.google.com/maps?q=34.9083394,35.894815"
+    },
+    {
+        "name": "صيدلية منى ( Mouna pharmacy)",
+        "city": "Tartus‎",
+        "address": "VVXP+8PG Mar elias",
+        "phone": "غير متوفر",
+        "lat": 34.8983031,
+        "lng": 35.8868341,
+        "map_url": "https://www.google.com/maps?q=34.8983031,35.8868341"
+    },
+    {
+        "name": "Pharmacy and guide.",
+        "city": "Tartus‎",
+        "address": "VVVQ+J5X",
+        "phone": "غير متوفر",
+        "lat": 34.8941199,
+        "lng": 35.887998,
+        "map_url": "https://www.google.com/maps?q=34.8941199,35.887998"
+    },
+    {
+        "name": "صيدلية لونا عدبا",
+        "city": "Tartus‎",
+        "address": "VVQM+GX5، طرطوس المشبكة العليا بجانب ازهار حسان مقابل اليونسيف",
+        "phone": "+963 43 327 827",
+        "lat": 34.8887566,
+        "lng": 35.8849899,
+        "map_url": "https://www.google.com/maps?q=34.8887566,35.8849899"
+    },
+    {
+        "name": "صيدلية السقا",
+        "city": "Tartus‎",
+        "address": "VVQH+Q6F",
+        "phone": "غير متوفر",
+        "lat": 34.8894764,
+        "lng": 35.8780349,
+        "map_url": "https://www.google.com/maps?q=34.8894764,35.8780349"
+    },
+    {
+        "name": "صيدلية صبا وقاف",
+        "city": "Tartus‎",
+        "address": "WV2W+Q5V",
+        "phone": "غير متوفر",
+        "lat": 34.901978,
+        "lng": 35.8954242,
+        "map_url": "https://www.google.com/maps?q=34.901978,35.8954242"
+    },
+    {
+        "name": "Albasheer Pharmacy",
+        "city": "Tartus‎",
+        "address": "VVXJ+X89, Al-Thawra Ave",
+        "phone": "غير متوفر",
+        "lat": 34.8999228,
+        "lng": 35.8808582,
+        "map_url": "https://www.google.com/maps?q=34.8999228,35.8808582"
+    },
+    {
+        "name": "صيدلية ريم",
+        "city": "Tartus‎",
+        "address": "VWJ2+87V",
+        "phone": "غير متوفر",
+        "lat": 34.8806231,
+        "lng": 35.9007793,
+        "map_url": "https://www.google.com/maps?q=34.8806231,35.9007793"
+    },
+    {
+        "name": "صيدلية الثريا",
+        "city": "Tartus‎",
+        "address": "VVXJ+62G",
+        "phone": "+963 311950",
+        "lat": 34.8980501,
+        "lng": 35.8800858,
+        "map_url": "https://www.google.com/maps?q=34.8980501,35.8800858"
+    },
+    {
+        "name": "صيدلية الرازي",
+        "city": "Tartus‎",
+        "address": "VVHM+WQ9",
+        "phone": "غير متوفر",
+        "lat": 34.8797782,
+        "lng": 35.8844737,
+        "map_url": "https://www.google.com/maps?q=34.8797782,35.8844737"
+    },
+    {
+        "name": "صيدلية الفيحاء",
+        "city": "Tartus‎",
+        "address": "VVWG+XHW, Almeena Street",
+        "phone": "+963 933 900 796",
+        "lat": 34.8974858,
+        "lng": 35.8764476,
+        "map_url": "https://www.google.com/maps?q=34.8974858,35.8764476"
+    },
+    {
+        "name": "Hilal Sabra pharmacy",
+        "city": "Tartus‎",
+        "address": "WV2G+38C, Almeena Street",
+        "phone": "+963 43 323 697",
+        "lat": 34.900187,
+        "lng": 35.8757794,
+        "map_url": "https://www.google.com/maps?q=34.900187,35.8757794"
+    },
+    {
+        "name": "صيدلية علا نزيه صالح",
+        "city": "Tartus‎",
+        "address": "VVWP+9MC",
+        "phone": "غير متوفر",
+        "lat": 34.8959276,
+        "lng": 35.8866517,
+        "map_url": "https://www.google.com/maps?q=34.8959276,35.8866517"
+    },
+    {
+        "name": "صيدلية مالك",
+        "city": "Tartus‎",
+        "address": "VVGV+2F6, 6 October",
+        "phone": "غير متوفر",
+        "lat": 34.8751867,
+        "lng": 35.893488,
+        "map_url": "https://www.google.com/maps?q=34.8751867,35.893488"
+    },
+    {
+        "name": "صيدلية منى علي منصور",
+        "city": "Tartus‎",
+        "address": "VVHV+579 الغمقة",
+        "phone": "غير متوفر",
+        "lat": 34.8777037,
+        "lng": 35.8931011,
+        "map_url": "https://www.google.com/maps?q=34.8777037,35.8931011"
+    },
+    {
+        "name": "صيدلية حلا ناصيف",
+        "city": "Tartus‎",
+        "address": "VVGP+357",
+        "phone": "غير متوفر",
+        "lat": 34.8751335,
+        "lng": 35.8853923,
+        "map_url": "https://www.google.com/maps?q=34.8751335,35.8853923"
+    },
+    {
+        "name": "صيدلية رامي يوسف",
+        "city": "Tartus‎",
+        "address": "VVWW+QRJ, Unnamed Road",
+        "phone": "غير متوفر",
+        "lat": 34.8969587,
+        "lng": 35.8970051,
+        "map_url": "https://www.google.com/maps?q=34.8969587,35.8970051"
+    },
+    {
+        "name": "صيدلية جهان صالح",
+        "city": "Tartus‎",
+        "address": "VVQX+JJ5",
+        "phone": "غير متوفر",
+        "lat": 34.8890062,
+        "lng": 35.8991153,
+        "map_url": "https://www.google.com/maps?q=34.8890062,35.8991153"
+    },
+    {
+        "name": "صيدلية حسام",
+        "city": "Tartus‎",
+        "address": "VVJP+3RJ, Al-Thawra Ave",
+        "phone": "غير متوفر",
+        "lat": 34.8802247,
+        "lng": 35.887007,
+        "map_url": "https://www.google.com/maps?q=34.8802247,35.887007"
+    },
+    {
+        "name": "صيدلية نهى حسين",
+        "city": "Tartus‎",
+        "address": "طرطوس، حديقة 6 تشرين",
+        "phone": "+963 43 223 327",
+        "lat": 34.893773,
+        "lng": 35.894081,
+        "map_url": "https://www.google.com/maps?q=34.893773,35.894081"
+    },
+    {
+        "name": "صيدلية مي عدنان العمشة",
+        "city": "Tartus‎",
+        "address": "VVWR+25F",
+        "phone": "غير متوفر",
+        "lat": 34.8950665,
+        "lng": 35.8904129,
+        "map_url": "https://www.google.com/maps?q=34.8950665,35.8904129"
+    },
+    {
+        "name": "صيدلية هبة النور باكير",
+        "city": "Tartus‎",
+        "address": "WV2J+JFC",
+        "phone": "+963 941 403 003",
+        "lat": 34.9014873,
+        "lng": 35.88124,
+        "map_url": "https://www.google.com/maps?q=34.9014873,35.88124"
+    },
+    {
+        "name": "صيدلية المصطفى",
+        "city": "Tartus‎",
+        "address": "VVXH+VJ6",
+        "phone": "+963 932 765 546",
+        "lat": 34.8996718,
+        "lng": 35.8790238,
+        "map_url": "https://www.google.com/maps?q=34.8996718,35.8790238"
+    },
+    {
+        "name": "صيدلية ميساء ريشة",
+        "city": "Tartus‎",
+        "address": "VVPM+H5M",
+        "phone": "غير متوفر",
+        "lat": 34.8864512,
+        "lng": 35.8829086,
+        "map_url": "https://www.google.com/maps?q=34.8864512,35.8829086"
+    },
+    {
+        "name": "صيدلية الانشاءات",
+        "city": "Tartus‎",
+        "address": "WV2V+MPV، Unnamed Road",
+        "phone": "غير متوفر",
+        "lat": 34.9017345,
+        "lng": 35.8943051,
+        "map_url": "https://www.google.com/maps?q=34.9017345,35.8943051"
+    },
+    {
+        "name": "صيدلية ميس بدران",
+        "city": "Tartus‎",
+        "address": "VVCQ+J78",
+        "phone": "غير متوفر",
+        "lat": 34.8715462,
+        "lng": 35.8881891,
+        "map_url": "https://www.google.com/maps?q=34.8715462,35.8881891"
+    },
+    {
+        "name": "صيدلية الدكتور بشار عبود",
+        "city": "Tartus‎",
+        "address": "VV8V+5W3 وادي الشاطر، سوريا",
+        "phone": "غير متوفر",
+        "lat": 34.8653824,
+        "lng": 35.8947969,
+        "map_url": "https://www.google.com/maps?q=34.8653824,35.8947969"
+    },
+    {
+        "name": "صيدلية سناء ديوب",
+        "city": "Tartus‎",
+        "address": "VVWR+P8Q",
+        "phone": "+963 936 711 879",
+        "lat": 34.8968063,
+        "lng": 35.890722,
+        "map_url": "https://www.google.com/maps?q=34.8968063,35.890722"
+    },
+    {
+        "name": "Alhara Pharmacy",
+        "city": "Tartus‎",
+        "address": "VVQM+M4M",
+        "phone": "غير متوفر",
+        "lat": 34.89584079999999,
+        "lng": 35.8813094,
+        "map_url": "https://www.google.com/maps?q=34.89584079999999,35.8813094"
+    },
+    {
+        "name": "صيدلية الشيخ",
+        "city": "Tartus‎",
+        "address": "VVGQ+X5R",
+        "phone": "غير متوفر",
+        "lat": 34.877476,
+        "lng": 35.8879,
+        "map_url": "https://www.google.com/maps?q=34.877476,35.8879"
+    },
+    {
+        "name": "الصيدلية العمالية",
+        "city": "Tartus‎",
+        "address": "VVPJ+XV4, Unnamed Road",
+        "phone": "غير متوفر",
+        "lat": 34.887322,
+        "lng": 35.8820836,
+        "map_url": "https://www.google.com/maps?q=34.887322,35.8820836"
+    },
+    {
+        "name": "صيدلية راما احمد",
+        "city": "Tartus‎",
+        "address": "VVXV+3C2",
+        "phone": "+963 991 252 310",
+        "lat": 34.8976353,
+        "lng": 35.8935248,
+        "map_url": "https://www.google.com/maps?q=34.8976353,35.8935248"
+    },
+    {
+        "name": "صيدلية ديما علي حمدان",
+        "city": "Tartus‎",
+        "address": "VVHR+MW2 خلف كازية المدينة جانب مركز د.يوسف الحسين للعقم و الاخصاب",
+        "phone": "غير متوفر",
+        "lat": 34.8791264,
+        "lng": 35.892265,
+        "map_url": "https://www.google.com/maps?q=34.8791264,35.892265"
+    },
+    {
+        "name": "صيدلية أحلام معنا",
+        "city": "Tartus‎",
+        "address": "VVRQ+23C",
+        "phone": "+963 985 072 013",
+        "lat": 34.8900711,
+        "lng": 35.8876322,
+        "map_url": "https://www.google.com/maps?q=34.8900711,35.8876322"
+    },
+    {
+        "name": "صيدلية الغدير",
+        "city": "Tartus‎",
+        "address": "VVMQ+8QF",
+        "phone": "غير متوفر",
+        "lat": 34.8833232,
+        "lng": 35.8894213,
+        "map_url": "https://www.google.com/maps?q=34.8833232,35.8894213"
+    },
+    {
+        "name": "صيدلية ريم عبود",
+        "city": "Tartus‎",
+        "address": "VVHP+F8H",
+        "phone": "+963 43 371 411",
+        "lat": 34.8786851,
+        "lng": 35.8858456,
+        "map_url": "https://www.google.com/maps?q=34.8786851,35.8858456"
+    },
+    {
+        "name": "Manar Shash Pharmacy",
+        "city": "Tartus‎",
+        "address": "VVQW+9C5، Unnamed Road",
+        "phone": "+963 43 213 573",
+        "lat": 34.8883777,
+        "lng": 35.8961222,
+        "map_url": "https://www.google.com/maps?q=34.8883777,35.8961222"
+    },
+    {
+        "name": "صيدلية يارا",
+        "city": "Tartus‎",
+        "address": "WW58+2XV",
+        "phone": "غير متوفر",
+        "lat": 34.9076141,
+        "lng": 35.9173954,
+        "map_url": "https://www.google.com/maps?q=34.9076141,35.9173954"
+    },
+    {
+        "name": "صيدلية هبة",
+        "city": "Tartus‎",
+        "address": "VVPM+GF5, Al-Thawra Ave",
+        "phone": "غير متوفر",
+        "lat": 34.8862521,
+        "lng": 35.88375,
+        "map_url": "https://www.google.com/maps?q=34.8862521,35.88375"
+    },
+    {
+        "name": "Moalla Pharmacy",
+        "city": "Tartus‎",
+        "address": "VVQJ+V7J, al-moshabkeh",
+        "phone": "+963 43 221 344",
+        "lat": 34.8897104,
+        "lng": 35.8806556,
+        "map_url": "https://www.google.com/maps?q=34.8897104,35.8806556"
+    },
+    {
+        "name": "صيدلية أريج يوسف",
+        "city": "Tartus‎",
+        "address": "VVRM+95P",
+        "phone": "+963 944 316 704",
+        "lat": 34.8909659,
+        "lng": 35.8829547,
+        "map_url": "https://www.google.com/maps?q=34.8909659,35.8829547"
+    },
+    {
+        "name": "صيدلية نجوى عيسى",
+        "city": "Tartus‎",
+        "address": "VVRJ+439، Unnamed Road",
+        "phone": "غير متوفر",
+        "lat": 34.890279,
+        "lng": 35.8802362,
+        "map_url": "https://www.google.com/maps?q=34.890279,35.8802362"
+    },
+    {
+        "name": "صيدلية الدكتور علي حسن",
+        "city": "Tartus‎",
+        "address": "6 تشرين، طرطوس،",
+        "phone": "+963 933 862 793",
+        "lat": 34.8814751,
+        "lng": 35.8919585,
+        "map_url": "https://www.google.com/maps?q=34.8814751,35.8919585"
+    },
+    {
+        "name": "صيدلية راما",
+        "city": "Tartus‎",
+        "address": "VVQQ+P35",
+        "phone": "غير متوفر",
+        "lat": 34.889256,
+        "lng": 35.8877241,
+        "map_url": "https://www.google.com/maps?q=34.889256,35.8877241"
+    },
+    {
+        "name": "صيدلية عهد",
+        "city": "Tartus‎",
+        "address": "VVMX+P6V",
+        "phone": "غير متوفر",
+        "lat": 34.884451,
+        "lng": 35.8978811,
+        "map_url": "https://www.google.com/maps?q=34.884451,35.8978811"
+    },
+    {
+        "name": "صيدلية العزيزة",
+        "city": "Tartus‎",
+        "address": "جانب المركز الثقافي، مقابل الحديقة المركزية - جانب مديرية الصحة",
+        "phone": "+963 937 980 214",
+        "lat": 34.8936082,
+        "lng": 35.8830495,
+        "map_url": "https://www.google.com/maps?q=34.8936082,35.8830495"
+    },
+    {
+        "name": "صيدلية فرح قدور",
+        "city": "Tartus‎",
+        "address": "VVMJ+VRC",
+        "phone": "غير متوفر",
+        "lat": 34.8846774,
+        "lng": 35.8820199,
+        "map_url": "https://www.google.com/maps?q=34.8846774,35.8820199"
+    },
+    {
+        "name": "صيدلية قيس احمد غانم",
+        "city": "Tartus‎",
+        "address": "VVWR+VGQ",
+        "phone": "غير متوفر",
+        "lat": 34.8972007,
+        "lng": 35.891368,
+        "map_url": "https://www.google.com/maps?q=34.8972007,35.891368"
+    },
+    {
+        "name": "Taghreed Mualla Pharmacy",
+        "city": "Tartus‎",
+        "address": "VVPR+238",
+        "phone": "+963 43 326 322",
+        "lat": 34.8850296,
+        "lng": 35.8901959,
+        "map_url": "https://www.google.com/maps?q=34.8850296,35.8901959"
+    },
+    {
+        "name": "Razan Pharmacy",
+        "city": "Tartus‎",
+        "address": "VVWM+9GQ, Al-Thawra Ave",
+        "phone": "+963 43 323 309",
+        "lat": 34.8959527,
+        "lng": 35.8838711,
+        "map_url": "https://www.google.com/maps?q=34.8959527,35.8838711"
+    },
+    {
+        "name": "صيدلية فرح عدلا",
+        "city": "Tartus‎",
+        "address": "VVWP+9MC",
+        "phone": "غير متوفر",
+        "lat": 34.8959276,
+        "lng": 35.8866517,
+        "map_url": "https://www.google.com/maps?q=34.8959276,35.8866517"
+    },
+    {
+        "name": "صيدلية الثورة",
+        "city": "Tartus‎",
+        "address": "VVQJ+8W3, Al-Thawra Ave",
+        "phone": "غير متوفر",
+        "lat": 34.8882688,
+        "lng": 35.8822946,
+        "map_url": "https://www.google.com/maps?q=34.8882688,35.8822946"
+    },
+    {
+        "name": "صيدلية غنوة شعبان",
+        "city": "Tartus‎",
+        "address": "VVJP+V8X",
+        "phone": "غير متوفر",
+        "lat": 34.8822285,
+        "lng": 35.8858658,
+        "map_url": "https://www.google.com/maps?q=34.8822285,35.8858658"
+    },
+    {
+        "name": "صيدلية الحمرات",
+        "city": "Tartus‎",
+        "address": "VVQM+6H9",
+        "phone": "+963 43 322 295",
+        "lat": 34.8880493,
+        "lng": 35.8839837,
+        "map_url": "https://www.google.com/maps?q=34.8880493,35.8839837"
+    },
+    {
+        "name": "صيدلية لبانة",
+        "city": "Tartus‎",
+        "address": "VVVP+2HR",
+        "phone": "غير متوفر",
+        "lat": 34.8926137,
+        "lng": 35.8863815,
+        "map_url": "https://www.google.com/maps?q=34.8926137,35.8863815"
+    },
+    {
+        "name": "صيدلية ليلي",
+        "city": "Tartus‎",
+        "address": "كنيسة السيدة، طرطوس غرب المتحف شمال",
+        "phone": "+963 43 322 104",
+        "lat": 34.8915787,
+        "lng": 35.8776345,
+        "map_url": "https://www.google.com/maps?q=34.8915787,35.8776345"
+    },
+    {
+        "name": "صيدلية أريج محفوض",
+        "city": "Tartus‎",
+        "address": "VVHV+9P8",
+        "phone": "غير متوفر",
+        "lat": 34.8784128,
+        "lng": 35.8943168,
+        "map_url": "https://www.google.com/maps?q=34.8784128,35.8943168"
+    },
+    {
+        "name": "صيدلية ساميا عبود",
+        "city": "Tartus‎",
+        "address": "VVHR+3J5 الغمقة الشرقية",
+        "phone": "غير متوفر",
+        "lat": 34.8776385,
+        "lng": 35.8915991,
+        "map_url": "https://www.google.com/maps?q=34.8776385,35.8915991"
+    },
+    {
+        "name": "Alfajr pharmacy",
+        "city": "Tartus‎",
+        "address": "VVXW+9PM",
+        "phone": "غير متوفر",
+        "lat": 34.8984637,
+        "lng": 35.8968041,
+        "map_url": "https://www.google.com/maps?q=34.8984637,35.8968041"
+    },
+    {
+        "name": "صيدلية معتز حسام الدين",
+        "city": "Tartus‎",
+        "address": "VVGV+6JX, 6 October",
+        "phone": "غير متوفر",
+        "lat": 34.8757195,
+        "lng": 35.894005,
+        "map_url": "https://www.google.com/maps?q=34.8757195,35.894005"
+    },
+    {
+        "name": "صيدلية البركة",
+        "city": "Tartus‎",
+        "address": "VVWP+9MC",
+        "phone": "غير متوفر",
+        "lat": 34.8959276,
+        "lng": 35.8866517,
+        "map_url": "https://www.google.com/maps?q=34.8959276,35.8866517"
+    },
+    {
+        "name": "صيدلية مروة",
+        "city": "Tartus‎",
+        "address": "VVQJ+39Q",
+        "phone": "+963 998 257 295",
+        "lat": 34.8876443,
+        "lng": 35.8812137,
+        "map_url": "https://www.google.com/maps?q=34.8876443,35.8812137"
+    },
+    {
+        "name": "صيدلية علي حسين حسن",
+        "city": "Tartus‎",
+        "address": "VVXW+F4C",
+        "phone": "+963 940 664 446",
+        "lat": 34.8986806,
+        "lng": 35.895277,
+        "map_url": "https://www.google.com/maps?q=34.8986806,35.895277"
+    },
+    {
+        "name": "صيدلية المحبة",
+        "city": "Tartus‎",
+        "address": "VVPM+7JP, Al-Thawra Ave",
+        "phone": "غير متوفر",
+        "lat": 34.8857153,
+        "lng": 35.8840815,
+        "map_url": "https://www.google.com/maps?q=34.8857153,35.8840815"
+    },
+    {
+        "name": "صيدلية ليال رفول",
+        "city": "Tartus‎",
+        "address": "VVWV+QJP",
+        "phone": "غير متوفر",
+        "lat": 34.8969681,
+        "lng": 35.8940772,
+        "map_url": "https://www.google.com/maps?q=34.8969681,35.8940772"
+    },
+    {
+        "name": "Basel Hasan Pharmacy",
+        "city": "Tartus‎",
+        "address": "VVQQ+J54",
+        "phone": "+963 43 297 919",
+        "lat": 34.8888177,
+        "lng": 35.8877717,
+        "map_url": "https://www.google.com/maps?q=34.8888177,35.8877717"
+    },
+    {
+        "name": "صيدلية مرام حسن",
+        "city": "Tartus‎",
+        "address": "VVRJ+J6J, Al-Thawra Ave",
+        "phone": "غير متوفر",
+        "lat": 34.8915781,
+        "lng": 35.8805171,
+        "map_url": "https://www.google.com/maps?q=34.8915781,35.8805171"
+    },
+    {
+        "name": "صيدلية فرح بشير",
+        "city": "Tartus‎",
+        "address": "VVVH+F8P, Unnamed Road",
+        "phone": "+963 930 938 344",
+        "lat": 34.8937215,
+        "lng": 35.8783315,
+        "map_url": "https://www.google.com/maps?q=34.8937215,35.8783315"
+    },
+    {
+        "name": "JOY PHARMACY",
+        "city": "Tartus‎",
+        "address": "VVWG+7C9, Almeena Street",
+        "phone": "+963 997 518 299",
+        "lat": 34.8956745,
+        "lng": 35.8760967,
+        "map_url": "https://www.google.com/maps?q=34.8956745,35.8760967"
+    },
+    {
+        "name": "Farid Mansour Pharmacy",
+        "city": "Tartus‎",
+        "address": "VVRH+293",
+        "phone": "غير متوفر",
+        "lat": 34.8900128,
+        "lng": 35.8784352,
+        "map_url": "https://www.google.com/maps?q=34.8900128,35.8784352"
+    },
+    {
+        "name": "Noor pharma صيدلية نور",
+        "city": "Tartus‎",
+        "address": "VVXG+CJG",
+        "phone": "+963 43 232 236",
+        "lat": 34.8985545,
+        "lng": 35.8765796,
+        "map_url": "https://www.google.com/maps?q=34.8985545,35.8765796"
+    },
+    {
+        "name": "صيدلية بيسان",
+        "city": "Tartus‎",
+        "address": "VVPM+8FG, Al-Thawra Ave",
+        "phone": "غير متوفر",
+        "lat": 34.8858065,
+        "lng": 35.8837111,
+        "map_url": "https://www.google.com/maps?q=34.8858065,35.8837111"
+    },
+    {
+        "name": "صيدلية رند",
+        "city": "Tartus‎",
+        "address": "VVJP+CH9",
+        "phone": "غير متوفر",
+        "lat": 34.8810259,
+        "lng": 35.8864693,
+        "map_url": "https://www.google.com/maps?q=34.8810259,35.8864693"
+    },
+    {
+        "name": "صيدلية نغم محفوض",
+        "city": "Tartus‎",
+        "address": "VVRJ+2VW شارع الحلاقين مشبكة عليا",
+        "phone": "غير متوفر",
+        "lat": 34.8901104,
+        "lng": 35.8822048,
+        "map_url": "https://www.google.com/maps?q=34.8901104,35.8822048"
+    },
+    {
+        "name": "صيدلية الفقاسة",
+        "city": "الفقاسة",
+        "address": "VVXW+C98 جانب فروج النورس، طرطوس",
+        "phone": "غير متوفر",
+        "lat": 34.8985445,
+        "lng": 35.8959469,
+        "map_url": "https://www.google.com/maps?q=34.8985445,35.8959469"
+    },
+    {
+        "name": "صيدلية رلى الجنيدي",
+        "city": "Tartus‎",
+        "address": "VVJP+PCH",
+        "phone": "غير متوفر",
+        "lat": 34.8816634,
+        "lng": 35.8859709,
+        "map_url": "https://www.google.com/maps?q=34.8816634,35.8859709"
+    },
+    {
+        "name": "صيدلية أمينة",
+        "city": "Tartus‎",
+        "address": "VVXJ+QWP",
+        "phone": "غير متوفر",
+        "lat": 34.8996065,
+        "lng": 35.8824454,
+        "map_url": "https://www.google.com/maps?q=34.8996065,35.8824454"
+    },
+    {
+        "name": "صيدلية كنانة",
+        "city": "Tartus‎",
+        "address": "VVJR+M9M، جنوب مدرسة مراد عيزوقي, حي الغدير, طرطوس،",
+        "phone": "غير متوفر",
+        "lat": 34.8817307,
+        "lng": 35.8908055,
+        "map_url": "https://www.google.com/maps?q=34.8817307,35.8908055"
+    },
+    {
+        "name": "Jwana Baghdady Pharmacy",
+        "city": "Tartus‎",
+        "address": "VVVP+7MV",
+        "phone": "غير متوفر",
+        "lat": 34.8932331,
+        "lng": 35.8866584,
+        "map_url": "https://www.google.com/maps?q=34.8932331,35.8866584"
+    },
+    {
+        "name": "صيدلية السيد",
+        "city": "Tartus‎",
+        "address": "VVXG+Q2M، Unnamed Road",
+        "phone": "غير متوفر",
+        "lat": 34.899469,
+        "lng": 35.875036,
+        "map_url": "https://www.google.com/maps?q=34.899469,35.875036"
+    },
+    {
+        "name": "الصيدلية الزراعية",
+        "city": "Tartus‎",
+        "address": "VVPM+G98 شارع الثورة، طرطوس،",
+        "phone": "غير متوفر",
+        "lat": 34.8863017,
+        "lng": 35.8834287,
+        "map_url": "https://www.google.com/maps?q=34.8863017,35.8834287"
+    },
+    {
+        "name": "صيدلية سهام شتير",
+        "city": "Tartus‎",
+        "address": "VVXR+98V، Unnamed Road",
+        "phone": "غير متوفر",
+        "lat": 34.8984791,
+        "lng": 35.8908111,
+        "map_url": "https://www.google.com/maps?q=34.8984791,35.8908111"
+    },
+    {
+        "name": "صيدلية النسيم",
+        "city": "Tartus‎",
+        "address": "VVGP+26Q",
+        "phone": "غير متوفر",
+        "lat": 34.8750907,
+        "lng": 35.8855965,
+        "map_url": "https://www.google.com/maps?q=34.8750907,35.8855965"
+    },
+    {
+        "name": "صيدلية سيرين تلة",
+        "city": "Tartus‎",
+        "address": "VVRQ+2F6",
+        "phone": "غير متوفر",
+        "lat": 34.8900469,
+        "lng": 35.8886557,
+        "map_url": "https://www.google.com/maps?q=34.8900469,35.8886557"
+    },
+    {
+        "name": "صيدلية البرانية",
+        "city": "Tartus‎",
+        "address": "VVXG+JX9",
+        "phone": "غير متوفر",
+        "lat": 34.899042,
+        "lng": 35.8774732,
+        "map_url": "https://www.google.com/maps?q=34.899042,35.8774732"
+    },
+    {
+        "name": "صيدلية داليا زين",
+        "city": "Tartus‎",
+        "address": "VVWQ+292 حي الفاخورة",
+        "phone": "+43 2233 769",
+        "lat": 34.8950119,
+        "lng": 35.8883756,
+        "map_url": "https://www.google.com/maps?q=34.8950119,35.8883756"
+    },
+    {
+        "name": "صيدلية نهلا سليما",
+        "city": "Tartus‎",
+        "address": "6 تشرين، طرطوس،",
+        "phone": "غير متوفر",
+        "lat": 34.8927352,
+        "lng": 35.8870815,
+        "map_url": "https://www.google.com/maps?q=34.8927352,35.8870815"
+    },
+    {
+        "name": "صيدلية ديما اسكندر",
+        "city": "Tartus‎",
+        "address": "حلويات الضيافة، طرطوس، سوريا شارع الثورة شرق",
+        "phone": "غير متوفر",
+        "lat": 34.8826833,
+        "lng": 35.8866073,
+        "map_url": "https://www.google.com/maps?q=34.8826833,35.8866073"
+    },
+    {
+        "name": "صيدلية مانويلا",
+        "city": "Tartus‎",
+        "address": "VVPQ+HH2",
+        "phone": "غير متوفر",
+        "lat": 34.8863853,
+        "lng": 35.8888964,
+        "map_url": "https://www.google.com/maps?q=34.8863853,35.8888964"
+    },
+    {
+        "name": "صيدلية ألماس",
+        "city": "Tartus‎",
+        "address": "VVMR+3HF",
+        "phone": "+963 997 228 888",
+        "lat": 34.8827907,
+        "lng": 35.8913829,
+        "map_url": "https://www.google.com/maps?q=34.8827907,35.8913829"
+    },
+    {
+        "name": "صيدلية شهلا Shahla Pharmacy",
+        "city": "Tartus‎",
+        "address": "VVVX+PJJ",
+        "phone": "+963 228232",
+        "lat": 34.8943359,
+        "lng": 35.8990053,
+        "map_url": "https://www.google.com/maps?q=34.8943359,35.8990053"
+    },
+    {
+        "name": "صيدلية علا محمود",
+        "city": "Tartus‎",
+        "address": "VVJQ+53C, Al-Thawra Ave",
+        "phone": "غير متوفر",
+        "lat": 34.8804429,
+        "lng": 35.88764159999999,
+        "map_url": "https://www.google.com/maps?q=34.8804429,35.88764159999999"
+    },
+    {
+        "name": "صيدلية يارا صقر",
+        "city": "Tartus‎",
+        "address": "VVWP+9MC",
+        "phone": "+963 983 686 312",
+        "lat": 34.8959276,
+        "lng": 35.8866517,
+        "map_url": "https://www.google.com/maps?q=34.8959276,35.8866517"
+    },
+    {
+        "name": "صيدلية البشير",
+        "city": "Tartus‎",
+        "address": "VVXH+CH3 شارع البرانية",
+        "phone": "غير متوفر",
+        "lat": 34.8985161,
+        "lng": 35.8789186,
+        "map_url": "https://www.google.com/maps?q=34.8985161,35.8789186"
+    },
+    {
+        "name": "صيدلية ابتهاج علي",
+        "city": "Tartus‎",
+        "address": "VVXP+J9C",
+        "phone": "+963 43 213 733",
+        "lat": 34.8990719,
+        "lng": 35.88589899999999,
+        "map_url": "https://www.google.com/maps?q=34.8990719,35.88589899999999"
+    },
+    {
+        "name": "صيدلية رولا فهد",
+        "city": "Tartus‎",
+        "address": "VVPJ+4J4",
+        "phone": "+963 43 327 818",
+        "lat": 34.8851647,
+        "lng": 35.8816072,
+        "map_url": "https://www.google.com/maps?q=34.8851647,35.8816072"
+    },
+    {
+        "name": "صيدلية نور الهدى",
+        "city": "Tartus‎",
+        "address": "VVWR+R83",
+        "phone": "غير متوفر",
+        "lat": 34.8970176,
+        "lng": 35.8907928,
+        "map_url": "https://www.google.com/maps?q=34.8970176,35.8907928"
+    },
+    {
+        "name": "صيدلية قمر",
+        "city": "Tartus‎",
+        "address": "WV3W+CJ3",
+        "phone": "غير متوفر",
+        "lat": 34.9036917,
+        "lng": 35.8965846,
+        "map_url": "https://www.google.com/maps?q=34.9036917,35.8965846"
+    },
+    {
+        "name": "صيدلية زينب المحمد",
+        "city": "Tartus‎",
+        "address": "VVVM+PH6، Unnamed Road",
+        "phone": "غير متوفر",
+        "lat": 34.894285,
+        "lng": 35.8838786,
+        "map_url": "https://www.google.com/maps?q=34.894285,35.8838786"
+    },
+    {
+        "name": "صيدلية تهامة",
+        "city": "Tartus‎",
+        "address": "VVJP+FG2",
+        "phone": "+963 935 594 137",
+        "lat": 34.8811143,
+        "lng": 35.8862434,
+        "map_url": "https://www.google.com/maps?q=34.8811143,35.8862434"
+    },
+    {
+        "name": "Ghonwa pharmacy",
+        "city": "Tartus‎",
+        "address": "VVRM+2G4",
+        "phone": "+963 43 322 676",
+        "lat": 34.89000559999999,
+        "lng": 35.883825,
+        "map_url": "https://www.google.com/maps?q=34.89000559999999,35.883825"
+    },
+    {
+        "name": "صيدلية نرمين يونس Nermin pharmacy",
+        "city": "Tartus‎",
+        "address": "VVWR+XG3",
+        "phone": "+963 935 401 395",
+        "lat": 34.8976084,
+        "lng": 35.8913193,
+        "map_url": "https://www.google.com/maps?q=34.8976084,35.8913193"
+    },
+    {
+        "name": "صيدلية عمران",
+        "city": "Tartus‎",
+        "address": "VVRV+M26، Unnamed Road",
+        "phone": "+963 932 969 352",
+        "lat": 34.8916514,
+        "lng": 35.8925045,
+        "map_url": "https://www.google.com/maps?q=34.8916514,35.8925045"
+    },
+    {
+        "name": "صيدلية ساره عيسى سليمان",
+        "city": "Tartus‎",
+        "address": "VVXP+WQJ",
+        "phone": "غير متوفر",
+        "lat": 34.8998482,
+        "lng": 35.8868856,
+        "map_url": "https://www.google.com/maps?q=34.8998482,35.8868856"
+    },
+    {
+        "name": "صيدلية علا حيدر احمد",
+        "city": "Tartus‎",
+        "address": "VVWP+9MC",
+        "phone": "غير متوفر",
+        "lat": 34.8959276,
+        "lng": 35.8866517,
+        "map_url": "https://www.google.com/maps?q=34.8959276,35.8866517"
+    },
+    {
+        "name": "صيدلية عيسى فارما",
+        "city": "Tartus‎",
+        "address": "VVQV+MR6",
+        "phone": "غير متوفر",
+        "lat": 34.8891884,
+        "lng": 35.8943894,
+        "map_url": "https://www.google.com/maps?q=34.8891884,35.8943894"
+    },
+    {
+        "name": "صيدلية رهف",
+        "city": "Tartus‎",
+        "address": "VVPM+3JG, Al-Thawra Ave",
+        "phone": "غير متوفر",
+        "lat": 34.8851964,
+        "lng": 35.8840917,
+        "map_url": "https://www.google.com/maps?q=34.8851964,35.8840917"
+    },
+    {
+        "name": "صيدلية بيت الدواء",
+        "city": "Tartus‎",
+        "address": "VVXQ+XWQ",
+        "phone": "+963 992 367 174",
+        "lat": 34.8999513,
+        "lng": 35.8898704,
+        "map_url": "https://www.google.com/maps?q=34.8999513,35.8898704"
+    },
+    {
+        "name": "صيدلية مرح",
+        "city": "Tartus‎",
+        "address": "VVVX+R36، Unnamed Road",
+        "phone": "غير متوفر",
+        "lat": 34.8945333,
+        "lng": 35.8976503,
+        "map_url": "https://www.google.com/maps?q=34.8945333,35.8976503"
+    },
+    {
+        "name": "صيدلية ريم Reem pharmacy",
+        "city": "Tartus‎",
+        "address": "VVWW+V28, Unnamed Road",
+        "phone": "غير متوفر",
+        "lat": 34.8971696,
+        "lng": 35.8950793,
+        "map_url": "https://www.google.com/maps?q=34.8971696,35.8950793"
+    },
+    {
+        "name": "صيدلية رهف وسوف",
+        "city": "Tartus‎",
+        "address": "VVWW+7V3",
+        "phone": "غير متوفر",
+        "lat": 34.8961187,
+        "lng": 35.8974389,
+        "map_url": "https://www.google.com/maps?q=34.8961187,35.8974389"
+    },
+    {
+        "name": "Pharmacy reconcile",
+        "city": "Tartus‎",
+        "address": "VVWP+634",
+        "phone": "غير متوفر",
+        "lat": 34.8955246,
+        "lng": 35.8852003,
+        "map_url": "https://www.google.com/maps?q=34.8955246,35.8852003"
+    },
+    {
+        "name": "صيدلية مارغريتا",
+        "city": "Tartus‎",
+        "address": "VVMP+C9Q",
+        "phone": "+963 994 170 691",
+        "lat": 34.8835459,
+        "lng": 35.8863102,
+        "map_url": "https://www.google.com/maps?q=34.8835459,35.8863102"
+    },
+    {
+        "name": "صيدلية المها",
+        "city": "Tartus‎",
+        "address": "VVJQ+299",
+        "phone": "غير متوفر",
+        "lat": 34.8801673,
+        "lng": 35.88842,
+        "map_url": "https://www.google.com/maps?q=34.8801673,35.88842"
+    },
+    {
+        "name": "صيدلية عبير الخير",
+        "city": "Tartus‎",
+        "address": "2، طرطوس،",
+        "phone": "غير متوفر",
+        "lat": 34.8776715,
+        "lng": 35.8885843,
+        "map_url": "https://www.google.com/maps?q=34.8776715,35.8885843"
+    },
+    {
+        "name": "صيدلية ابتسام بطيخ",
+        "city": "Tartus‎",
+        "address": "البنك العربي، شارع الثورة، طرطوس، سوريا،خلف",
+        "phone": "غير متوفر",
+        "lat": 34.88475,
+        "lng": 35.8846059,
+        "map_url": "https://www.google.com/maps?q=34.88475,35.8846059"
+    },
+    {
+        "name": "صيدلية الصيدلانية ريم علي حسين",
+        "city": "Tartus‎",
+        "address": "VVWP+9MC، سوريا ، طرطوس ، بسورم،",
+        "phone": "غير متوفر",
+        "lat": 34.8959276,
+        "lng": 35.8866517,
+        "map_url": "https://www.google.com/maps?q=34.8959276,35.8866517"
+    },
+    {
+        "name": "Neimeah Pharmacy",
+        "city": "Tartus‎",
+        "address": "البرانية - برج الشعار",
+        "phone": "+963 934 541 912",
+        "lat": 34.8986219,
+        "lng": 35.8798902,
+        "map_url": "https://www.google.com/maps?q=34.8986219,35.8798902"
+    },
+    {
+        "name": "صيدلية رنيم فارما",
+        "city": "Tartus‎",
+        "address": "VVJQ+X4G حي الغدير، شمال مدرسة حسن الكردي ، مقابل صالون كوثر",
+        "phone": "غير متوفر",
+        "lat": 34.8824438,
+        "lng": 35.8878272,
+        "map_url": "https://www.google.com/maps?q=34.8824438,35.8878272"
+    },
+    {
+        "name": "صيدلية جولين",
+        "city": "Tartus‎",
+        "address": "VVMX+RQ9 جمعية المصارف ، شمال شرق مدرسة المتفوقين، جانب سوبر ماركت الايطالي",
+        "phone": "+963 933 607 867",
+        "lat": 34.884432,
+        "lng": 35.899467,
+        "map_url": "https://www.google.com/maps?q=34.884432,35.899467"
+    },
+    {
+        "name": "صيدلية مريم الهيفي",
+        "city": "Tartus‎",
+        "address": "VVRJ+825، Unnamed Road",
+        "phone": "غير متوفر",
+        "lat": 34.8907714,
+        "lng": 35.8801196,
+        "map_url": "https://www.google.com/maps?q=34.8907714,35.8801196"
+    },
+    {
+        "name": "صيدلية ميس",
+        "city": "Tartus‎",
+        "address": "VVXP+CHH",
+        "phone": "+963 2231290",
+        "lat": 34.8985652,
+        "lng": 35.8864738,
+        "map_url": "https://www.google.com/maps?q=34.8985652,35.8864738"
+    },
+    {
+        "name": "صيدلية السماح",
+        "city": "جانب",
+        "address": "VVJM+8H8, مغسلة الغدير طرطوس, شارع العريض",
+        "phone": "غير متوفر",
+        "lat": 34.8807829,
+        "lng": 35.8839605,
+        "map_url": "https://www.google.com/maps?q=34.8807829,35.8839605"
+    },
+    {
+        "name": "صيدلية لبانه تفاحة",
+        "city": "Tartus‎",
+        "address": "VVJP+GGW جانب الاهلية للنقل, Al-Thawra Ave",
+        "phone": "غير متوفر",
+        "lat": 34.8813649,
+        "lng": 35.8863433,
+        "map_url": "https://www.google.com/maps?q=34.8813649,35.8863433"
+    },
+    {
+        "name": "صيدليه مشتا الحلو",
+        "city": "Mashta Al Hilu",
+        "address": "V7F4+92R",
+        "phone": "غير متوفر",
+        "lat": 34.8734981,
+        "lng": 36.255017,
+        "map_url": "https://www.google.com/maps?q=34.8734981,36.255017"
+    },
+    {
+        "name": "صيدلية غادة قطوف",
+        "city": "Mashta Al Hilu",
+        "address": "V7G5+2J7",
+        "phone": "+963 43 588 660",
+        "lat": 34.8750444,
+        "lng": 36.2590599,
+        "map_url": "https://www.google.com/maps?q=34.8750444,36.2590599"
+    },
+    {
+        "name": "الصيدلية العالمية",
+        "city": "Mashta Al Hilu",
+        "address": "V7F3+HX4",
+        "phone": "غير متوفر",
+        "lat": 34.8738779,
+        "lng": 36.2549629,
+        "map_url": "https://www.google.com/maps?q=34.8738779,36.2549629"
+    },
+    {
+        "name": "صيدلية عبدو الحلال",
+        "city": "Mashta Al Hilu",
+        "address": "V7F3+JXW",
+        "phone": "+963 43 580 084",
+        "lat": 34.8741225,
+        "lng": 36.2549402,
+        "map_url": "https://www.google.com/maps?q=34.8741225,36.2549402"
+    },
+    {
+        "name": "صيدلية سوزان خرستين",
+        "city": "Mashta Al Hilu",
+        "address": "V7F4+VMJ",
+        "phone": "+963 940 725 476",
+        "lat": 34.8747119,
+        "lng": 36.2566501,
+        "map_url": "https://www.google.com/maps?q=34.8747119,36.2566501"
+    },
+    {
+        "name": "صيدلية رونا حدو",
+        "city": "Mashta Al Hilu",
+        "address": "V7F4+G6V",
+        "phone": "+963 43 580 239",
+        "lat": 34.8738531,
+        "lng": 36.2555586,
+        "map_url": "https://www.google.com/maps?q=34.8738531,36.2555586"
+    },
+    {
+        "name": "Rahaf khaddam pharmacy",
+        "city": "Al Qadmus",
+        "address": "35W5+CRC",
+        "phone": "غير متوفر",
+        "lat": 35.0960614,
+        "lng": 36.1595142,
+        "map_url": "https://www.google.com/maps?q=35.0960614,36.1595142"
+    },
+    {
+        "name": "صيدلية الهديل",
+        "city": "Al Qadmus",
+        "address": "4525+VQM",
+        "phone": "+963 994 280 226",
+        "lat": 35.1022668,
+        "lng": 36.1594357,
+        "map_url": "https://www.google.com/maps?q=35.1022668,36.1594357"
+    },
+    {
+        "name": "صيدلية رهف",
+        "city": "Al Qadmus",
+        "address": "35X6+F2X",
+        "phone": "غير متوفر",
+        "lat": 35.0987269,
+        "lng": 36.1601241,
+        "map_url": "https://www.google.com/maps?q=35.0987269,36.1601241"
+    },
+    {
+        "name": "صيدلية ديما حسن",
+        "city": "Al Qadmus",
+        "address": "4526+8GG",
+        "phone": "غير متوفر",
+        "lat": 35.1008082,
+        "lng": 36.1613289,
+        "map_url": "https://www.google.com/maps?q=35.1008082,36.1613289"
+    },
+    {
+        "name": "Samar Pharmacy",
+        "city": "Al Qadmus",
+        "address": "4526+3FR، Unnamed Road",
+        "phone": "غير متوفر",
+        "lat": 35.1002394,
+        "lng": 36.1611456,
+        "map_url": "https://www.google.com/maps?q=35.1002394,36.1611456"
+    },
+    {
+        "name": "صيدلية شادن",
+        "city": "Al Qadmus",
+        "address": "4526+4R4",
+        "phone": "+963 43 657 213",
+        "lat": 35.100259,
+        "lng": 36.162069,
+        "map_url": "https://www.google.com/maps?q=35.100259,36.162069"
+    },
+    {
+        "name": "صيدليه ديانا",
+        "city": "Al Qadmus",
+        "address": "445V+632",
+        "phone": "غير متوفر",
+        "lat": 35.1080156,
+        "lng": 36.1426384,
+        "map_url": "https://www.google.com/maps?q=35.1080156,36.1426384"
+    },
+    {
+        "name": "صيدليه ديانا",
+        "city": "Al Qadmus",
+        "address": "445V+73F مقابل مغسله الأمانه",
+        "phone": "غير متوفر",
+        "lat": 35.1081977,
+        "lng": 36.1426857,
+        "map_url": "https://www.google.com/maps?q=35.1081977,36.1426857"
+    },
+    {
+        "name": "Pharmacie Amal Sleimane",
+        "city": "Al Qadmus",
+        "address": "35X6+WF9",
+        "phone": "+963 43 655 223",
+        "lat": 35.0997783,
+        "lng": 36.1612315,
+        "map_url": "https://www.google.com/maps?q=35.0997783,36.1612315"
+    },
+    {
+        "name": "صيدلية الحنان",
+        "city": "Al Qadmus",
+        "address": "445R+3CG",
+        "phone": "غير متوفر",
+        "lat": 35.1077403,
+        "lng": 36.1421844,
+        "map_url": "https://www.google.com/maps?q=35.1077403,36.1421844"
+    },
+    {
+        "name": "صيدلية الخير",
+        "city": "Al Qadmus",
+        "address": "4527+G89",
+        "phone": "+963 959 748 072",
+        "lat": 35.1012766,
+        "lng": 36.1630986,
+        "map_url": "https://www.google.com/maps?q=35.1012766,36.1630986"
+    },
+    {
+        "name": "صيدلية رائد غنام",
+        "city": "Al Qadmus",
+        "address": "4526+C4F",
+        "phone": "+963 43 657 333",
+        "lat": 35.1010638,
+        "lng": 36.16030689999999,
+        "map_url": "https://www.google.com/maps?q=35.1010638,36.16030689999999"
+    },
+    {
+        "name": "صيدلية حلا",
+        "city": "Al Qadmus",
+        "address": "4536+6XC",
+        "phone": "غير متوفر",
+        "lat": 35.10294349999999,
+        "lng": 36.1624294,
+        "map_url": "https://www.google.com/maps?q=35.10294349999999,36.1624294"
+    },
+    {
+        "name": "صيدلية عامر قداح",
+        "city": "Al Qadmus",
+        "address": "35X5+3WX، Unnamed Road",
+        "phone": "+963 43 657 161",
+        "lat": 35.0977447,
+        "lng": 36.1598537,
+        "map_url": "https://www.google.com/maps?q=35.0977447,36.1598537"
+    },
+    {
+        "name": "Jafra Pharma",
+        "city": "Al Qadmus",
+        "address": "4526+8GG، شارع الحمرا بقرب القدموس، القدموس",
+        "phone": "+963 11 331 5212",
+        "lat": 35.1008081,
+        "lng": 36.1613289,
+        "map_url": "https://www.google.com/maps?q=35.1008081,36.1613289"
+    },
+    {
+        "name": "صيدلية زينب",
+        "city": "Al Qadmus",
+        "address": "4536+2V5",
+        "phone": "غير متوفر",
+        "lat": 35.1025084,
+        "lng": 36.1622423,
+        "map_url": "https://www.google.com/maps?q=35.1025084,36.1622423"
+    },
+    {
+        "name": "صيدلية راما",
+        "city": "Al Qadmus",
+        "address": "4526+JP5",
+        "phone": "غير متوفر",
+        "lat": 35.1015059,
+        "lng": 36.1618665,
+        "map_url": "https://www.google.com/maps?q=35.1015059,36.1618665"
+    },
+    {
+        "name": "صيدلية ندى المير أحمد",
+        "city": "Al Qadmus",
+        "address": "35X6+55C، Unnamed Road",
+        "phone": "+963 43 656 045",
+        "lat": 35.0979378,
+        "lng": 36.1604062,
+        "map_url": "https://www.google.com/maps?q=35.0979378,36.1604062"
+    },
+    {
+        "name": "صيدلية الشيخ بدر - الصيدلانية الاء طلال اسماعيل",
+        "city": "Ash Shaykh Badr",
+        "address": "X3RH+9GW",
+        "phone": "غير متوفر",
+        "lat": 34.9909887,
+        "lng": 36.078837,
+        "map_url": "https://www.google.com/maps?q=34.9909887,36.078837"
+    },
+    {
+        "name": "صيدلية حيدرة",
+        "city": "Ash Shaykh Badr",
+        "address": "مركز الشيخ بدر",
+        "phone": "غير متوفر",
+        "lat": 34.9910283,
+        "lng": 36.0794577,
+        "map_url": "https://www.google.com/maps?q=34.9910283,36.0794577"
+    },
+    {
+        "name": "صيدلية العلّام",
+        "city": "Ash Shaykh Badr",
+        "address": "X3VJ+628",
+        "phone": "غير متوفر",
+        "lat": 34.9930479,
+        "lng": 36.0800631,
+        "map_url": "https://www.google.com/maps?q=34.9930479,36.0800631"
+    },
+    {
+        "name": "صيدلية اريج",
+        "city": "الشيخ بدر",
+        "address": "2XVF+X2F",
+        "phone": "غير متوفر",
+        "lat": 35.0449471,
+        "lng": 35.9725592,
+        "map_url": "https://www.google.com/maps?q=35.0449471,35.9725592"
+    },
+    {
+        "name": "صيدلية سماح بوبو",
+        "city": "Ash Shaykh Badr",
+        "address": "X3RG+GJX",
+        "phone": "غير متوفر",
+        "lat": 34.991356,
+        "lng": 36.0766249,
+        "map_url": "https://www.google.com/maps?q=34.991356,36.0766249"
+    },
+    {
+        "name": "صيدلية الشمعة",
+        "city": "Ash Shaykh Badr",
+        "address": "X3RH+F42",
+        "phone": "+963 43 731 475",
+        "lat": 34.9911458,
+        "lng": 36.0777554,
+        "map_url": "https://www.google.com/maps?q=34.9911458,36.0777554"
+    },
+    {
+        "name": "صيدلية لميس",
+        "city": "Ash Shaykh Badr",
+        "address": "X3RH+58V",
+        "phone": "غير متوفر",
+        "lat": 34.9904989,
+        "lng": 36.0782901,
+        "map_url": "https://www.google.com/maps?q=34.9904989,36.0782901"
+    },
+    {
+        "name": "Ash Shaykh Badr",
+        "city": "Ash Shaykh Badr",
+        "address": "Ash Shaykh Badr",
+        "phone": "غير متوفر",
+        "lat": 34.99104,
+        "lng": 36.0794577,
+        "map_url": "https://www.google.com/maps?q=34.99104,36.0794577"
+    },
+    {
+        "name": "صيدلية رشا",
+        "city": "Ash Shaykh Badr",
+        "address": "247F+W65",
+        "phone": "غير متوفر",
+        "lat": 35.0147616,
+        "lng": 36.1231104,
+        "map_url": "https://www.google.com/maps?q=35.0147616,36.1231104"
+    },
+    {
+        "name": "صيدلية البتول",
+        "city": "Al-Hamidiyah",
+        "address": "2",
+        "phone": "+963 934 412 979",
+        "lat": 34.7128711,
+        "lng": 35.9459835,
+        "map_url": "https://www.google.com/maps?q=34.7128711,35.9459835"
+    },
+    {
+        "name": "صيدلية أحمد",
+        "city": "Al-Hamidiyah",
+        "address": "PX85+523",
+        "phone": "غير متوفر",
+        "lat": 34.7153821,
+        "lng": 35.95755,
+        "map_url": "https://www.google.com/maps?q=34.7153821,35.95755"
+    },
+    {
+        "name": "صيدلية المنى",
+        "city": "Al-Hamidiyah",
+        "address": "PW3X+4WG",
+        "phone": "غير متوفر",
+        "lat": 34.7027953,
+        "lng": 35.9499099,
+        "map_url": "https://www.google.com/maps?q=34.7027953,35.9499099"
+    },
+    {
+        "name": "صيدليه فيولا سلمان",
+        "city": "Al-Hamidiyah",
+        "address": "PW6W+MF9 على مفرق ثانويه زكي الارسوزي، صيدليه فيولا سلمان طرطوس",
+        "phone": "غير متوفر",
+        "lat": 34.7116576,
+        "lng": 35.9462407,
+        "map_url": "https://www.google.com/maps?q=34.7116576,35.9462407"
+    },
+    {
+        "name": "Al-Hamidiyah",
+        "city": "Al-Hamidiyah",
+        "address": "Al-Hamidiyah",
+        "phone": "غير متوفر",
+        "lat": 34.7153821,
+        "lng": 35.95755,
+        "map_url": "https://www.google.com/maps?q=34.7153821,35.95755"
+    },
+    {
+        "name": "صيدلية ألمى أحمد عمران",
+        "city": "Al-Hamidiyah",
+        "address": "PW3X+QHW",
+        "phone": "غير متوفر",
+        "lat": 34.7044879,
+        "lng": 35.9489611,
+        "map_url": "https://www.google.com/maps?q=34.7044879,35.9489611"
+    },
+    {
+        "name": "صيدلية كامل ابراهيم الزراعية",
+        "city": "Al Futasiyah",
+        "address": "RXFC+PC5",
+        "phone": "غير متوفر",
+        "lat": 34.8243018,
+        "lng": 35.9710538,
+        "map_url": "https://www.google.com/maps?q=34.8243018,35.9710538"
+    },
+    {
+        "name": "بيان غزيل",
+        "city": "Al-Hamidiyah",
+        "address": "PX22+CJQ",
+        "phone": "غير متوفر",
+        "lat": 34.7010849,
+        "lng": 35.9516075,
+        "map_url": "https://www.google.com/maps?q=34.7010849,35.9516075"
+    },
+    {
+        "name": "صيدلية نشوى",
+        "city": "Tartus‎",
+        "address": "VVJX+CVJ جمعية الصحة دخلة مغسل الكندي بعد اول تقاطع",
+        "phone": "+963 958 260 629",
+        "lat": 34.8810761,
+        "lng": 35.8996511,
+        "map_url": "https://www.google.com/maps?q=34.8810761,35.8996511"
+    },
+    {
+        "name": "صيدلية رامي حمّاد",
+        "city": "Tartus‎",
+        "address": "VVPM+GQ4",
+        "phone": "غير متوفر",
+        "lat": 34.886273,
+        "lng": 35.8844679,
+        "map_url": "https://www.google.com/maps?q=34.886273,35.8844679"
+    },
+    {
+        "name": "صيدليه زهراء",
+        "city": "Bahuzi",
+        "address": "Q237+PXH",
+        "phone": "غير متوفر",
+        "lat": 34.7543487,
+        "lng": 36.0149542,
+        "map_url": "https://www.google.com/maps?q=34.7543487,36.0149542"
+    },
+    {
+        "name": "صيدلية فادي حسن خميس",
+        "city": "Al Futasiyah",
+        "address": "R2MH+PJ",
+        "phone": "+963 935 137 427",
+        "lat": 34.8342614,
+        "lng": 36.0290757,
+        "map_url": "https://www.google.com/maps?q=34.8342614,36.0290757"
+    },
+    {
+        "name": "صيدلية رمضان",
+        "city": "جب الاملس",
+        "address": "Q45J+HR2",
+        "phone": "+963 949 885 085",
+        "lat": 34.7587587,
+        "lng": 36.1320359,
+        "map_url": "https://www.google.com/maps?q=34.7587587,36.1320359"
+    },
+    {
+        "name": "صيدلية رهـف",
+        "city": "Al Futasiyah",
+        "address": "R2QG+6C",
+        "phone": "+963 994 428 278",
+        "lat": 34.838153,
+        "lng": 36.0253913,
+        "map_url": "https://www.google.com/maps?q=34.838153,36.0253913"
+    },
+    {
+        "name": "صيدلية الأحلام",
+        "city": "Tartus‎",
+        "address": "VV6X+HGX",
+        "phone": "غير متوفر",
+        "lat": 34.8613786,
+        "lng": 35.8985074,
+        "map_url": "https://www.google.com/maps?q=34.8613786,35.8985074"
+    },
+    {
+        "name": "البتول",
+        "city": "Al-Hamidiyah",
+        "address": "VVVX+4PC",
+        "phone": "+963 934 412 979",
+        "lat": 34.8928114,
+        "lng": 35.899261,
+        "map_url": "https://www.google.com/maps?q=34.8928114,35.899261"
+    },
+    {
+        "name": "صيدلية ريم كشاوي",
+        "city": "طرطوس",
+        "address": "2",
+        "phone": "+963 933 814 493",
+        "lat": 34.7016869,
+        "lng": 35.9506297,
+        "map_url": "https://www.google.com/maps?q=34.7016869,35.9506297"
+    },
+    {
+        "name": "صيدلية الفردوس",
+        "city": "Tartus‎",
+        "address": "VW35+84P",
+        "phone": "غير متوفر",
+        "lat": 34.85333749999999,
+        "lng": 35.9078281,
+        "map_url": "https://www.google.com/maps?q=34.85333749999999,35.9078281"
+    },
+    {
+        "name": "صيدلية ياهلا",
+        "city": "2",
+        "address": "PW4X+8CF",
+        "phone": "غير متوفر",
+        "lat": 34.705804,
+        "lng": 35.9485514,
+        "map_url": "https://www.google.com/maps?q=34.705804,35.9485514"
+    },
+    {
+        "name": "Alfouad pharmacy-صيدلية الفؤاد",
+        "city": "Tartus‎",
+        "address": "VW93+FHM",
+        "phone": "غير متوفر",
+        "lat": 34.8687202,
+        "lng": 35.9039359,
+        "map_url": "https://www.google.com/maps?q=34.8687202,35.9039359"
+    },
+    {
+        "name": "صيدلية غادة أحمد",
+        "city": "Tartus‎",
+        "address": "VVGQ+RWR",
+        "phone": "غير متوفر",
+        "lat": 34.8771174,
+        "lng": 35.8897625,
+        "map_url": "https://www.google.com/maps?q=34.8771174,35.8897625"
+    },
+    {
+        "name": "صيدلية هبة سليمان",
+        "city": "Tartus‎",
+        "address": "VW42+HC5، Unnamed Road",
+        "phone": "غير متوفر",
+        "lat": 34.8563931,
+        "lng": 35.9010997,
+        "map_url": "https://www.google.com/maps?q=34.8563931,35.9010997"
+    },
+    {
+        "name": "Argentina Pharmacy",
+        "city": "Tartus‎",
+        "address": "VVXH+JQ3, Al-Thawra Ave",
+        "phone": "غير متوفر",
+        "lat": 34.8990131,
+        "lng": 35.8794124,
+        "map_url": "https://www.google.com/maps?q=34.8990131,35.8794124"
+    },
+    {
+        "name": "صيدلية رنيم معنا",
+        "city": "Al Futasiyah",
+        "address": "سوريا طرطوس - يحمور",
+        "phone": "غير متوفر",
+        "lat": 34.8108904,
+        "lng": 35.9707316,
+        "map_url": "https://www.google.com/maps?q=34.8108904,35.9707316"
+    },
+    {
+        "name": "ليلى عبد الجليل",
+        "city": "Tartus‎",
+        "address": "VVXX+7PM",
+        "phone": "غير متوفر",
+        "lat": 34.8984618,
+        "lng": 35.8989417,
+        "map_url": "https://www.google.com/maps?q=34.8984618,35.8989417"
+    },
+    {
+        "name": "صيدلية جذور الزراعية",
+        "city": "Kafr Fo",
+        "address": "P33V+H2H، طرطوس الصفصافه",
+        "phone": "غير متوفر",
+        "lat": 34.7039423,
+        "lng": 36.0925969,
+        "map_url": "https://www.google.com/maps?q=34.7039423,36.0925969"
+    },
+    {
+        "name": "صيدلية علي الحمدان",
+        "city": "المنطار،،",
+        "address": "QW3Q+698, 2",
+        "phone": "غير متوفر",
+        "lat": 34.7530447,
+        "lng": 35.9384445,
+        "map_url": "https://www.google.com/maps?q=34.7530447,35.9384445"
+    },
+    {
+        "name": "صيدلية روان",
+        "city": "Bahuzi",
+        "address": "P2P3+XG4",
+        "phone": "غير متوفر",
+        "lat": 34.7373779,
+        "lng": 36.0038374,
+        "map_url": "https://www.google.com/maps?q=34.7373779,36.0038374"
+    },
+    {
+        "name": "صيدلية محمد صالح",
+        "city": "Tartus‎",
+        "address": "VW42+674",
+        "phone": "غير متوفر",
+        "lat": 34.8555016,
+        "lng": 35.9006914,
+        "map_url": "https://www.google.com/maps?q=34.8555016,35.9006914"
+    },
+    {
+        "name": "صيدلية علا حيدر احمد",
+        "city": "Al Futasiyah",
+        "address": "R246+VV5",
+        "phone": "غير متوفر",
+        "lat": 34.8071486,
+        "lng": 36.0122274,
+        "map_url": "https://www.google.com/maps?q=34.8071486,36.0122274"
+    },
+    {
+        "name": "صيدلية نغم معنا",
+        "city": "Al Futasiyah",
+        "address": "يحمور طرطوس",
+        "phone": "غير متوفر",
+        "lat": 34.8020627,
+        "lng": 35.9558292,
+        "map_url": "https://www.google.com/maps?q=34.8020627,35.9558292"
+    },
+    {
+        "name": "صيدلية هند زغبور",
+        "city": "Tartus‎",
+        "address": "VVHQ+86X، 2",
+        "phone": "غير متوفر",
+        "lat": 34.878423,
+        "lng": 35.8880304,
+        "map_url": "https://www.google.com/maps?q=34.878423,35.8880304"
+    },
+    {
+        "name": "صيدلية محمد",
+        "city": "طرطوس",
+        "address": "QWVM+4R4",
+        "phone": "غير متوفر",
+        "lat": 34.7927527,
+        "lng": 35.9345677,
+        "map_url": "https://www.google.com/maps?q=34.7927527,35.9345677"
+    },
+    {
+        "name": "صيدلية أيمن جبوري",
+        "city": "Tartus‎",
+        "address": "VVHM+3XH",
+        "phone": "غير متوفر",
+        "lat": 34.8776928,
+        "lng": 35.8849966,
+        "map_url": "https://www.google.com/maps?q=34.8776928,35.8849966"
+    },
+    {
+        "name": "صيدلية فيتامين",
+        "city": "Al Futasiyah",
+        "address": "R257+738",
+        "phone": "غير متوفر",
+        "lat": 34.8081505,
+        "lng": 36.0127054,
+        "map_url": "https://www.google.com/maps?q=34.8081505,36.0127054"
+    },
+    {
+        "name": "صيدلية جميل يوسف",
+        "city": "المنطار",
+        "address": "QW2Q+F7C, 2",
+        "phone": "غير متوفر",
+        "lat": 34.7511717,
+        "lng": 35.9382323,
+        "map_url": "https://www.google.com/maps?q=34.7511717,35.9382323"
+    },
+    {
+        "name": "صيدلية محمد عيسى الزراعية",
+        "city": "Al Futasiyah",
+        "address": "Q2M5+WQH",
+        "phone": "غير متوفر",
+        "lat": 34.7848172,
+        "lng": 36.0094986,
+        "map_url": "https://www.google.com/maps?q=34.7848172,36.0094986"
+    },
+    {
+        "name": "صيدلية روان",
+        "city": "Bahuzi",
+        "address": "Q248+54G",
+        "phone": "غير متوفر",
+        "lat": 34.7554489,
+        "lng": 36.015322,
+        "map_url": "https://www.google.com/maps?q=34.7554489,36.015322"
+    },
+    {
+        "name": "صيدلية العمار",
+        "city": "Tartus‎",
+        "address": "VW73+HVC",
+        "phone": "غير متوفر",
+        "lat": 34.8638369,
+        "lng": 35.9046385,
+        "map_url": "https://www.google.com/maps?q=34.8638369,35.9046385"
+    },
+    {
+        "name": "صيدلية فدوى رسلان",
+        "city": "Tartus‎",
+        "address": "WV2W+7V5",
+        "phone": "+963 43 211 790",
+        "lat": 34.9006353,
+        "lng": 35.8972464,
+        "map_url": "https://www.google.com/maps?q=34.9006353,35.8972464"
+    },
+    {
+        "name": "صيدلية الفرح",
+        "city": "Al Futasiyah",
+        "address": "R2PG+PQ3، منطقة طرطوس،",
+        "phone": "غير متوفر",
+        "lat": 34.8367705,
+        "lng": 36.0269131,
+        "map_url": "https://www.google.com/maps?q=34.8367705,36.0269131"
+    },
+    {
+        "name": "صيدلية العنازة",
+        "city": "Tartus‎",
+        "address": "VVGM+3WX",
+        "phone": "+963 997 677 512",
+        "lat": 34.8753083,
+        "lng": 35.8848456,
+        "map_url": "https://www.google.com/maps?q=34.8753083,35.8848456"
+    },
+    {
+        "name": "صيدلية الامل Alamal pharmacy",
+        "city": "Tartus‎",
+        "address": "VW44+PXR الرادار",
+        "phone": "+963 998 569 728",
+        "lat": 34.8568662,
+        "lng": 35.9073912,
+        "map_url": "https://www.google.com/maps?q=34.8568662,35.9073912"
+    },
+    {
+        "name": "صيدلية الأمين الزراعية",
+        "city": "Al Futasiyah",
+        "address": "QXC6+R6F، منطقة طرطوس،",
+        "phone": "+963 944 376 236",
+        "lat": 34.7720517,
+        "lng": 35.960559,
+        "map_url": "https://www.google.com/maps?q=34.7720517,35.960559"
+    },
+    {
+        "name": "صيدلية تهامة الياس",
+        "city": "Safita",
+        "address": "Q3MM+3M2",
+        "phone": "+963 43 537 215",
+        "lat": 34.7826282,
+        "lng": 36.0841364,
+        "map_url": "https://www.google.com/maps?q=34.7826282,36.0841364"
+    },
+    {
+        "name": "صيدلية عمار درميني",
+        "city": "Tartus‎",
+        "address": "VVMM+887, تلسنون",
+        "phone": "+963 932 585 158",
+        "lat": 34.8833,
+        "lng": 35.8833,
+        "map_url": "https://www.google.com/maps?q=34.8833,35.8833"
+    },
+    {
+        "name": "صيدلية تمام السليم الزراعية",
+        "city": "الصفصافة",
+        "address": "Q266+5HJ بيت شوفان",
+        "phone": "غير متوفر",
+        "lat": 34.7604734,
+        "lng": 36.0113784,
+        "map_url": "https://www.google.com/maps?q=34.7604734,36.0113784"
+    },
+    {
+        "name": "صيدلية حسن",
+        "city": "Al Futasiyah",
+        "address": "Q2FV+P59، منطقة طرطوس،",
+        "phone": "غير متوفر",
+        "lat": 34.774297,
+        "lng": 36.0429783,
+        "map_url": "https://www.google.com/maps?q=34.774297,36.0429783"
+    },
+    {
+        "name": "صيدلية زينة",
+        "city": "Tartus‎",
+        "address": "VVQV+7X8, Unnamed Road",
+        "phone": "غير متوفر",
+        "lat": 34.8881749,
+        "lng": 35.8949514,
+        "map_url": "https://www.google.com/maps?q=34.8881749,35.8949514"
+    },
+    {
+        "name": "صيدلية هديل ديب",
+        "city": "Al Futasiyah",
+        "address": "Q2X4+PP7",
+        "phone": "غير متوفر",
+        "lat": 34.7982994,
+        "lng": 36.0063333,
+        "map_url": "https://www.google.com/maps?q=34.7982994,36.0063333"
+    },
+    {
+        "name": "صيدلية ايزيس",
+        "city": "Safita",
+        "address": "R4FM+M29, 43",
+        "phone": "غير متوفر",
+        "lat": 34.8241692,
+        "lng": 36.1326202,
+        "map_url": "https://www.google.com/maps?q=34.8241692,36.1326202"
+    },
+    {
+        "name": "Mohamed Ibrahim Pharmacy",
+        "city": "Safita",
+        "address": "R4CG+MV6",
+        "phone": "+963 43 533 405",
+        "lat": 34.82167,
+        "lng": 36.127143,
+        "map_url": "https://www.google.com/maps?q=34.82167,36.127143"
+    },
+    {
+        "name": "صيدلية الصومعة",
+        "city": "Safita",
+        "address": "V44J+2HQ",
+        "phone": "+963 43 672 014",
+        "lat": 34.8550815,
+        "lng": 36.1314762,
+        "map_url": "https://www.google.com/maps?q=34.8550815,36.1314762"
+    },
+    {
+        "name": "صيدلية حلا جورج الحواط",
+        "city": "Safita",
+        "address": "R499+FGW",
+        "phone": "+963 994 038 218",
+        "lat": 34.8187494,
+        "lng": 36.118816,
+        "map_url": "https://www.google.com/maps?q=34.8187494,36.118816"
+    },
+    {
+        "name": "صيدلية وداد",
+        "city": "Safita",
+        "address": "R4FH+3G3",
+        "phone": "+963 5541006",
+        "lat": 34.8226369,
+        "lng": 36.1288073,
+        "map_url": "https://www.google.com/maps?q=34.8226369,36.1288073"
+    },
+    {
+        "name": "صيدليه رباب محمود",
+        "city": "Safita",
+        "address": "R39W+WM2, 43",
+        "phone": "غير متوفر",
+        "lat": 34.8195805,
+        "lng": 36.0968638,
+        "map_url": "https://www.google.com/maps?q=34.8195805,36.0968638"
+    },
+    {
+        "name": "صيدليّة ميس هيثم الجمّال",
+        "city": "Safita",
+        "address": "R4C8+MQ4",
+        "phone": "غير متوفر",
+        "lat": 34.8216471,
+        "lng": 36.1169481,
+        "map_url": "https://www.google.com/maps?q=34.8216471,36.1169481"
+    },
+    {
+        "name": "صيدلية سحر كتوب",
+        "city": "Safita",
+        "address": "R4CF+6J2",
+        "phone": "+963 43 525 350",
+        "lat": 34.82051149999999,
+        "lng": 36.1240286,
+        "map_url": "https://www.google.com/maps?q=34.82051149999999,36.1240286"
+    },
+    {
+        "name": "Dana's Bitar pharmacy, صيدلية دانـا",
+        "city": "Safita",
+        "address": "R49G+P39",
+        "phone": "+963 43 538 939",
+        "lat": 34.8192878,
+        "lng": 36.1252329,
+        "map_url": "https://www.google.com/maps?q=34.8192878,36.1252329"
+    },
+    {
+        "name": "صيدلية كارينا",
+        "city": "طرطوس",
+        "address": "صافيتا ـ مفرق مشتى الحلو",
+        "phone": "+963 943 378 360",
+        "lat": 34.7709421,
+        "lng": 36.1362507,
+        "map_url": "https://www.google.com/maps?q=34.7709421,36.1362507"
+    },
+    {
+        "name": "Sophie Pharmacy",
+        "city": "Safita",
+        "address": "R4F8+37G",
+        "phone": "+963 43 863 344",
+        "lat": 34.8226898,
+        "lng": 36.1156977,
+        "map_url": "https://www.google.com/maps?q=34.8226898,36.1156977"
+    },
+    {
+        "name": "صيدلية البيان",
+        "city": "Safita",
+        "address": "R49G+C2P بازار القديم، مقابل كازية عبود",
+        "phone": "غير متوفر",
+        "lat": 34.8185997,
+        "lng": 36.1250758,
+        "map_url": "https://www.google.com/maps?q=34.8185997,36.1250758"
+    },
+    {
+        "name": "Known Eva Pharmacy",
+        "city": "Safita",
+        "address": "R4CG+725",
+        "phone": "غير متوفر",
+        "lat": 34.8206497,
+        "lng": 36.1251242,
+        "map_url": "https://www.google.com/maps?q=34.8206497,36.1251242"
+    },
+    {
+        "name": "Alaa Ibrahim Pharmacy",
+        "city": "Safita",
+        "address": "Q4FX+JH7",
+        "phone": "+963 955 770 221",
+        "lat": 34.7740353,
+        "lng": 36.148912,
+        "map_url": "https://www.google.com/maps?q=34.7740353,36.148912"
+    },
+    {
+        "name": "صيدلية تيما",
+        "city": "Safita",
+        "address": "R4C9+H8F",
+        "phone": "غير متوفر",
+        "lat": 34.821377,
+        "lng": 36.1184131,
+        "map_url": "https://www.google.com/maps?q=34.821377,36.1184131"
+    },
+    {
+        "name": "صيدلية الرضوان",
+        "city": "صافيتا",
+        "address": "V23V+2V7",
+        "phone": "+963 987 374 324",
+        "lat": 34.8525389,
+        "lng": 36.0446788,
+        "map_url": "https://www.google.com/maps?q=34.8525389,36.0446788"
+    },
+    {
+        "name": "Dani Alhamwi Pharmacy",
+        "city": "Safita",
+        "address": "R4CC+GC9",
+        "phone": "غير متوفر",
+        "lat": 34.8212773,
+        "lng": 36.121114,
+        "map_url": "https://www.google.com/maps?q=34.8212773,36.121114"
+    },
+    {
+        "name": "مركز صافي الزراعي",
+        "city": "Safita",
+        "address": "R4CF+98P, محمود شحادة",
+        "phone": "+963 932 891 877",
+        "lat": 34.8209631,
+        "lng": 36.1233244,
+        "map_url": "https://www.google.com/maps?q=34.8209631,36.1233244"
+    },
+    {
+        "name": "صيدلية صافيتا المركزية",
+        "city": "Alkareemeh",
+        "address": "M4W7+GC",
+        "phone": "+963 993 003 952",
+        "lat": 34.6962853,
+        "lng": 36.1135294,
+        "map_url": "https://www.google.com/maps?q=34.6962853,36.1135294"
+    },
+    {
+        "name": "صيدلية ريمة",
+        "city": "Safita",
+        "address": "R499+FGW",
+        "phone": "غير متوفر",
+        "lat": 34.8189559,
+        "lng": 36.1188931,
+        "map_url": "https://www.google.com/maps?q=34.8189559,36.1188931"
+    },
+    {
+        "name": "صيدلية يارا",
+        "city": "Safita",
+        "address": "R49G+C2P",
+        "phone": "غير متوفر",
+        "lat": 34.8185997,
+        "lng": 36.1250758,
+        "map_url": "https://www.google.com/maps?q=34.8185997,36.1250758"
+    },
+    {
+        "name": "صيدلية كامل ابراهيم الزراعية",
+        "city": "Safita",
+        "address": "R499+JM6 مفرق الزرقات، طريق طرطوس",
+        "phone": "غير متوفر",
+        "lat": 34.8190367,
+        "lng": 36.1191523,
+        "map_url": "https://www.google.com/maps?q=34.8190367,36.1191523"
+    },
+    {
+        "name": "Reem Alkoht Pharmacy",
+        "city": "Safita",
+        "address": "R49F+JW7, 43",
+        "phone": "غير متوفر",
+        "lat": 34.8190265,
+        "lng": 36.1248058,
+        "map_url": "https://www.google.com/maps?q=34.8190265,36.1248058"
+    },
+    {
+        "name": "صيدلية كنانة",
+        "city": "Safita",
+        "address": "Q3X4+R3G",
+        "phone": "غير متوفر",
+        "lat": 34.799893,
+        "lng": 36.0551699,
+        "map_url": "https://www.google.com/maps?q=34.799893,36.0551699"
+    },
+    {
+        "name": "صيدلية ميس",
+        "city": "Safita",
+        "address": "R3WP+39R",
+        "phone": "غير متوفر",
+        "lat": 34.8452209,
+        "lng": 36.0859826,
+        "map_url": "https://www.google.com/maps?q=34.8452209,36.0859826"
+    },
+    {
+        "name": "صيدلية مدى عقل محمود",
+        "city": "Safita",
+        "address": "R3FF+C38",
+        "phone": "غير متوفر",
+        "lat": 34.823436,
+        "lng": 36.0727742,
+        "map_url": "https://www.google.com/maps?q=34.823436,36.0727742"
+    },
+    {
+        "name": "صيدلية سهر سليمان",
+        "city": "Safita",
+        "address": "R4FP+G8X، Unnamed Road",
+        "phone": "غير متوفر",
+        "lat": 34.8238663,
+        "lng": 36.1358507,
+        "map_url": "https://www.google.com/maps?q=34.8238663,36.1358507"
+    },
+    {
+        "name": "Alqady Pharmacy",
+        "city": "Safita",
+        "address": "R6M5+54M",
+        "phone": "غير متوفر",
+        "lat": 34.8329554,
+        "lng": 36.2077839,
+        "map_url": "https://www.google.com/maps?q=34.8329554,36.2077839"
+    },
+    {
+        "name": "صيدلية رولا",
+        "city": "Safita",
+        "address": "R5V4+8RG",
+        "phone": "غير متوفر",
+        "lat": 34.8432586,
+        "lng": 36.1570226,
+        "map_url": "https://www.google.com/maps?q=34.8432586,36.1570226"
+    },
+    {
+        "name": "صيدلية حمزة محمد",
+        "city": "Safita",
+        "address": "R4GQ+VRX",
+        "phone": "+963 43 539 860",
+        "lat": 34.8272476,
+        "lng": 36.1396196,
+        "map_url": "https://www.google.com/maps?q=34.8272476,36.1396196"
+    },
+    {
+        "name": "صيدلية حلا الحواط",
+        "city": "Safita",
+        "address": "R48G+WGJ، نهاية نزلة السيرتيل",
+        "phone": "غير متوفر",
+        "lat": 34.8173417,
+        "lng": 36.1262734,
+        "map_url": "https://www.google.com/maps?q=34.8173417,36.1262734"
+    },
+    {
+        "name": "Suzan ahmad pharmacy",
+        "city": "Safita",
+        "address": "R3CF+JGR مفرق بيت الشيخ يونس، طريق عام",
+        "phone": "غير متوفر",
+        "lat": 34.8216076,
+        "lng": 36.0737628,
+        "map_url": "https://www.google.com/maps?q=34.8216076,36.0737628"
+    },
+    {
+        "name": "Charbel Pharmacy",
+        "city": "Safita",
+        "address": "V52H+R3W",
+        "phone": "+963 43 863 093",
+        "lat": 34.8521187,
+        "lng": 36.1776925,
+        "map_url": "https://www.google.com/maps?q=34.8521187,36.1776925"
+    },
+    {
+        "name": "صيدلية رنيم مقصود - أبو علاء",
+        "city": "جب الاملس",
+        "address": "Q45J+9Q2، صافيتا،",
+        "phone": "غير متوفر",
+        "lat": 34.7583901,
+        "lng": 36.1318992,
+        "map_url": "https://www.google.com/maps?q=34.7583901,36.1318992"
+    },
+    {
+        "name": "صيدلية البيان",
+        "city": "Safita",
+        "address": "R492+Q4M",
+        "phone": "غير متوفر",
+        "lat": 34.8194686,
+        "lng": 36.1002955,
+        "map_url": "https://www.google.com/maps?q=34.8194686,36.1002955"
+    },
+    {
+        "name": "صيدلية فاطمة حسن",
+        "city": "Safita",
+        "address": "R4CG+FJJ",
+        "phone": "غير متوفر",
+        "lat": 34.8212247,
+        "lng": 36.1265049,
+        "map_url": "https://www.google.com/maps?q=34.8212247,36.1265049"
+    },
+    {
+        "name": "صيدلية الامل",
+        "city": "Safita",
+        "address": "R4CF+CHG، Unnamed Road",
+        "phone": "غير متوفر",
+        "lat": 34.8210564,
+        "lng": 36.1239659,
+        "map_url": "https://www.google.com/maps?q=34.8210564,36.1239659"
+    },
+    {
+        "name": "صيدلية علي نصر",
+        "city": "Safita",
+        "address": "R4MV+JGM",
+        "phone": "+963 43 532 002",
+        "lat": 34.8340925,
+        "lng": 36.1438048,
+        "map_url": "https://www.google.com/maps?q=34.8340925,36.1438048"
+    },
+    {
+        "name": "صيدلية هيلين",
+        "city": "Safita",
+        "address": "R4CH+V4F",
+        "phone": "غير متوفر",
+        "lat": 34.8221781,
+        "lng": 36.127787,
+        "map_url": "https://www.google.com/maps?q=34.8221781,36.127787"
+    },
+    {
+        "name": "Omhouc Pharmacy",
+        "city": "Safita",
+        "address": "Q48G+R3M",
+        "phone": "+963 43 811 171",
+        "lat": 34.7670885,
+        "lng": 36.1251839,
+        "map_url": "https://www.google.com/maps?q=34.7670885,36.1251839"
+    },
+    {
+        "name": "صيدلية مها حمدان",
+        "city": "Safita",
+        "address": "R49F+WV9",
+        "phone": "غير متوفر",
+        "lat": 34.8197879,
+        "lng": 36.1247404,
+        "map_url": "https://www.google.com/maps?q=34.8197879,36.1247404"
+    },
+    {
+        "name": "عيادة اي تو زيد البيطرية",
+        "city": "Safita",
+        "address": "R4CG+CCW",
+        "phone": "+963 940 899 583",
+        "lat": 34.8211037,
+        "lng": 36.1260974,
+        "map_url": "https://www.google.com/maps?q=34.8211037,36.1260974"
+    },
+    {
+        "name": "Maher Mansour pharmacy",
+        "city": "Safita",
+        "address": "R3CV+7H7, 43",
+        "phone": "غير متوفر",
+        "lat": 34.8206535,
+        "lng": 36.0939081,
+        "map_url": "https://www.google.com/maps?q=34.8206535,36.0939081"
+    },
+    {
+        "name": "صيدلية جويل",
+        "city": "صافيتا",
+        "address": "V52H+R28",
+        "phone": "غير متوفر",
+        "lat": 34.8520446,
+        "lng": 36.1775687,
+        "map_url": "https://www.google.com/maps?q=34.8520446,36.1775687"
+    },
+    {
+        "name": "صيدلية علاء",
+        "city": "Safita",
+        "address": "R3G7+4GM",
+        "phone": "غير متوفر",
+        "lat": 34.8253351,
+        "lng": 36.0637911,
+        "map_url": "https://www.google.com/maps?q=34.8253351,36.0637911"
+    },
+    {
+        "name": "صيدلية علي علوش",
+        "city": "كفرصنيف",
+        "address": "R5R3+VFG، صافيتا،",
+        "phone": "غير متوفر",
+        "lat": 34.8421851,
+        "lng": 36.1536922,
+        "map_url": "https://www.google.com/maps?q=34.8421851,36.1536922"
+    },
+    {
+        "name": "صيدلية العوجان الزراعية",
+        "city": "Safita",
+        "address": "R5VH+6V5",
+        "phone": "غير متوفر",
+        "lat": 34.8430139,
+        "lng": 36.1797314,
+        "map_url": "https://www.google.com/maps?q=34.8430139,36.1797314"
+    },
+    {
+        "name": "صيدليه غيث",
+        "city": "Safita",
+        "address": "R3XQ+84M",
+        "phone": "غير متوفر",
+        "lat": 34.8483146,
+        "lng": 36.0877932,
+        "map_url": "https://www.google.com/maps?q=34.8483146,36.0877932"
+    },
+    {
+        "name": "مروان البابا Marwan Albaba",
+        "city": "Safita",
+        "address": "R4CF+9F9",
+        "phone": "غير متوفر",
+        "lat": 34.820829,
+        "lng": 36.123611,
+        "map_url": "https://www.google.com/maps?q=34.820829,36.123611"
+    },
+    {
+        "name": "Mary Bashour pharmacy",
+        "city": "Safita",
+        "address": "R499+JM6",
+        "phone": "غير متوفر",
+        "lat": 34.8190367,
+        "lng": 36.1191523,
+        "map_url": "https://www.google.com/maps?q=34.8190367,36.1191523"
+    },
+    {
+        "name": "صيدلية علاء",
+        "city": "Safita",
+        "address": "P4MX+QX3",
+        "phone": "غير متوفر",
+        "lat": 34.7343779,
+        "lng": 36.1499313,
+        "map_url": "https://www.google.com/maps?q=34.7343779,36.1499313"
+    },
+    {
+        "name": "صيدلية سومر",
+        "city": "Safita",
+        "address": "R3XQ+C7",
+        "phone": "غير متوفر",
+        "lat": 34.848654,
+        "lng": 36.0880625,
+        "map_url": "https://www.google.com/maps?q=34.848654,36.0880625"
+    },
+    {
+        "name": "صيدلية سانت",
+        "city": "Safita",
+        "address": "R4C9+7G7, Unnamed Road",
+        "phone": "غير متوفر",
+        "lat": 34.8206548,
+        "lng": 36.1188085,
+        "map_url": "https://www.google.com/maps?q=34.8206548,36.1188085"
+    },
+    {
+        "name": "صيدلية لُمى بدور",
+        "city": "Safita",
+        "address": "R49G+CX9",
+        "phone": "غير متوفر",
+        "lat": 34.8185369,
+        "lng": 36.1274789,
+        "map_url": "https://www.google.com/maps?q=34.8185369,36.1274789"
+    },
+    {
+        "name": "صيدلية رغد محمود",
+        "city": "Safita",
+        "address": "R3VP+767",
+        "phone": "غير متوفر",
+        "lat": 34.8431422,
+        "lng": 36.0844234,
+        "map_url": "https://www.google.com/maps?q=34.8431422,36.0844234"
+    },
+    {
+        "name": "صيدلية يونس اسبر",
+        "city": "Safita",
+        "address": "V32Q+G46",
+        "phone": "غير متوفر",
+        "lat": 34.8510471,
+        "lng": 36.0883052,
+        "map_url": "https://www.google.com/maps?q=34.8510471,36.0883052"
+    },
+    {
+        "name": "صافيتا عين ال",
+        "city": "عين الجرن",
+        "address": "Q5F2+5F6",
+        "phone": "+963 931 813 332",
+        "lat": 34.772906,
+        "lng": 36.1511343,
+        "map_url": "https://www.google.com/maps?q=34.772906,36.1511343"
+    },
+    {
+        "name": "صيدلية ياسر ونوس",
+        "city": "Safita",
+        "address": "R3XQ+84M",
+        "phone": "غير متوفر",
+        "lat": 34.8473101,
+        "lng": 36.0872081,
+        "map_url": "https://www.google.com/maps?q=34.8473101,36.0872081"
+    },
+    {
+        "name": "صيدلية وفاء",
+        "city": "الجروية",
+        "address": "R3VP+H9Q، صافيتا",
+        "phone": "غير متوفر",
+        "lat": 34.8435745,
+        "lng": 36.085911,
+        "map_url": "https://www.google.com/maps?q=34.8435745,36.085911"
+    },
+    {
+        "name": "صيدلية غيث شعبان",
+        "city": "الجروية",
+        "address": "R3VP+H9Q، صافيتا",
+        "phone": "غير متوفر",
+        "lat": 34.8441788,
+        "lng": 36.0858554,
+        "map_url": "https://www.google.com/maps?q=34.8441788,36.0858554"
+    },
+    {
+        "name": "صيدلية ميساء محمد",
+        "city": "Safita",
+        "address": "R499+JM6, main road",
+        "phone": "غير متوفر",
+        "lat": 34.8190368,
+        "lng": 36.1191523,
+        "map_url": "https://www.google.com/maps?q=34.8190368,36.1191523"
+    },
+    {
+        "name": "صيدلية هبه ديب Hiba Deeb Pharmacy",
+        "city": "Safita",
+        "address": "Q5G3+RC7",
+        "phone": "غير متوفر",
+        "lat": 34.7770447,
+        "lng": 36.1535612,
+        "map_url": "https://www.google.com/maps?q=34.7770447,36.1535612"
+    },
+    {
+        "name": "Safita",
+        "city": "Safita",
+        "address": "Safita",
+        "phone": "غير متوفر",
+        "lat": 34.8185997,
+        "lng": 36.1250758,
+        "map_url": "https://www.google.com/maps?q=34.8185997,36.1250758"
+    },
+    {
+        "name": "صيدلية الروز",
+        "city": "Duraykish",
+        "address": "R4FJ+QCH، شارع صافيتا",
+        "phone": "غير متوفر",
+        "lat": 34.8244395,
+        "lng": 36.1310981,
+        "map_url": "https://www.google.com/maps?q=34.8244395,36.1310981"
+    },
+    {
+        "name": "صيدلية ماهر",
+        "city": "عنابية",
+        "address": "VW4P+2JG, خط صافيتا - مفرق",
+        "phone": "+963 935 631 612",
+        "lat": 34.8550416,
+        "lng": 35.9365641,
+        "map_url": "https://www.google.com/maps?q=34.8550416,35.9365641"
+    },
+    {
+        "name": "صيدلية البتول",
+        "city": "طرطوس",
+        "address": "مركز صافيتاSyria",
+        "phone": "+963 980 198 138",
+        "lat": 34.8570901,
+        "lng": 36.1093475,
+        "map_url": "https://www.google.com/maps?q=34.8570901,36.1093475"
+    },
+    {
+        "name": "Golden Med Pharma",
+        "city": "Safita",
+        "address": "R3RX+59V",
+        "phone": "+963 43 540 544",
+        "lat": 34.8404923,
+        "lng": 36.098424,
+        "map_url": "https://www.google.com/maps?q=34.8404923,36.098424"
+    },
+    {
+        "name": "Johnnie Library",
+        "city": "Safita",
+        "address": "صيدلية وفاء حنا, صافيتا الشارع العام جانب",
+        "phone": "غير متوفر",
+        "lat": 34.8196138,
+        "lng": 36.1139142,
+        "map_url": "https://www.google.com/maps?q=34.8196138,36.1139142"
+    },
+    {
+        "name": "صيدلية رنيم",
+        "city": "Safita",
+        "address": "V53X+637",
+        "phone": "غير متوفر",
+        "lat": 34.8530413,
+        "lng": 36.197678,
+        "map_url": "https://www.google.com/maps?q=34.8530413,36.197678"
+    },
+    {
+        "name": "الدكتور محمد الدلو",
+        "city": "طرطوس",
+        "address": "جانب كازية زبرقان، طرطوس صافيتا زبرقان",
+        "phone": "غير متوفر",
+        "lat": 34.7717116,
+        "lng": 36.0545677,
+        "map_url": "https://www.google.com/maps?q=34.7717116,36.0545677"
+    }
+]
